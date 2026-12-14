@@ -60,3 +60,12 @@ footer { font-size: 0.85rem; color: #777; margin-top: 48px; border-top: 1px soli
   .page-head { flex-direction: column; align-items: flex-start; gap: 10px; }
   .page-head h1 { font-size: 1.5rem; }
 }
+
+/* Guide pages: answer box, numbered steps, call-to-action card, guide list */
+.answer { background: #eef7f3; border-left: 4px solid #01875f; border-radius: 8px; padding: 14px 18px; margin: 16px 0 24px; }
+.answer p { margin: 0; }
+ol.steps { padding-left: 24px; }
+ol.steps li { margin-bottom: 10px; }
+.cta { margin-top: 40px; }
+ul.guides { padding-left: 20px; }
+ul.guides li { margin-bottom: 8px; }

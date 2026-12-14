@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Check Battery Health on Android (mAh and %)</title>
+  <meta name="description" content="Check your Android battery health: health % from design vs. current capacity in mAh, the built-in Pixel and Samsung checks, and how accurate it is.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/battery-health-analyzer/check-battery-health-android/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/battery-health-analyzer/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/battery-health-analyzer/apple-touch-icon.png">
+  <meta property="og:title" content="How to Check Battery Health on Android (mAh and %)">
+  <meta property="og:description" content="Check your Android battery health: health % from design vs. current capacity in mAh, the built-in Pixel and Samsung checks, and how accurate it is.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/battery-health-analyzer/check-battery-health-android/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/battery-health-analyzer/check-battery-health-android/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Battery Health and Analyzer icon next to the battery health screen comparing design and current capacity in mAh">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/battery-health-analyzer/check-battery-health-android/#article",
+        "headline": "How to Check Battery Health on Android: Capacity in mAh and Health %",
+        "description": "Check your Android battery health: health % from design vs. current capacity in mAh, the built-in Pixel and Samsung checks, and how accurate it is.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "image": "https://zoltan-pallagi.github.io/img/battery-health-analyzer/check-battery-health-android/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/battery-health-analyzer/check-battery-health-android/",
+        "about": {
+          "@id": "https://zoltan-pallagi.github.io/battery-health-analyzer/#app"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a good battery health percentage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Above 80% is generally fine. Google calls a Pixel battery's health \"Reduced\" when its capacity has dropped below 80%, and rates Pixel 8a and newer to keep 80% at 1,000 charge cycles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my old phone show 100% battery health?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Many manufacturers never update the learned capacity in the battery controller, so it keeps reporting the factory value. Battery Health and Analyzer marks such readings as Low accuracy and checks them against its own measurement from your charges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is the battery health percentage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is an estimate based on what your phone reports, and Battery Health and Analyzer labels each reading as High, Medium or Low accuracy. After at least 3 charges of 20% or more at a normal temperature, the app's own measurement can confirm or question the controller's value."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I check the battery health of a used phone before buying it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Battery Health and Analyzer shows the controller's health percentage and capacity in mAh right after installation. Its own measurement needs a few qualifying charges, so for a quick check rely on the controller value and its accuracy label."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Android show battery health without an app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On some phones. Pixel 8a and newer show a Normal or Reduced status under Settings › Battery › Battery health, and Samsung Galaxy phones have a battery check in the Samsung Members app. Many other phones show no health information at all."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Battery Health and Analyzer",
+            "item": "https://zoltan-pallagi.github.io/battery-health-analyzer/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Check battery health",
+            "item": "https://zoltan-pallagi.github.io/battery-health-analyzer/check-battery-health-android/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/battery-health-analyzer/">Battery Health and Analyzer</a></li>
+      <li aria-current="page">Check battery health</li>
+    </ol>
+  </nav>
+
+  <h1>How to Check Battery Health on Android: Capacity in mAh and Health %</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of Battery Health and Analyzer</p>
+
+  <div class="answer">
+    <p>Battery health is the battery's current full-charge capacity divided by its design capacity: 3771 mAh out of 3785 mAh is 99%. Some phones show a status in Settings, for example Pixel 8a and newer under Settings › Battery › Battery health. On any phone with Android 9 or newer, Battery Health and Analyzer shows the health percentage together with the design and current capacity in mAh, and tracks how it changes over time.</p>
+  </div>
+
+  <h2>Step by step: check battery health</h2>
+  <ol class="steps">
+    <li><strong>Open the Health tab.</strong> Install <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> and open Health. It shows the battery health percentage, a status (Good, Overheat, Cold, Over Voltage or Dead), the design capacity and the current capacity in mAh, and an accuracy label (High, Medium or Low accuracy).</li>
+    <li><strong>Check where the number comes from.</strong> You can switch the headline value between "Battery controller" (the value the phone's battery chip reports) and "App measurement" (the app's own measurement from your charges). Tap "How is battery health measured?" to see why a reading has the accuracy it has.</li>
+    <li><strong>Correct the design capacity if needed.</strong> If the design capacity is wrong for your phone, or a battery with a different capacity was fitted, use "Edit design capacity". All health calculations then use your value.</li>
+    <li><strong>Let the app measure.</strong> Turn on Background Monitoring on the History tab. A charge counts when you charge at least 20% in one go at a normal battery temperature (10–42 °C / 50–108 °F); after 3 such charges the app has its own estimate to check the controller's value against.</li>
+    <li><strong>Follow the wear.</strong> The Wear Estimation chart plots the estimated capacity after each charging session against the design capacity, so you see the trend instead of a single value.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/battery-health-percentage.webp" width="1080" height="2098" alt="Battery Health screen showing 99% health rated Good, measured by the battery controller with medium accuracy, design capacity 3785 mAh versus current capacity 3771 mAh, and 527 charging events">
+    <figcaption>Health tab: 3771 of 3785 mAh is 99% health.</figcaption>
+  </figure>
+
+  <h2>How battery health is measured</h2>
+  <p>A lithium-ion battery slowly loses capacity with every charge cycle and with time and heat. The phone's battery controller keeps a "learned" capacity, an estimate of how much charge the battery can hold now, and the app compares it with the factory design capacity.</p>
+  <p>The controller value has two well-known problems. Many manufacturers never update the learned capacity, so an old phone can report 100% for years – in that case full health means "not updated", not "like new", and the app marks the reading as Low accuracy. And some devices, especially tablets, report a wrong design capacity, which makes the health look far too low.</p>
+  <p>That is why the app also measures for itself. "Charge Counter" reads the battery's charge counter at the start and end of each qualifying charge; "App Calculated" uses the change in battery level and the charging current. Both are estimates: temperature, charging speed and measurement noise affect every reading, so the trend over several charges means more than one value. New batteries also differ from their rated capacity by about ±5%, so a new battery can show slightly more than 100% (the app caps it at 100%).</p>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/wear-estimation-capacity-chart.webp" width="1080" height="2098" loading="lazy" alt="Wear estimation chart with high accuracy showing estimated capacity between about 3650 and 3753 mAh against a 3785 mAh design capacity, based on 29 charging sessions, above 527 charging events and 153.3 charge cycles">
+    <figcaption>Wear estimation: capacity in mAh after each charge.</figcaption>
+  </figure>
+
+  <h2>For the most accurate reading</h2>
+  <ul class="plain">
+    <li>Keep background monitoring on.</li>
+    <li>Now and then, charge at least 20% in one go.</li>
+    <li>Avoid charging while the phone is hot.</li>
+    <li>Check the value when the battery is above 50%; at low levels the rounding error is larger.</li>
+  </ul>
+
+  <h2>Charge cycles</h2>
+  <p>A full charge cycle is 100% of battery capacity used, not necessarily at once: draining from 75% to 25% twice counts as one cycle. The app counts every charging event and converts recorded charging into cycles from the day you install it. Batteries are rated to keep a certain capacity for a number of cycles; Google, for example, rates every Pixel from the Pixel 8a onward to keep 80% capacity at 1,000 cycles.</p>
+
+  <h2>Built-in battery health checks</h2>
+  <p><strong>Pixel:</strong> on Pixel 8a and newer, Settings › Battery › Battery health shows "Normal" or "Reduced" (below 80% capacity), and Settings › About phone › Battery information shows the cycle count. Pixel 6a to Pixel 8 Pro do not show a health status. <strong>Samsung Galaxy:</strong> the Samsung Members app runs a battery check under Support › Phone diagnostics and rates the battery Normal, Weak or Bad. These official checks are the better choice when they exist on your phone, because the manufacturer knows its own battery data. Battery Health and Analyzer is useful when your phone has no built-in check, when you want the capacity in mAh rather than a status word, or when you want to follow the wear over months.</p>
+  <p>Battery drains fast? See <a href="/battery-health-analyzer/battery-drain/">why your Android battery drains fast</a>. Want to test a charger? See <a href="/battery-health-analyzer/charging-speed-test/">how to test charging speed</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>What is a good battery health percentage?</h3>
+    <p>Above 80% is generally fine. Google calls a Pixel battery's health "Reduced" when its capacity has dropped below 80%, and rates Pixel 8a and newer to keep 80% at 1,000 charge cycles.</p>
+
+    <h3>Why does my old phone show 100% battery health?</h3>
+    <p>Many manufacturers never update the learned capacity in the battery controller, so it keeps reporting the factory value. Battery Health and Analyzer marks such readings as Low accuracy and checks them against its own measurement from your charges.</p>
+
+    <h3>How accurate is the battery health percentage?</h3>
+    <p>It is an estimate based on what your phone reports, and Battery Health and Analyzer labels each reading as High, Medium or Low accuracy. After at least 3 charges of 20% or more at a normal temperature, the app's own measurement can confirm or question the controller's value.</p>
+
+    <h3>Can I check the battery health of a used phone before buying it?</h3>
+    <p>Yes. Battery Health and Analyzer shows the controller's health percentage and capacity in mAh right after installation. Its own measurement needs a few qualifying charges, so for a quick check rely on the controller value and its accuracy label.</p>
+
+    <h3>Does Android show battery health without an app?</h3>
+    <p>On some phones. Pixel 8a and newer show a Normal or Reduced status under Settings › Battery › Battery health, and Samsung Galaxy phones have a battery check in the Samsung Members app. Many other phones show no health information at all.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/battery-health-analyzer/app-icon.webp" width="192" height="192" alt="Battery Health and Analyzer app icon">
+      <h2>Check your battery health</h2>
+    </div>
+    <p>Battery Health and Analyzer is free and ad-free on Android 9 and newer and shows battery health %, design and current capacity in mAh, and wear over time.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.developer.zpallagi.batteryanalyzer&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=check-battery-health-android&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dcheck-battery-health-android">Get Battery Health and Analyzer on Google Play</a>
+    <p class="meta"><a href="/battery-health-analyzer/">All features, Free vs Pro and FAQ: Battery Health and Analyzer</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>

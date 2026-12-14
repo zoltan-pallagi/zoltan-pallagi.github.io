@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Is My Phone Fast Charging? Test Charging Speed in W</title>
+  <meta name="description" content="Test if your Android phone is really fast charging: measure the live charging current in mA and power in W, and compare chargers and cables.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/battery-health-analyzer/charging-speed-test/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/battery-health-analyzer/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/battery-health-analyzer/apple-touch-icon.png">
+  <meta property="og:title" content="Is My Phone Fast Charging? Test Charging Speed in W">
+  <meta property="og:description" content="Test if your Android phone is really fast charging: measure the live charging current in mA and power in W, and compare chargers and cables.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/battery-health-analyzer/charging-speed-test/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/battery-health-analyzer/charging-speed-test/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Battery Health and Analyzer icon next to the charging monitor showing current in mA, voltage in V and power in W">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/battery-health-analyzer/charging-speed-test/#article",
+        "headline": "Is My Phone Fast Charging? How to Test Charging Speed on Android",
+        "description": "Test if your Android phone is really fast charging: measure the live charging current in mA and power in W, and compare chargers and cables.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "image": "https://zoltan-pallagi.github.io/img/battery-health-analyzer/charging-speed-test/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/battery-health-analyzer/charging-speed-test/",
+        "about": {
+          "@id": "https://zoltan-pallagi.github.io/battery-health-analyzer/#app"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I know if my phone is fast charging?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Plug in the charger and open the Charging tab in Battery Health and Analyzer: it shows the charging power in W. On a wall (AC) charger, more than 10 W is labeled Fast Charging and more than 25 W Super Fast Charging; standard USB charging below 7.5 W is labeled Standard USB."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the app show fewer watts than my charger's rating?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The app measures the power that reaches the battery, at the battery's voltage. Some power is lost as heat in the phone's charging circuit and some runs the phone itself, and the phone only draws its maximum while the battery is low and cool."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does charging slow down near 100%?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Phones reduce the charging current as the battery fills, and when it gets warm, to protect the battery. Compare chargers below about 50% battery to see their real speed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the cable affect charging speed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Fast charging only works when the charger, the cable and the phone all support it; with an unsuitable cable the phone falls back to a slower mode. Test cables one at a time with the same charger and compare the mA and W values."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a normal charging current in mA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the phone, the charger and the battery level. Slow USB charging is a few hundred mA, as in the 397 mA example above; fast chargers deliver several times more while the battery is low."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Battery Health and Analyzer",
+            "item": "https://zoltan-pallagi.github.io/battery-health-analyzer/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Charging speed test",
+            "item": "https://zoltan-pallagi.github.io/battery-health-analyzer/charging-speed-test/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/battery-health-analyzer/">Battery Health and Analyzer</a></li>
+      <li aria-current="page">Charging speed test</li>
+    </ol>
+  </nav>
+
+  <h1>Is My Phone Fast Charging? How to Test Charging Speed on Android</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of Battery Health and Analyzer</p>
+
+  <div class="answer">
+    <p>To test charging speed, measure the power going into the battery: watts = volts × amps. Plug in the charger and open the Charging tab of Battery Health and Analyzer: it shows the live current in mA, the voltage in V, the power in W, the charger type and the time to full. On a wall (AC) charger the app labels more than 10 W as "Fast Charging" and more than 25 W as "Super Fast Charging".</p>
+  </div>
+
+  <h2>Step by step: test a charger and cable</h2>
+  <ol class="steps">
+    <li><strong>Start with a low battery.</strong> Phones charge fastest when the battery is low and slow down as it fills, so test below about 50% and compare chargers at a similar level.</li>
+    <li><strong>Plug in and open the Charging tab.</strong> In <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> the Charging Monitor shows the current in mA, the voltage in V, the power in W, the charger type (AC, USB or wireless) and the estimated time to full. Live charts plot current, voltage and power.</li>
+    <li><strong>Wait until the values settle</strong>, and keep the screen use the same for every test – a phone that is busy while charging takes part of the power for itself.</li>
+    <li><strong>Read the label.</strong> On AC charging above 10 W the app shows "Fast Charging", above 25 W "Super Fast Charging"; USB charging below 7.5 W shows "Standard USB".</li>
+    <li><strong>Swap one thing at a time.</strong> Try another cable with the same charger, then another charger with the same cable. The combination with the highest mA and W at the same battery level is your fastest.</li>
+    <li><strong>Look at the session afterwards.</strong> With background monitoring on, the History tab lists each charging session with average and maximum charging current, temperature, charger type and mAh charged.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/charging-monitor-current-voltage-power.webp" width="1080" height="2340" alt="Charging Monitor screen on standard USB charging showing 397 mA current, 4.03 V voltage, 1.6 W power, about 2 hours 2 minutes remaining to full, and a rising current chart">
+    <figcaption>Standard USB charging: 397 mA × 4.03 V = 1.6 W.</figcaption>
+  </figure>
+
+  <h2>How the numbers fit together</h2>
+  <p>Power is voltage multiplied by current: 4.03 V × 0.397 A = 1.6 W in the screenshot above, which is slow USB charging. The app measures on the battery side – the current flowing into the battery at the battery's own voltage of roughly 3.5–4.4 V – so a 25 W charger never shows 25 W in the app. Part of the power is lost as heat in the phone's charging circuit and part runs the phone itself.</p>
+  <p>Fast charging needs three things to agree: the charger, the cable and the phone. Without negotiation, USB-C ports commonly supply 5 V at 1.5 A or 3 A (7.5 W or 15 W). USB Power Delivery negotiates higher voltages for up to 100 W, and up to 240 W with the newer Extended Power Range – but your phone only takes what it was designed for. A cheap cable or an old charger quietly falls back to the slow mode.</p>
+  <p>Peak power lasts only a short time. As the battery fills, and when it gets warm, the phone lowers the current to protect the battery, so the last 20% always takes longer.</p>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/charging-history-summary.webp" width="1080" height="2340" loading="lazy" alt="Battery History screen with background monitoring on and a last-24-hours summary: 71% average level, 40% minimum, 95% maximum, 26.9 °C average temperature, 10 minutes average charge duration and 5 sessions, followed by a list of charging sessions">
+    <figcaption>Charging history: compare sessions over days.</figcaption>
+  </figure>
+
+  <h2>Limits</h2>
+  <ul class="plain">
+    <li>Accuracy depends on how your phone's hardware reports current and voltage; some phones update them only every few seconds.</li>
+    <li>The app cannot measure the charger's output directly, only what reaches the battery.</li>
+    <li>Wireless charging gets no speed label in the app; compare its W value with your cable charger instead.</li>
+  </ul>
+
+  <h2>Other options</h2>
+  <p>A <strong>USB-C power meter</strong> plugged between the charger and the cable measures the charger's output in volts, amps and watts, including what the phone itself uses. It is the better tool if you want to verify a charger's rating. An app is the better tool for the question "how fast does my battery actually fill?", and costs nothing. Charging habits also affect battery wear; see <a href="/battery-health-analyzer/check-battery-health-android/">how to check battery health on Android</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I know if my phone is fast charging?</h3>
+    <p>Plug in the charger and open the Charging tab in Battery Health and Analyzer: it shows the charging power in W. On a wall (AC) charger, more than 10 W is labeled Fast Charging and more than 25 W Super Fast Charging; standard USB charging below 7.5 W is labeled Standard USB.</p>
+
+    <h3>Why does the app show fewer watts than my charger's rating?</h3>
+    <p>The app measures the power that reaches the battery, at the battery's voltage. Some power is lost as heat in the phone's charging circuit and some runs the phone itself, and the phone only draws its maximum while the battery is low and cool.</p>
+
+    <h3>Why does charging slow down near 100%?</h3>
+    <p>Phones reduce the charging current as the battery fills, and when it gets warm, to protect the battery. Compare chargers below about 50% battery to see their real speed.</p>
+
+    <h3>Does the cable affect charging speed?</h3>
+    <p>Yes. Fast charging only works when the charger, the cable and the phone all support it; with an unsuitable cable the phone falls back to a slower mode. Test cables one at a time with the same charger and compare the mA and W values.</p>
+
+    <h3>What is a normal charging current in mA?</h3>
+    <p>It depends on the phone, the charger and the battery level. Slow USB charging is a few hundred mA, as in the 397 mA example above; fast chargers deliver several times more while the battery is low.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/battery-health-analyzer/app-icon.webp" width="192" height="192" alt="Battery Health and Analyzer app icon">
+      <h2>Test your charger</h2>
+    </div>
+    <p>Battery Health and Analyzer is free and ad-free on Android 9 and newer and shows charging current in mA, voltage in V, power in W and time to full.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.developer.zpallagi.batteryanalyzer&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=charging-speed-test&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dcharging-speed-test">Get Battery Health and Analyzer on Google Play</a>
+    <p class="meta"><a href="/battery-health-analyzer/">All features, Free vs Pro and FAQ: Battery Health and Analyzer</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>

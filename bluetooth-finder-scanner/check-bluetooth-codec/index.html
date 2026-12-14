@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Check Bluetooth Codec on Android (LDAC, aptX)</title>
+  <meta name="description" content="Check which Bluetooth codec your headphones use on Android – SBC, AAC, aptX, aptX HD or LDAC – with sample rate and bit depth, and what the bit rates mean.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/bluetooth-finder-scanner/check-bluetooth-codec/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/bluetooth-finder-scanner/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/bluetooth-finder-scanner/apple-touch-icon.png">
+  <meta property="og:title" content="How to Check Bluetooth Codec on Android (LDAC, aptX)">
+  <meta property="og:description" content="Check which Bluetooth codec your headphones use on Android – SBC, AAC, aptX, aptX HD or LDAC – with sample rate and bit depth, and what the bit rates mean.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/bluetooth-finder-scanner/check-bluetooth-codec/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/check-bluetooth-codec/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bluetooth Finder and Scanner icon next to the change codec dialog listing SBC, AAC, aptX, aptX HD and LDAC">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/check-bluetooth-codec/#article",
+        "headline": "How to Check Which Bluetooth Codec Your Headphones Use on Android",
+        "description": "Check which Bluetooth codec your headphones use on Android – SBC, AAC, aptX, aptX HD or LDAC – with sample rate and bit depth, and what the bit rates mean.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "image": "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/check-bluetooth-codec/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/check-bluetooth-codec/",
+        "about": {
+          "@id": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/#app"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is LDAC better than aptX?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LDAC has the higher maximum bit rate, 990 kbps against 352 kbps for aptX and 576 kbps for aptX HD. In practice LDAC often runs in its 660 or 330 kbps mode to keep the connection stable, so the difference you hear depends on the headphones, the connection and the recording."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do my headphones only use SBC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A codec works only if both the phone and the headphones support it. Most headphones support only SBC, sometimes aptX; Bluetooth Finder and Scanner lists the codecs supported by each side, so you can see whether a better codec is available at all."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I force LDAC 990 kbps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some Android versions let you set LDAC playback quality in Developer options. Bluetooth Finder and Scanner can switch the codec, sample rate and bit depth only on phones where Android still allows apps to change them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I reset the codec to the default?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unpair the headphones and pair them again; Android then picks its default codec for that device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the app show the battery level of my headphones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. On Android 9 and newer, Bluetooth Finder and Scanner shows the battery level of connected Bluetooth devices that report it, for example 60% for a pair of earbuds."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bluetooth Finder and Scanner",
+            "item": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Check Bluetooth codec",
+            "item": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/check-bluetooth-codec/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a></li>
+      <li aria-current="page">Check Bluetooth codec</li>
+    </ol>
+  </nav>
+
+  <h1>How to Check Which Bluetooth Codec Your Headphones Use on Android</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of Bluetooth Finder and Scanner</p>
+
+  <div class="answer">
+    <p>Android shows the active Bluetooth codec in Developer options under "Bluetooth audio codec". Without turning on Developer options, Bluetooth Finder and Scanner shows the codec your headphones use right now (for example SBC, AAC, aptX, aptX HD or LDAC), its sample rate and bit depth, and which codecs both your phone and your headphones support.</p>
+  </div>
+
+  <h2>Step by step: check the codec in the app</h2>
+  <ol class="steps">
+    <li><strong>Connect your headphones</strong> to the phone as usual and start playing audio.</li>
+    <li><strong>Scan.</strong> Open <a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a> and tap Start on the Devices tab. The card of your connected headphones shows the codec in use, the sample rate (for example 44100 Hz) and, on Android 9 and newer, their battery level.</li>
+    <li><strong>See all supported codecs.</strong> Tap More on the headphones. The window lists the actual codec configuration, every codec configuration, and the codecs supported by the phone and by the headphones.</li>
+    <li><strong>Compare bit rates.</strong> Tap Compare to see the maximum bit rate of each codec next to the one you use.</li>
+    <li><strong>Change the codec (where possible).</strong> If Android allows it on your phone, a Change codec button appears in the More window, where you can pick the codec, the sample rate (44.1, 48, 88.2 or 96 kHz) and the bits per sample (16, 24 or 32). A new codec only works if both the phone and the headphones support it. To go back to the system default, unpair and pair the headphones again.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/nearby-bluetooth-devices-list.webp" width="1080" height="2098" alt="Scan results listing connected earbuds with aptX, AAC and SBC codecs, 44100 Hz sample rate and 60% battery, and a smartwatch using Bluetooth Low Energy with -51 dBm signal">
+    <figcaption>Connected earbuds: codec, sample rate and battery level on the device card.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/change-audio-codec-ldac-aptx.webp" width="1080" height="2098" loading="lazy" alt="Change codec dialog listing SBC, AAC, aptX, aptX HD and LDAC, sample rates from 44100 Hz to 96000 Hz and bit depths of 16, 24 and 32 bit">
+    <figcaption>Change codec, sample rate and bit depth.</figcaption>
+  </figure>
+
+  <h2>How Bluetooth codecs work</h2>
+  <p>Bluetooth cannot carry uncompressed CD-quality audio, so the phone compresses the sound with a codec and the headphones decode it. Both sides must support the same codec; if they do not share a better one, they fall back to SBC, which every Bluetooth headphone supports. The headphones' hint in the app is worth remembering: most headphones support only SBC, sometimes aptX.</p>
+  <p>Maximum bit rates of the common codecs:</p>
+  <table>
+    <thead>
+      <tr><th scope="col">Codec</th><th scope="col">Maximum bit rate</th><th scope="col">Note</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>LDAC</td><td>990 kbps</td><td>Also 660 and 330 kbps modes; the default "best effort" setting switches between them by connection quality</td></tr>
+      <tr><td>aptX HD</td><td>576 kbps</td><td>24-bit audio</td></tr>
+      <tr><td>aptX</td><td>352 kbps</td><td></td></tr>
+      <tr><td>SBC</td><td>328 kbps</td><td>Supported by every Bluetooth headphone</td></tr>
+      <tr><td>AAC</td><td>250 kbps (as in the app's chart)</td><td>Efficient codec, common on Apple and many other headphones</td></tr>
+    </tbody>
+  </table>
+  <p>A higher bit rate is not automatically better sound: LDAC at 990 kbps needs a strong, clean connection, and reviewers report that phones often use a lower LDAC mode.</p>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/codec-bit-rate-comparison.webp" width="1080" height="2098" loading="lazy" alt="Bar chart comparing maximum codec bit rates: LDAC 990 kbps, aptX HD 576 kbps, SSC 512 kbps, aptX 352 kbps, SBC 328 kbps and AAC 250 kbps">
+    <figcaption>Maximum bit rate of each codec in the app.</figcaption>
+  </figure>
+
+  <h2>Limits</h2>
+  <ul class="plain">
+    <li>Codec details are shown for connected Bluetooth audio devices only.</li>
+    <li>Changing the codec is experimental: many newer phones no longer let apps change it, and then the Change codec button does not appear.</li>
+    <li>The app reports what Android reports; some phone makers hide HD codecs entirely.</li>
+  </ul>
+
+  <h2>The built-in way: Developer options</h2>
+  <p>Android has the same information in Developer options. Open Settings › About phone, tap Build number seven times to turn on Developer options, then open Settings › System › Developer options and look for "Bluetooth audio codec" in the networking section. The headphones must be connected first, and the menu names differ between phone makers. This is the better choice if you do not want to install an app; the app is quicker if you check often, want to see the codecs your headphones support, or want the battery level as well.</p>
+  <p>Looking for lost headphones instead? Read <a href="/bluetooth-finder-scanner/find-lost-earbuds/">how to find lost Bluetooth earbuds</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>Is LDAC better than aptX?</h3>
+    <p>LDAC has the higher maximum bit rate, 990 kbps against 352 kbps for aptX and 576 kbps for aptX HD. In practice LDAC often runs in its 660 or 330 kbps mode to keep the connection stable, so the difference you hear depends on the headphones, the connection and the recording.</p>
+
+    <h3>Why do my headphones only use SBC?</h3>
+    <p>A codec works only if both the phone and the headphones support it. Most headphones support only SBC, sometimes aptX; Bluetooth Finder and Scanner lists the codecs supported by each side, so you can see whether a better codec is available at all.</p>
+
+    <h3>Can I force LDAC 990 kbps?</h3>
+    <p>Some Android versions let you set LDAC playback quality in Developer options. Bluetooth Finder and Scanner can switch the codec, sample rate and bit depth only on phones where Android still allows apps to change them.</p>
+
+    <h3>How do I reset the codec to the default?</h3>
+    <p>Unpair the headphones and pair them again; Android then picks its default codec for that device.</p>
+
+    <h3>Can the app show the battery level of my headphones?</h3>
+    <p>Yes. On Android 9 and newer, Bluetooth Finder and Scanner shows the battery level of connected Bluetooth devices that report it, for example 60% for a pair of earbuds.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/bluetooth-finder-scanner/app-icon.webp" width="192" height="192" alt="Bluetooth Finder and Scanner app icon">
+      <h2>See your codec in one tap</h2>
+    </div>
+    <p>Bluetooth Finder and Scanner shows the codec, sample rate, bit depth and battery level of your connected headphones, free on Android 6.0 and newer.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=check-bluetooth-codec&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dcheck-bluetooth-codec">Get Bluetooth Finder and Scanner on Google Play</a>
+    <p class="meta"><a href="/bluetooth-finder-scanner/">All features, Free vs Pro and FAQ: Bluetooth Finder and Scanner</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>

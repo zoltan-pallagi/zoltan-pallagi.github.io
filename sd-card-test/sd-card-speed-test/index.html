@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SD Card Speed Test on Android: Class 10, U3 and V30</title>
+  <meta name="description" content="Test SD card read and write speed in MB/s on Android and see which speed class your card really meets – Class 10, U3, V30 or V90, and why it may be slower.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/sd-card-test/sd-card-speed-test/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/sd-card-test/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/sd-card-test/apple-touch-icon.png">
+  <meta property="og:title" content="SD Card Speed Test on Android: Class 10, U3 and V30">
+  <meta property="og:description" content="Test SD card read and write speed in MB/s on Android and see which speed class your card really meets – Class 10, U3, V30 or V90, and why it may be slower.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/sd-card-test/sd-card-speed-test/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/sd-card-test/sd-card-speed-test/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SD Card Test icon next to a real-time speed graph showing write and read speed in MB/s">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/sd-card-test/sd-card-speed-test/#article",
+        "headline": "How to Test SD Card Speed on Android (and What U3 and V30 Mean)",
+        "description": "Test SD card read and write speed in MB/s on Android and see which speed class your card really meets – Class 10, U3, V30 or V90, and why it may be slower.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "image": "https://zoltan-pallagi.github.io/img/sd-card-test/sd-card-speed-test/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/sd-card-test/sd-card-speed-test/",
+        "about": [
+          {
+            "@id": "https://zoltan-pallagi.github.io/sd-card-test/#free"
+          },
+          {
+            "@id": "https://zoltan-pallagi.github.io/sd-card-test/#pro"
+          }
+        ],
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I test SD card speed on Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open SD Card Test, select the removable SD card, choose All (write then read) and tap Start. The app writes a large test file (4000 MB by default), reads it back and shows the average write and read speed in MB/s with the SD speed class."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do U3 and V30 mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both mean a minimum sustained write speed of 30 MB/s, enough for 4K video. U1 and V10 mean at least 10 MB/s, V60 at least 60 MB/s and V90 at least 90 MB/s."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is my SD card slower than the speed on the label?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The big number on the label is usually the best-case read speed. The real speed also depends on the phone's card reader, and a very slow write speed can be a sign of a fake or worn card."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a short Quick Test enough?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Quick Test in SD Card Test Pro gives a fast overview with a small amount of data; for a removable card it runs a write test only. It is less accurate than the full test, which also needs at least 15 seconds and 1000 MB to rate the speed class."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the speed test damage the SD card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The test writes its own temporary files into free space and deletes them afterwards. Like any write, it uses some of the card's write cycles, so there is no need to run it every day."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "SD Card Test and SD Card Test Pro",
+            "item": "https://zoltan-pallagi.github.io/sd-card-test/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "SD card speed test",
+            "item": "https://zoltan-pallagi.github.io/sd-card-test/sd-card-speed-test/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/sd-card-test/">SD Card Test and SD Card Test Pro</a></li>
+      <li aria-current="page">SD card speed test</li>
+    </ol>
+  </nav>
+
+  <h1>How to Test SD Card Speed on Android (and What U3 and V30 Mean)</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of SD Card Test and SD Card Test Pro</p>
+
+  <div class="answer">
+    <p>To test SD card speed on Android, write a large file to the card and read it back while measuring MB/s. The free SD Card Test app writes 4000 MB by default, shows the average write and read speed, and tells you which speed class the card meets: Class 10, U1 and V10 need at least 10 MB/s sustained write speed, U3 and V30 at least 30 MB/s, V60 at least 60 MB/s and V90 at least 90 MB/s.</p>
+  </div>
+
+  <h2>Step by step: measure the speed</h2>
+  <ol class="steps">
+    <li><strong>Select the storage.</strong> Open <a href="/sd-card-test/">SD Card Test</a> and choose "Removable SD card" (or internal storage to test the phone itself). Make sure there is enough free space for the test file.</li>
+    <li><strong>Choose the test.</strong> Write, Read or All (write then read). All gives both numbers in one run.</li>
+    <li><strong>Tap Start and wait.</strong> The gauge and the live graph show the current and the average speed, for example "8000/8000 MB in 100 s". Keep the app open; the free app stops a running test when you leave it.</li>
+    <li><strong>Read the speed class.</strong> After a write test the app shows which SD speed class the measured average write speed meets and which video quality it suits. A test is classified only if it ran for at least 15 seconds and wrote at least 1000 MB, so very short tests are not rated.</li>
+    <li><strong>Compare.</strong> Every result is saved on the Results tab with date, storage type, test type, speed, file size and run time. Give each card a name to compare them later.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/sd-card-test/real-time-speed-graph.webp" width="810" height="1440" alt="Visualization tab with a real-time speed graph showing the current speed around 85 MB/s and the average speed rising to 80 MB/s over 100 seconds">
+    <figcaption>Live graph: current and average speed in MB/s.</figcaption>
+  </figure>
+
+  <h2>What the speed class markings mean</h2>
+  <p>Speed classes promise a minimum <em>sustained write</em> speed, the figure that matters when a camera records video continuously:</p>
+  <table>
+    <thead>
+      <tr><th scope="col">Marking</th><th scope="col">Minimum sustained write speed</th><th scope="col">Typical use</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Class 2 / Class 4 / Class 6</td><td>2 / 4 / 6 MB/s</td><td>SD video / HD (720p) / Full HD</td></tr>
+      <tr><td>Class 10, U1, V10</td><td>10 MB/s</td><td>Full HD video</td></tr>
+      <tr><td>U3, V30</td><td>30 MB/s</td><td>4K video</td></tr>
+      <tr><td>V60</td><td>60 MB/s</td><td>8K video</td></tr>
+      <tr><td>V90</td><td>90 MB/s</td><td>8K video</td></tr>
+    </tbody>
+  </table>
+  <p>The large "up to" number on the label is usually the best-case <em>read</em> speed in an ideal reader, not the write speed, which is why a card sold as "up to 100 MB/s" can write much slower.</p>
+
+  <figure>
+    <img src="/img/sd-card-test/sd-speed-class-chart.webp" width="810" height="1440" loading="lazy" alt="SD write speed classification bar chart comparing the last write speed with the thresholds for Class 2, 4, 6, C10 U1 V10, C10 U3 V30, V60 and V90, labeled with SD/HD, Full HD, 4K and 8K video">
+    <figcaption>Your write speed against the speed class thresholds.</figcaption>
+  </figure>
+
+  <h2>Why your card may test slower than the label</h2>
+  <ul class="plain">
+    <li><strong>The phone's card reader.</strong> The app measures what your phone achieves; a slow reader limits a fast card.</li>
+    <li><strong>A fake or worn card.</strong> Below 6 MB/s write speed the app shows "Slow card is detected!". To rule out a fake, run <a href="/sd-card-test/check-fake-sd-card/">the fake SD card check</a>.</li>
+    <li><strong>Cached reads.</strong> Android keeps recently used files in memory, which makes a second read look too fast. Run a new write test between two read tests.</li>
+    <li><strong>File system.</strong> FAT32 allows at most 4 GB per file, so large tests on FAT32 cards use several files.</li>
+  </ul>
+
+  <h2>Testing internal storage: eMMC or UFS?</h2>
+  <p>For the phone's built-in storage, the app estimates the memory type from the measured speed: UFS 2.0 from 350 MB/s read or 125 MB/s write, UFS 2.1 from 500 / 150 MB/s, UFS 3.0 from 1000 / 350 MB/s (with at least 8000 MB tested), and eMMC below that.</p>
+
+  <h2>Other options</h2>
+  <p>If the card is for a camera, drone or dashcam, a test on a computer with a fast USB card reader measures the card with less influence from the phone's reader. The phone test is the better choice when the card is used in the phone itself, or when you want to know what speed your phone really gets from it.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I test SD card speed on Android?</h3>
+    <p>Open SD Card Test, select the removable SD card, choose All (write then read) and tap Start. The app writes a large test file (4000 MB by default), reads it back and shows the average write and read speed in MB/s with the SD speed class.</p>
+
+    <h3>What do U3 and V30 mean?</h3>
+    <p>Both mean a minimum sustained write speed of 30 MB/s, enough for 4K video. U1 and V10 mean at least 10 MB/s, V60 at least 60 MB/s and V90 at least 90 MB/s.</p>
+
+    <h3>Why is my SD card slower than the speed on the label?</h3>
+    <p>The big number on the label is usually the best-case read speed. The real speed also depends on the phone's card reader, and a very slow write speed can be a sign of a fake or worn card.</p>
+
+    <h3>Is a short Quick Test enough?</h3>
+    <p>Quick Test in SD Card Test Pro gives a fast overview with a small amount of data; for a removable card it runs a write test only. It is less accurate than the full test, which also needs at least 15 seconds and 1000 MB to rate the speed class.</p>
+
+    <h3>Does the speed test damage the SD card?</h3>
+    <p>No. The test writes its own temporary files into free space and deletes them afterwards. Like any write, it uses some of the card's write cycles, so there is no need to run it every day.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/sd-card-test/app-icon-pro.webp" width="192" height="192" alt="SD Card Test Pro app icon">
+      <h2>Test your SD card speed</h2>
+    </div>
+    <p>SD Card Test is free on Android 6.0 and newer and rates your card from Class 2 to V90. SD Card Test Pro adds fake card detection, Quick Test and CSV export.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.sdcardtester&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=sd-card-speed-test&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dsd-card-speed-test">Get SD Card Test (free)</a>
+    <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.pzolee.sdcardtesterpro&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=sd-card-speed-test&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dsd-card-speed-test">Get SD Card Test Pro</a>
+    <p class="meta"><a href="/sd-card-test/">All features, Free vs Pro and FAQ: SD Card Test and SD Card Test Pro</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>

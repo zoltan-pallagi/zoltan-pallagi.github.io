@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Check if an SD Card Is Fake on Android</title>
+  <meta name="description" content="Check if an SD card is fake with your Android phone: fill it with test data, read it back and compare checksums to find the real capacity. Works like H2testw.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/sd-card-test/check-fake-sd-card/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/sd-card-test/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/sd-card-test/apple-touch-icon.png">
+  <meta property="og:title" content="How to Check if an SD Card Is Fake on Android">
+  <meta property="og:description" content="Check if an SD card is fake with your Android phone: fill it with test data, read it back and compare checksums to find the real capacity. Works like H2testw.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/sd-card-test/check-fake-sd-card/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/sd-card-test/check-fake-sd-card/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SD Card Test Pro icon next to the speed test dashboard with the Verify written data option turned on">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/sd-card-test/check-fake-sd-card/#article",
+        "headline": "How to Check if an SD Card Is Fake (Real Capacity Test on Android)",
+        "description": "Check if an SD card is fake with your Android phone: fill it with test data, read it back and compare checksums to find the real capacity. Works like H2testw.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "image": "https://zoltan-pallagi.github.io/img/sd-card-test/check-fake-sd-card/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/sd-card-test/check-fake-sd-card/",
+        "about": [
+          {
+            "@id": "https://zoltan-pallagi.github.io/sd-card-test/#free"
+          },
+          {
+            "@id": "https://zoltan-pallagi.github.io/sd-card-test/#pro"
+          }
+        ],
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I check the real capacity of my SD card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fill the card with test data and read it back: the amount that comes back unchanged is the real capacity. SD Card Test Pro does this with Verify written data and auto calculation turned on; on a computer, H2testw or F3 do the same."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the free SD Card Test detect a fake SD card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Data verification, which detects fake and damaged cards, is only in SD Card Test Pro. The free app measures speed and speed class and warns when the write speed is below 6 MB/s, which is a common sign of a poor or fake card."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the test delete the files on my SD card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The test only writes its own temporary test files into free space and deletes them afterwards. Back up the card anyway, because a card that is already failing can stop working at any time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does \"Data verification failed\" mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The data read back from the card differs from what was written. The card is fake (its real capacity is smaller than the label), damaged, or the test was stopped before the end. Run it once more; if it fails again, do not store anything important on the card."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my phone show the full capacity if the card is fake?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The phone shows the size that the card's controller reports, and a fake card's controller is programmed to report the label size. Only writing and reading back the whole space reveals the real capacity."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "SD Card Test and SD Card Test Pro",
+            "item": "https://zoltan-pallagi.github.io/sd-card-test/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Check a fake SD card",
+            "item": "https://zoltan-pallagi.github.io/sd-card-test/check-fake-sd-card/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/sd-card-test/">SD Card Test and SD Card Test Pro</a></li>
+      <li aria-current="page">Check a fake SD card</li>
+    </ol>
+  </nav>
+
+  <h1>How to Check if an SD Card Is Fake (Real Capacity Test on Android)</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of SD Card Test and SD Card Test Pro</p>
+
+  <div class="answer">
+    <p>A fake SD card reports a larger capacity than the memory it really has, so the phone's storage settings cannot reveal it. The only reliable check is to fill the card with test data, read everything back and compare: SD Card Test Pro does this on Android with "Verify written data", using a SHA-1 checksum, the same idea as H2testw on Windows and F3 on Linux and macOS.</p>
+  </div>
+
+  <h2>Step by step: verify the real capacity</h2>
+  <ol class="steps">
+    <li><strong>Back up the card.</strong> The test does not touch your files, but a card you suspect may fail at any moment. The test also checks only free space, so for a full check copy your files off and empty the card first.</li>
+    <li><strong>Select the card.</strong> Insert the card, open <a href="/sd-card-test/">SD Card Test Pro</a> and choose "Removable SD card" on the Dashboard. The first time, Android asks you to give access: pick the removable storage in the side menu and tap Select. The card must be formatted as portable storage, not as internal (adoptable) storage.</li>
+    <li><strong>Turn on "Verify written data".</strong> In Settings keep "Enable auto calculation" on, so the test uses almost all free space of the card, and keep the number of files at 1 – verification needs a single file.</li>
+    <li><strong>Run a write and then a read test.</strong> Choose All (write then read) and tap Start. The app writes the test file while it computes a SHA-1 checksum, then reads it back and computes the checksum again.</li>
+    <li><strong>Read the result.</strong> "Data verification successful!" means every byte came back as written: the free space is real. "Data verification failed!" means the card is fake, damaged, or the test was stopped before the end.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/sd-card-test/speed-test-dashboard-verify-data.webp" width="810" height="1440" alt="SD Card Test Pro dashboard with a speed gauge at 80 MB/s, write speed 40 MB/s and read speed 80 MB/s, a progress bar showing 8000 of 8000 MB in 100 seconds, the Verify written data option turned on and the removable SD card selected">
+    <figcaption>Verify written data turned on for the removable SD card.</figcaption>
+  </figure>
+
+  <h2>How fake SD cards work</h2>
+  <p>A fake card has a small memory chip, for example 2 GB, and a controller that is programmed to report a much larger size, such as 128 GB. Your phone, camera and computer believe the controller, so the card looks normal in every storage menu and accepts files. Once the real memory is full, new data overwrites older data or is lost, but no error appears until you open the files – photos that are grey halfway down, videos that stop playing.</p>
+  <p>Because the reported size is the lie, the only proof is to write unique data into the whole space and check that all of it comes back unchanged. A checksum such as SHA-1 makes this check fast and exact: one wrong byte anywhere gives a different checksum.</p>
+  <p>Speed is a second clue. Fake cards are often slow, and SD Card Test warns "Slow card is detected!" when the average write speed is below 6 MB/s. A slow result alone does not prove a card is fake, though; see <a href="/sd-card-test/sd-card-speed-test/">how to test SD card speed</a>.</p>
+
+  <figure>
+    <img src="/img/sd-card-test/test-results-history.webp" width="810" height="1440" loading="lazy" alt="Results tab listing six tests with date, storage type, test type and speed, for example removable SD card write at 30 MB/s and internal storage read at 234 MB/s, with Clear and Export buttons">
+    <figcaption>Results history: compare cards and repeat tests later.</figcaption>
+  </figure>
+
+  <h2>How long the test takes</h2>
+  <p>The full check writes and then reads the whole free space, so the time is the card size divided by its write speed plus the size divided by its read speed. For example, 60,000 MB at 30 MB/s writing and 80 MB/s reading is about 33 minutes plus 13 minutes. Keep the phone plugged in; SD Card Test Pro keeps testing in the background with the screen off.</p>
+
+  <h2>Limits of the test</h2>
+  <ul class="plain">
+    <li>It checks free space only; space taken by your files is not tested.</li>
+    <li>A failed result cannot tell a fake card from a damaged one – in both cases, do not trust the card with data.</li>
+    <li>Data verification is in SD Card Test Pro only. The free SD Card Test measures speed and speed class but cannot detect fake cards.</li>
+    <li>FAT32 allows at most 4 GB per file; the app handles large cards, but exFAT is the usual format for cards over 32 GB.</li>
+  </ul>
+
+  <h2>Other options</h2>
+  <p>On a computer, <strong>H2testw</strong> (Windows) and <strong>F3</strong> (Linux and macOS, with f3write and f3read) use the same write-then-verify method and are free. They are the better choice when the card goes into a camera or drone and you have a PC with a card reader at hand, or when you are checking many cards. SD Card Test Pro is the better choice when the card lives in your phone or you have no computer nearby, because it tests the card in the device that will use it.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I check the real capacity of my SD card?</h3>
+    <p>Fill the card with test data and read it back: the amount that comes back unchanged is the real capacity. SD Card Test Pro does this with Verify written data and auto calculation turned on; on a computer, H2testw or F3 do the same.</p>
+
+    <h3>Can the free SD Card Test detect a fake SD card?</h3>
+    <p>No. Data verification, which detects fake and damaged cards, is only in SD Card Test Pro. The free app measures speed and speed class and warns when the write speed is below 6 MB/s, which is a common sign of a poor or fake card.</p>
+
+    <h3>Will the test delete the files on my SD card?</h3>
+    <p>No. The test only writes its own temporary test files into free space and deletes them afterwards. Back up the card anyway, because a card that is already failing can stop working at any time.</p>
+
+    <h3>What does "Data verification failed" mean?</h3>
+    <p>The data read back from the card differs from what was written. The card is fake (its real capacity is smaller than the label), damaged, or the test was stopped before the end. Run it once more; if it fails again, do not store anything important on the card.</p>
+
+    <h3>Why does my phone show the full capacity if the card is fake?</h3>
+    <p>The phone shows the size that the card's controller reports, and a fake card's controller is programmed to report the label size. Only writing and reading back the whole space reveals the real capacity.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/sd-card-test/app-icon-pro.webp" width="192" height="192" alt="SD Card Test Pro app icon">
+      <h2>Check your SD card</h2>
+    </div>
+    <p>SD Card Test Pro verifies every written byte with a SHA-1 checksum on Android 6.0 and newer. The free SD Card Test measures speed only.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.sdcardtesterpro&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=check-fake-sd-card&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dcheck-fake-sd-card">Get SD Card Test Pro on Google Play</a>
+    <p class="meta"><a href="/sd-card-test/">All features, Free vs Pro and FAQ: SD Card Test and SD Card Test Pro</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>

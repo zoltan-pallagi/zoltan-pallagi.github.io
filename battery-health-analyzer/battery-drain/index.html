@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Is My Android Battery Draining Fast? Find the Cause</title>
+  <meta name="description" content="Find out why your Android battery drains fast: screen-on time, apps, discharge current in mA and a worn battery with less mAh. Step-by-step checks and fixes.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/battery-health-analyzer/battery-drain/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/battery-health-analyzer/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/battery-health-analyzer/apple-touch-icon.png">
+  <meta property="og:title" content="Why Is My Android Battery Draining Fast? Find the Cause">
+  <meta property="og:description" content="Find out why your Android battery drains fast: screen-on time, apps, discharge current in mA and a worn battery with less mAh. Step-by-step checks and fixes.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/battery-health-analyzer/battery-drain/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/battery-health-analyzer/battery-drain/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Battery Health and Analyzer icon next to home screen widgets showing battery level, current in mA, voltage, temperature and power">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/battery-health-analyzer/battery-drain/#article",
+        "headline": "Why Is My Android Battery Draining So Fast? How to Find the Cause",
+        "description": "Find out why your Android battery drains fast: screen-on time, apps, discharge current in mA and a worn battery with less mAh. Step-by-step checks and fixes.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "image": "https://zoltan-pallagi.github.io/img/battery-health-analyzer/battery-drain/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/battery-health-analyzer/battery-drain/",
+        "about": {
+          "@id": "https://zoltan-pallagi.github.io/battery-health-analyzer/#app"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I see which app is draining my battery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open Settings › Battery › Battery usage (on Samsung: Battery and device care › Battery) to see apps ranked by power use, with foreground and background use per app. Battery Health and Analyzer adds the apps with the most screen-on time today and the live discharge current in mA."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a worn battery drain faster?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A worn battery does not use more power, but it holds less: at 80% health it stores about 80% of its design capacity in mAh, so the phone runs out about 20% sooner with the same use. Battery Health and Analyzer shows the design and current capacity side by side."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my battery drain overnight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With the screen off, drain comes from apps syncing or tracking location in the background and from a weak mobile signal. Check the background use of each app in Android's Battery usage list and compare the discharge current in mA at night with the current during the day."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a negative current (mA) normal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. In Battery Health and Analyzer a negative current means the battery is supplying power to the phone, and a positive current means it is charging. The larger the negative number, the faster the battery drains."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I replace my battery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When the runtime no longer covers your day. Google calls a Pixel battery's health \"Reduced\" when its capacity has dropped below 80%; Battery Health and Analyzer shows the health percentage and the capacity in mAh for any phone with Android 9 or newer."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Battery Health and Analyzer",
+            "item": "https://zoltan-pallagi.github.io/battery-health-analyzer/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Battery draining fast",
+            "item": "https://zoltan-pallagi.github.io/battery-health-analyzer/battery-drain/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/battery-health-analyzer/">Battery Health and Analyzer</a></li>
+      <li aria-current="page">Battery draining fast</li>
+    </ol>
+  </nav>
+
+  <h1>Why Is My Android Battery Draining So Fast? How to Find the Cause</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of Battery Health and Analyzer</p>
+
+  <div class="answer">
+    <p>Fast battery drain on Android usually has one of four causes: a long screen-on time, an app working in the background, a weak network signal or heat, or a worn battery that holds fewer mAh than when it was new. Check the apps in Settings › Battery › Battery usage, then use Battery Health and Analyzer to see your screen-on time, the live discharge current in mA, and your battery health percentage.</p>
+  </div>
+
+  <h2>Step by step: find what drains your battery</h2>
+  <ol class="steps">
+    <li><strong>Check Android's battery usage list.</strong> Open Settings › Battery › Battery usage (on Samsung: Settings › Battery and device care › Battery). Apps are ranked by their share of power; tap one to see foreground and background use. An app with high background use that you rarely open is the first suspect.</li>
+    <li><strong>Check your screen-on time.</strong> Open <a href="/battery-health-analyzer/">Battery Health and Analyzer</a>. The Dashboard shows Screen On Time for today (since midnight) and since the last charge, and "Top Apps Today" lists the apps with the most screen time. Allow Usage Access when the app asks; without it, Android does not share screen time with apps.</li>
+    <li><strong>Watch the current in mA.</strong> The Dashboard and the widgets show the battery current; a negative value means the battery is powering the phone, and the bigger the number, the faster it drains. Compare the value with the screen off, idle on the home screen and in the app you suspect.</li>
+    <li><strong>Check the battery health.</strong> On the Health tab, compare the design capacity with the current capacity in mAh. A battery at 80% health runs for about 80% of the time it did when new, with the same use.</li>
+    <li><strong>Keep a history.</strong> Turn on Background Monitoring on the History tab. The app then records each charging session and the screen-on time before charging, so you can see whether drain gets worse over the days.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/home-screen-battery-widgets.webp" width="720" height="1399" alt="Home screen with Battery Health and Analyzer widgets showing 31% battery level, 405 mA current, 3.50 V voltage, 31.6 °C temperature and -1.4 W power">
+    <figcaption>Widgets: current in mA and power in W; negative power means the battery is discharging.</figcaption>
+  </figure>
+
+  <h2>How to read the numbers</h2>
+  <p>Runtime is simple division: battery capacity in mAh divided by the average current in mA gives hours. A 4000 mAh battery drained at an average of 400 mA lasts about 10 hours; at 800 mA, about 5 hours. Anything that doubles the current halves the runtime.</p>
+  <p>The usual reasons the current goes up:</p>
+  <ul class="plain">
+    <li><strong>Screen on.</strong> The display is one of the largest consumers, especially at high brightness; long screen-on time alone explains most "my battery is gone by evening" cases.</li>
+    <li><strong>Background apps.</strong> Apps that sync, track location or play media keep the processor and radios awake with the screen off.</li>
+    <li><strong>Weak signal.</strong> With poor mobile or WiFi reception, the phone transmits with more power and searches for a network more often.</li>
+    <li><strong>Heat.</strong> Gaming, navigation and fast charging warm the battery; a hot battery also ages faster.</li>
+    <li><strong>A worn battery.</strong> A battery that holds 3000 mAh instead of its original 4000 mAh empties 25% sooner with exactly the same use.</li>
+  </ul>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/battery-health-percentage.webp" width="1080" height="2098" loading="lazy" alt="Battery Health screen showing 99% health rated Good, measured by the battery controller with medium accuracy, design capacity 3785 mAh versus current capacity 3771 mAh, and 527 charging events">
+    <figcaption>Health tab: design capacity vs. current capacity in mAh.</figcaption>
+  </figure>
+
+  <h2>What the app cannot tell you</h2>
+  <ul class="plain">
+    <li>"Top Apps Today" is ranked by screen-on time, not by energy; an app draining the battery in the background with the screen off appears in Android's Battery usage list instead.</li>
+    <li>Current and voltage readings depend on how your phone's hardware reports them, and some phones update them only every few seconds.</li>
+    <li>History starts when you install the app and turn on background monitoring; earlier drain is not known.</li>
+  </ul>
+
+  <h2>Other options</h2>
+  <p>Android's own <strong>Battery usage</strong> page is the best place to blame a single app, because it measures energy per app. On Pixel phones you can also choose "View by systems" to see system components. Samsung's <strong>Samsung Members</strong> app has a Phone diagnostics battery check that rates the battery Normal, Weak or Bad. Battery Health and Analyzer adds what these pages do not show: the live current in mA, the capacity in mAh and how it changes over months. If the health is low, read <a href="/battery-health-analyzer/check-battery-health-android/">how to check battery health on Android</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I see which app is draining my battery?</h3>
+    <p>Open Settings › Battery › Battery usage (on Samsung: Battery and device care › Battery) to see apps ranked by power use, with foreground and background use per app. Battery Health and Analyzer adds the apps with the most screen-on time today and the live discharge current in mA.</p>
+
+    <h3>Does a worn battery drain faster?</h3>
+    <p>A worn battery does not use more power, but it holds less: at 80% health it stores about 80% of its design capacity in mAh, so the phone runs out about 20% sooner with the same use. Battery Health and Analyzer shows the design and current capacity side by side.</p>
+
+    <h3>Why does my battery drain overnight?</h3>
+    <p>With the screen off, drain comes from apps syncing or tracking location in the background and from a weak mobile signal. Check the background use of each app in Android's Battery usage list and compare the discharge current in mA at night with the current during the day.</p>
+
+    <h3>Is a negative current (mA) normal?</h3>
+    <p>Yes. In Battery Health and Analyzer a negative current means the battery is supplying power to the phone, and a positive current means it is charging. The larger the negative number, the faster the battery drains.</p>
+
+    <h3>When should I replace my battery?</h3>
+    <p>When the runtime no longer covers your day. Google calls a Pixel battery's health "Reduced" when its capacity has dropped below 80%; Battery Health and Analyzer shows the health percentage and the capacity in mAh for any phone with Android 9 or newer.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/battery-health-analyzer/app-icon.webp" width="192" height="192" alt="Battery Health and Analyzer app icon">
+      <h2>Find your battery drain</h2>
+    </div>
+    <p>Battery Health and Analyzer is free and ad-free on Android 9 and newer: screen-on time, top apps, discharge current in mA and battery health in one app.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.developer.zpallagi.batteryanalyzer&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=battery-drain&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dbattery-drain">Get Battery Health and Analyzer on Google Play</a>
+    <p class="meta"><a href="/battery-health-analyzer/">All features, Free vs Pro and FAQ: Battery Health and Analyzer</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>

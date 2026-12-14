@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLE Scanner for Android: See Nearby BLE Devices</title>
+  <meta name="description" content="See every Bluetooth Low Energy device near you on Android: name, address, vendor, signal in dBm and GATT details, plus what a BLE scan can and cannot show.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/bluetooth-finder-scanner/ble-scanner/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/bluetooth-finder-scanner/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/bluetooth-finder-scanner/apple-touch-icon.png">
+  <meta property="og:title" content="BLE Scanner for Android: See Nearby BLE Devices">
+  <meta property="og:description" content="See every Bluetooth Low Energy device near you on Android: name, address, vendor, signal in dBm and GATT details, plus what a BLE scan can and cannot show.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/bluetooth-finder-scanner/ble-scanner/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/ble-scanner/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bluetooth Finder and Scanner icon next to a scan result list of nearby Bluetooth and BLE devices">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/ble-scanner/#article",
+        "headline": "How to Scan Nearby Bluetooth Low Energy (BLE) Devices on Android",
+        "description": "See every Bluetooth Low Energy device near you on Android: name, address, vendor, signal in dBm and GATT details, plus what a BLE scan can and cannot show.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "image": "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/ble-scanner/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/ble-scanner/",
+        "about": {
+          "@id": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/#app"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the difference between Bluetooth Classic and BLE?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bluetooth Classic is used for continuous connections such as audio to headphones, and a classic device can be found by a scan only while it is discoverable. Bluetooth Low Energy (BLE) is used by smartwatches, fitness bands, sensors and trackers; BLE devices advertise themselves with short packets, so a scanner can see them without pairing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do some BLE devices have no name?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A BLE device decides what to put into its advertising packets, and many devices send no name to save space or for privacy. Bluetooth Finder and Scanner then shows the device's address, vendor and signal strength instead."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the same device appear with a different address?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Many phones, earbuds and trackers use private Bluetooth addresses that change regularly, so that they cannot be followed by their address. After a change the device appears as a new entry in the scan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a BLE scanner detect AirTags or other trackers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A tracker that is advertising appears in a BLE scan like any other device, but Bluetooth Finder and Scanner does not label devices as trackers. To check for unknown trackers moving with you, use Android's built-in Unknown tracker alerts and its Scan now button."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a BLE scanner need location or Nearby devices permission?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Android treats Bluetooth scan results as location data, so on Android 12 and newer every scanner app needs the Nearby devices permission, and on Android 11 and older it needs precise location with Location turned on."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bluetooth Finder and Scanner",
+            "item": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "BLE scanner",
+            "item": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/ble-scanner/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a></li>
+      <li aria-current="page">BLE scanner</li>
+    </ol>
+  </nav>
+
+  <h1>How to Scan Nearby Bluetooth Low Energy (BLE) Devices on Android</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of Bluetooth Finder and Scanner</p>
+
+  <div class="answer">
+    <p>A BLE scanner app lists the Bluetooth Low Energy devices that are advertising around you. Bluetooth Finder and Scanner scans BLE and Bluetooth Classic devices (Bluetooth 4.0–5.3) and shows each one's name, Bluetooth address, vendor, device type and signal strength in dBm; for a single device it can read its GATT details such as manufacturer, model number and firmware revision.</p>
+  </div>
+
+  <h2>Step by step: scan BLE devices</h2>
+  <ol class="steps">
+    <li><strong>Allow the permission.</strong> Open <a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a> and allow Nearby devices (Android 12 and newer) or precise location (Android 11 and older, with Location on). Without it, Android returns no scan results to any app.</li>
+    <li><strong>Start the scan.</strong> On the Devices tab tap Start. Connected, paired and unknown devices appear with type, name, address, protocol (Classic or BLE), vendor and signal strength. New devices are highlighted.</li>
+    <li><strong>Narrow the list.</strong> Sort by RSSI to see the closest devices first, or filter by device type and time. Pro adds filters by name, address, vendor and signal strength, and can restart the scan automatically so the list stays live.</li>
+    <li><strong>Read the GATT details.</strong> Open More on a BLE device. The app connects to it and reads its GATT characteristics, for example manufacturer name, model number, serial, hardware, firmware and software revision, and whether it measures heart rate. This can take 15 seconds or more and only works with devices that accept connections.</li>
+    <li><strong>Locate a device.</strong> Tap Device finder to follow its signal strength in dBm, or turn on "Play beep signal when found during scanning" for a device you want to notice.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/nearby-bluetooth-devices-list.webp" width="1080" height="2098" alt="Scan results listing connected earbuds with aptX, AAC and SBC codecs, 44100 Hz sample rate and 60% battery, and a smartwatch using Bluetooth Low Energy with -51 dBm signal">
+    <figcaption>Scan results: protocol, codec, battery level and signal strength per device.</figcaption>
+  </figure>
+
+  <h2>How a BLE scan works</h2>
+  <p>A Bluetooth Low Energy device announces itself with short advertising packets several times per second or less often, depending on the device. A scanner simply listens on the BLE advertising channels and collects these packets, so it sees a device without pairing or connecting to it. Each packet comes with the device's address and the signal strength the phone measured (RSSI, in dBm); the name and other data are included only if the device chooses to send them.</p>
+  <p>Bluetooth Classic works differently: a classic device answers a discovery scan only while it is in discoverable mode, which is why headphones are easier to find in pairing mode. Bluetooth Finder and Scanner runs both kinds of scan and marks each device's protocol in the list.</p>
+  <p>GATT (Generic Attribute Profile) is the data structure a BLE device exposes after a connection. Reading it is how the app shows a device's manufacturer, model and firmware.</p>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/device-finder-signal-strength-meter.webp" width="1080" height="2098" loading="lazy" alt="Device finder screen showing a current signal strength of -4 dBm for Grado GW100 earbuds, a sound finder switch, a blurred map of the last known location and a live signal strength chart">
+    <figcaption>Device finder: the dBm value and the chart rise as you get closer.</figcaption>
+  </figure>
+
+  <h2>What a BLE scan cannot show</h2>
+  <ul class="plain">
+    <li><strong>Devices that do not advertise.</strong> Many devices stop advertising while they are connected to their own phone, so a scan may miss them.</li>
+    <li><strong>Stable identities.</strong> Many phones, earbuds and trackers use private, regularly changing Bluetooth addresses, so the same device can appear under a new address later.</li>
+    <li><strong>Names.</strong> A lot of BLE devices advertise no name at all; then only the address, vendor and signal are shown.</li>
+    <li><strong>Exact distance or position.</strong> Signal strength tells you closer or farther, not meters, because walls and bodies weaken the signal.</li>
+  </ul>
+
+  <h2>Looking for a tracker that follows you?</h2>
+  <p>Bluetooth Finder and Scanner lists advertising BLE devices but does not label a device as a tracker. Android has a built-in tool for this: on Android 12 and newer, open Settings › Safety &amp; emergency › Unknown tracker alerts and tap Scan now. Google says the manual scan takes about 10 seconds, and that a tracker found this way is near you but did not necessarily travel with you. Menu names can differ by phone maker. Use the built-in alerts first for safety questions; use a BLE scanner when you want to see every device, its vendor and its signal.</p>
+  <p>Lost a device rather than looking for one? See <a href="/bluetooth-finder-scanner/find-lost-earbuds/">how to find lost Bluetooth earbuds</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>What is the difference between Bluetooth Classic and BLE?</h3>
+    <p>Bluetooth Classic is used for continuous connections such as audio to headphones, and a classic device can be found by a scan only while it is discoverable. Bluetooth Low Energy (BLE) is used by smartwatches, fitness bands, sensors and trackers; BLE devices advertise themselves with short packets, so a scanner can see them without pairing.</p>
+
+    <h3>Why do some BLE devices have no name?</h3>
+    <p>A BLE device decides what to put into its advertising packets, and many devices send no name to save space or for privacy. Bluetooth Finder and Scanner then shows the device's address, vendor and signal strength instead.</p>
+
+    <h3>Why does the same device appear with a different address?</h3>
+    <p>Many phones, earbuds and trackers use private Bluetooth addresses that change regularly, so that they cannot be followed by their address. After a change the device appears as a new entry in the scan.</p>
+
+    <h3>Can a BLE scanner detect AirTags or other trackers?</h3>
+    <p>A tracker that is advertising appears in a BLE scan like any other device, but Bluetooth Finder and Scanner does not label devices as trackers. To check for unknown trackers moving with you, use Android's built-in Unknown tracker alerts and its Scan now button.</p>
+
+    <h3>Why does a BLE scanner need location or Nearby devices permission?</h3>
+    <p>Android treats Bluetooth scan results as location data, so on Android 12 and newer every scanner app needs the Nearby devices permission, and on Android 11 and older it needs precise location with Location turned on.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/bluetooth-finder-scanner/app-icon.webp" width="192" height="192" alt="Bluetooth Finder and Scanner app icon">
+      <h2>Scan BLE devices around you</h2>
+    </div>
+    <p>Bluetooth Finder and Scanner is free for Android 6.0 and newer, scans BLE and Classic devices from Bluetooth 4.0 to 5.3, and reads GATT details.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=ble-scanner&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dble-scanner">Get Bluetooth Finder and Scanner on Google Play</a>
+    <p class="meta"><a href="/bluetooth-finder-scanner/">All features, Free vs Pro and FAQ: Bluetooth Finder and Scanner</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>
