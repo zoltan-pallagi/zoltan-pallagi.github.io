@@ -69,7 +69,7 @@
             "name": "Can I force LDAC 990 kbps?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Some Android versions let you set LDAC playback quality in Developer options. Bluetooth Finder and Scanner can switch the codec, sample rate and bit depth only on phones where Android still allows apps to change them."
+              "text": "Some Android versions let you set LDAC playback quality in Developer options. Bluetooth Finder and Scanner can switch the codec, sample rate and bit depth on Android 9 and newer where the phone manufacturer allows apps to change them, which differs from phone to phone."
             }
           },
           {
@@ -140,7 +140,7 @@
     <li><strong>Scan.</strong> Open <a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a> and tap Start on the Devices tab. The card of your connected headphones shows the codec in use, the sample rate (for example 44100 Hz) and, on Android 9 and newer, their battery level.</li>
     <li><strong>See all supported codecs.</strong> Tap More on the headphones. The window lists the actual codec configuration, every codec configuration, and the codecs supported by the phone and by the headphones.</li>
     <li><strong>Compare bit rates.</strong> Tap Compare to see the maximum bit rate of each codec next to the one you use.</li>
-    <li><strong>Change the codec (where possible).</strong> If Android allows it on your phone, a Change codec button appears in the More window, where you can pick the codec, the sample rate (44.1, 48, 88.2 or 96 kHz) and the bits per sample (16, 24 or 32). A new codec only works if both the phone and the headphones support it. To go back to the system default, unpair and pair the headphones again.</li>
+    <li><strong>Change the codec (where possible).</strong> On Android 9 and newer, if your phone's manufacturer allows it, a Change codec button appears in the More window, where you can pick the codec, the sample rate (44.1, 48, 88.2 or 96 kHz) and the bits per sample (16, 24 or 32). A new codec only works if both the phone and the headphones support it. To go back to the system default, unpair and pair the headphones again.</li>
   </ol>
 
   <figure>
@@ -178,7 +178,7 @@
   <h2>Limits</h2>
   <ul class="plain">
     <li>Codec details are shown for connected Bluetooth audio devices only.</li>
-    <li>Changing the codec is experimental: many newer phones no longer let apps change it, and then the Change codec button does not appear.</li>
+    <li>Changing the codec is experimental and depends on the phone manufacturer: it works on many phones, including new ones, but where the manufacturer does not allow it, the Change codec button does not appear.</li>
     <li>The app reports what Android reports; some phone makers hide HD codecs entirely.</li>
   </ul>
 
@@ -195,7 +195,7 @@
     <p>A codec works only if both the phone and the headphones support it. Most headphones support only SBC, sometimes aptX; Bluetooth Finder and Scanner lists the codecs supported by each side, so you can see whether a better codec is available at all.</p>
 
     <h3>Can I force LDAC 990 kbps?</h3>
-    <p>Some Android versions let you set LDAC playback quality in Developer options. Bluetooth Finder and Scanner can switch the codec, sample rate and bit depth only on phones where Android still allows apps to change them.</p>
+    <p>Some Android versions let you set LDAC playback quality in Developer options. Bluetooth Finder and Scanner can switch the codec, sample rate and bit depth on Android 9 and newer where the phone manufacturer allows apps to change them, which differs from phone to phone.</p>
 
     <h3>How do I reset the codec to the default?</h3>
     <p>Unpair the headphones and pair them again; Android then picks its default codec for that device.</p>
