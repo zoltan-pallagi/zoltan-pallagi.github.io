@@ -29,7 +29,7 @@
         "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner"],
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "ratingCount": "13600", "bestRating": "5" },
-        "author": { "@type": "Person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/about/" },
+        "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
         "screenshot": [
           "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/device-finder-signal-strength-meter.webp",
           "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/nearby-bluetooth-devices-list.webp",
@@ -47,10 +47,12 @@
           "Battery level of connected Bluetooth devices (Android 9+)",
           "Pair, unpair, connect and disconnect devices",
           "Rename devices, change device type, favorites",
-          "Filters and sorting by RSSI, address, name, vendor",
+          "Filters by device type and time; sorting by RSSI, address, name, vendor",
+          "Filters by name, address, vendor and signal strength (Pro)",
+          "Automatic scan restart (Pro)",
           "New device highlighting",
           "Scan history replay",
-          "Charts and database export"
+          "Distribution charts and database export (Pro)"
         ]
       },
       {
@@ -89,7 +91,7 @@
           {
             "@type": "Question",
             "name": "Is Bluetooth Finder and Scanner free?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, the app is free to download and use, and it shows ads. An optional Pro upgrade, available as a one-time purchase or a subscription, removes the ads and unlocks unlimited device customization, the full scan history and data export." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, the app is free to download and use, and it shows ads. An optional Pro upgrade, available as a one-time purchase or a subscription, removes the ads and unlocks unlimited device customization, the full scan history, extra filters, automatic scan restart, distribution charts and data export." }
           },
           {
             "@type": "Question",
@@ -118,7 +120,7 @@
     </ol>
   </nav>
 
-  <div class="app-head">
+  <div class="app-head page-head">
     <img class="app-icon lg" src="/img/bluetooth-finder-scanner/app-icon.webp" width="192" height="192" alt="Bluetooth Finder and Scanner app icon">
     <h1>Bluetooth Finder and Scanner – Find Lost Earbuds and Scan Nearby Devices</h1>
   </div>
@@ -150,13 +152,13 @@
   <h2>Features</h2>
 
   <h3>Find a lost Bluetooth device by signal strength</h3>
-  <p>The Device finder shows the selected device's signal strength in dBm and a live chart of it. Walk around like in the game "hot and cold": the value rises as you get closer and is highest (near 0 dBm) where the device is. For connected headphones, the sound finder plays loud beeps in them so you can hear where they are.</p>
+  <p>The Device finder shows the selected device's signal strength in dBm and a live chart of it. Walk around like in the game "hot and cold": the value rises as you get closer and is highest (near 0 dBm) where the device is. For connected headphones, the sound finder plays loud beeps in them so you can hear where they are. Pro also lets you choose the finder method (BLE, GATT or discovery) and the beep sound, and export the measured signal data.</p>
 
   <h3>Last known location (optional, experimental)</h3>
   <p>If you turn this feature on and allow location access, the app saves your phone's GPS position each time a Bluetooth device connects or disconnects, and shows the last one on a map with a "tap to navigate" link. It only records events after you enable it, it is not live tracking, and the positions are stored only on your phone.</p>
 
   <h3>Scan all nearby Bluetooth devices</h3>
-  <p>The scanner lists connected, paired and unknown devices – Classic and BLE, Bluetooth 4.0 to 5.3 – with type, name, Bluetooth address, protocol, vendor, services and signal strength (RSSI). New devices are highlighted, and you can filter by device type, name and time and sort by RSSI, address, name, vendor and more. Scans restart automatically if you want.</p>
+  <p>The scanner lists connected, paired and unknown devices – Classic and BLE, Bluetooth 4.0 to 5.3 – with type, name, Bluetooth address, protocol, vendor, services and signal strength (RSSI). New devices are highlighted, and you can filter by device type and time and sort by RSSI, address, name, vendor and more. Pro adds filters by name, address, vendor and signal strength, and can restart the scan automatically when it finishes.</p>
 
   <figure>
     <img src="/img/bluetooth-finder-scanner/nearby-bluetooth-devices-list.webp" width="1080" height="2098" loading="lazy" alt="Scan results listing connected earbuds with aptX, AAC and SBC codecs, 44100 Hz sample rate and 60% battery, and a smartwatch using Bluetooth Low Energy with -51 dBm signal">
@@ -188,7 +190,7 @@
   <p>Pair and unpair devices, connect to them, save favorites, rename a device, change its device type, pin it to the top of the list, hide it from future scans or have the phone beep when it is found during a scan. Device details include the class code, device group, encryption state and BLE GATT characteristics.</p>
 
   <h3>History, charts and export</h3>
-  <p>Every scan is saved, so you can replay any past scan and see which devices were around and when a device was first seen. Charts show, for example, how the found devices are distributed by device group, and the database can be exported for further processing.</p>
+  <p>Every scan is saved, so you can replay past scans (the last 2 in the free app, all in Pro) and see which devices were around and when a device was first seen. A bar chart shows the devices found across scans; Pro adds distribution charts by device group, vendor and signal strength (the free app shows them with example data) and exports the database for further processing.</p>
 
   <h2>Who it is for</h2>
   <ul class="plain">
@@ -215,10 +217,15 @@
     </thead>
     <tbody>
       <tr><td>Device finder, scanning, codec info, pairing</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Filter by device type and time, sorting</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Filter by name, address, vendor and signal strength</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Automatic scan restart</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Device finder method (BLE, GATT, discovery) and beep sound</td><td>Default</td><td>Selectable</td></tr>
+      <tr><td>Distribution charts (device group, vendor, signal)</td><td>Example data</td><td>Yes</td></tr>
       <tr><td>Ads</td><td>Yes</td><td>No ads</td></tr>
       <tr><td>Device customization (rename, change type)</td><td>Up to 2 devices</td><td>Unlimited</td></tr>
       <tr><td>Replay scan history</td><td>Last 2 scans</td><td>All scans</td></tr>
-      <tr><td>Database export</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Database and finder data export</td><td>No</td><td>Yes</td></tr>
       <tr><td>Price</td><td>Free</td><td>One-time purchase or subscription</td></tr>
     </tbody>
   </table>
@@ -244,7 +251,7 @@
     <p>Yes, on Android 9 and newer the app shows the battery level of connected Bluetooth devices that report it. On Android 8.1 and older this information is not available.</p>
 
     <h3>Is Bluetooth Finder and Scanner free?</h3>
-    <p>Yes, the app is free to download and use, and it shows ads. An optional Pro upgrade, available as a one-time purchase or a subscription, removes the ads and unlocks unlimited device customization, the full scan history and data export.</p>
+    <p>Yes, the app is free to download and use, and it shows ads. An optional Pro upgrade, available as a one-time purchase or a subscription, removes the ads and unlocks unlimited device customization, the full scan history, extra filters, automatic scan restart, distribution charts and data export.</p>
 
     <h3>Which Android version does it need?</h3>
     <p>Bluetooth Finder and Scanner runs on Android 6.0 and newer. Showing the battery level of connected devices needs Android 9 or newer.</p>

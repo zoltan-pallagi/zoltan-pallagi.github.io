@@ -54,3 +54,9 @@ footer { font-size: 0.85rem; color: #777; margin-top: 48px; border-top: 1px soli
   .app-text { flex: 1; }
   .app-shot { align-self: flex-start; }
 }
+
+/* App page header: icon above the H1 on narrow screens */
+@media (max-width: 520px) {
+  .page-head { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .page-head h1 { font-size: 1.5rem; }
+}

@@ -28,7 +28,7 @@
         "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.sdcardtester",
         "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.sdcardtester"],
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "author": { "@type": "Person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/about/" },
+        "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
         "screenshot": [
           "https://zoltan-pallagi.github.io/img/sd-card-test/sd-speed-class-chart.webp",
           "https://zoltan-pallagi.github.io/img/sd-card-test/real-time-speed-graph.webp",
@@ -56,7 +56,7 @@
         "url": "https://zoltan-pallagi.github.io/sd-card-test/",
         "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.sdcardtesterpro",
         "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.sdcardtesterpro"],
-        "author": { "@type": "Person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/about/" },
+        "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
         "screenshot": [
           "https://zoltan-pallagi.github.io/img/sd-card-test/speed-test-dashboard-verify-data.webp",
           "https://zoltan-pallagi.github.io/img/sd-card-test/sd-speed-class-chart.webp"
@@ -137,7 +137,7 @@
     </ol>
   </nav>
 
-  <div class="app-head">
+  <div class="app-head page-head">
     <img class="app-icon lg" src="/img/sd-card-test/app-icon-pro.webp" width="192" height="192" alt="SD Card Test Pro app icon">
     <h1>SD Card Test and SD Card Test Pro – Test SD Card Speed and Detect Fake Cards</h1>
   </div>
@@ -188,8 +188,8 @@
       <tr><th scope="col">Average write speed</th><th scope="col">Speed class</th><th scope="col">Video</th></tr>
     </thead>
     <tbody>
-      <tr><td>2–3.99 MB/s</td><td>Class 2</td><td>SD / HD</td></tr>
-      <tr><td>4–5.99 MB/s</td><td>Class 4</td><td>SD / HD</td></tr>
+      <tr><td>2–3.99 MB/s</td><td>Class 2</td><td>SD</td></tr>
+      <tr><td>4–5.99 MB/s</td><td>Class 4</td><td>HD (720p)</td></tr>
       <tr><td>6–9.99 MB/s</td><td>Class 6</td><td>Full HD</td></tr>
       <tr><td>10–29.99 MB/s</td><td>Class 10, UHS-I (U1), V10</td><td>Full HD</td></tr>
       <tr><td>30–59.99 MB/s</td><td>Class 10, UHS-I (U3), V30</td><td>4K</td></tr>
@@ -234,7 +234,7 @@
     <li>FAT32 allows at most 4 GB per file, so large tests on FAT32 cards use several files.</li>
     <li>A card formatted as adoptable storage may not be directly accessible; move the app to it or format the card as portable storage.</li>
     <li>Run a new write test between two read tests: Android caches files in memory, which makes a second read look faster.</li>
-    <li>Data verification of a large card takes a long time, and the free app pauses a test when you leave the app.</li>
+    <li>Data verification of a large card takes a long time, and the free app stops a running test when you leave the app.</li>
   </ul>
 
   <h2>Free vs Pro</h2>
