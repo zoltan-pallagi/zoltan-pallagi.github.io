@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SD Card Test and SD Card Test Pro – Speed &amp; Fake Card Check</title>
+  <meta name="description" content="Test SD card and phone storage read/write speed in MB/s, see the SD speed class (Class 10, U3, V30) and check fake SD cards with Pro data verification. Android.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/sd-card-test/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <meta property="og:title" content="SD Card Test and SD Card Test Pro – Speed &amp; Fake Card Check">
+  <meta property="og:description" content="Test SD card and phone storage read/write speed in MB/s, see the SD speed class (Class 10, U3, V30) and check fake SD cards with Pro data verification. Android.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/sd-card-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/sd-card-test/speed-test-dashboard-verify-data.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zoltan-pallagi.github.io/sd-card-test/#free",
+        "name": "SD Card Test",
+        "operatingSystem": "Android",
+        "applicationCategory": "UtilitiesApplication",
+        "image": "https://zoltan-pallagi.github.io/img/sd-card-test/app-icon.webp",
+        "description": "SD Card Test is a free Android app that measures the real write and read speed of SD cards and internal storage in MB/s, rates the card by SD speed class from Class 2 to V90, and estimates whether internal storage is eMMC or UFS.",
+        "url": "https://zoltan-pallagi.github.io/sd-card-test/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.sdcardtester",
+        "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.sdcardtester"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "3.95", "ratingCount": "8429", "bestRating": "5" },
+        "author": { "@type": "Person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/about/" },
+        "screenshot": [
+          "https://zoltan-pallagi.github.io/img/sd-card-test/sd-speed-class-chart.webp",
+          "https://zoltan-pallagi.github.io/img/sd-card-test/real-time-speed-graph.webp",
+          "https://zoltan-pallagi.github.io/img/sd-card-test/test-results-history.webp"
+        ],
+        "featureList": [
+          "Write and read speed test for SD cards and internal storage (MB/s)",
+          "SD speed class rating: Class 2, 4, 6, 10, U1, U3, V10, V30, V60, V90",
+          "Slow card warning below 6 MB/s",
+          "Internal storage type estimate: eMMC, UFS 2.0, UFS 2.1, UFS 3.0",
+          "Real-time speed graph",
+          "Test result history",
+          "Storage details: file system, mount point, total and free space",
+          "Micro SD, SDHC, SDXC; FAT32, exFAT, ext4"
+        ]
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zoltan-pallagi.github.io/sd-card-test/#pro",
+        "name": "SD Card Test Pro - Fake Check",
+        "operatingSystem": "Android",
+        "applicationCategory": "UtilitiesApplication",
+        "image": "https://zoltan-pallagi.github.io/img/sd-card-test/app-icon-pro.webp",
+        "description": "SD Card Test Pro is the paid, ad-free version of SD Card Test that adds data verification: it writes data with a SHA-1 checksum and reads it back to detect fake or damaged SD cards, plus Quick Test, CSV export, AI analysis, graph zoom and background testing.",
+        "url": "https://zoltan-pallagi.github.io/sd-card-test/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.sdcardtesterpro",
+        "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.sdcardtesterpro"],
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.51", "ratingCount": "834", "bestRating": "5" },
+        "author": { "@type": "Person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/about/" },
+        "screenshot": [
+          "https://zoltan-pallagi.github.io/img/sd-card-test/speed-test-dashboard-verify-data.webp",
+          "https://zoltan-pallagi.github.io/img/sd-card-test/sd-speed-class-chart.webp"
+        ],
+        "featureList": [
+          "All SD Card Test features",
+          "Fake and damaged card detection with SHA-1 data verification",
+          "Quick Test",
+          "Export results to CSV",
+          "AI analysis report to copy or send to an AI app",
+          "Graph zoom and scroll",
+          "Run tests in the background",
+          "No ads"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I check if my SD card is fake?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Use SD Card Test Pro with Verify written data and auto calculation turned on, then tap Start: the app fills the card's free space with test data while computing a SHA-1 checksum, reads it back and compares the two. \"Data verification successful\" means the card stored every byte correctly; \"Data verification failed\" means the card is fake (its real capacity is smaller than the label) or damaged. It works like h2testw on a PC." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the free SD Card Test detect a fake SD card?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No – data verification, which detects fake and damaged cards, is only in SD Card Test Pro. The free app measures speed and speed class and warns when the write speed is below 6 MB/s, which is a common sign of a poor or fake card." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I test SD card speed on Android?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Open SD Card Test, select the removable SD card, choose All (write then read) and tap Start. The app writes a large test file (4000 MB by default), reads it back and shows the average write and read speed in MB/s with the SD speed class." }
+          },
+          {
+            "@type": "Question",
+            "name": "What do Class 10, U3 and V30 mean, and which class is my card?",
+            "acceptedAnswer": { "@type": "Answer", "text": "They are minimum sustained write speeds: Class 10 / U1 / V10 means at least 10 MB/s (Full HD video), U3 / V30 at least 30 MB/s (4K video), V60 at least 60 MB/s and V90 at least 90 MB/s (8K video). The app rates your card from the measured average write speed, if the test ran for at least 15 seconds and wrote at least 1000 MB." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the test safe for the files on my SD card?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, the test is not destructive: it only writes its own temporary test files into free space and deletes them afterwards. It can use a lot of free space while it runs, and every write test uses some of the card's write cycles." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is my SD card slower than the speed on the label?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The app measures what your phone actually achieves, so a slow result can come from a fake card, a slow card reader or other hardware limits in the phone, or software problems." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between SD Card Test and SD Card Test Pro?",
+            "acceptedAnswer": { "@type": "Answer", "text": "SD Card Test is free and shows ads; SD Card Test Pro is a separate paid app without ads. Pro adds data verification to detect fake and damaged cards, Quick Test, CSV export, sending results to an AI app, graph zoom and scroll, and testing in the background, and it gets new features and fixes first." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Android version do the apps need?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Both SD Card Test and SD Card Test Pro run on Android 6.0 and newer. They test internal storage and removable Micro SD, SDHC and SDXC cards formatted as FAT32, exFAT or ext4." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zoltan-pallagi.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "SD Card Test and SD Card Test Pro", "item": "https://zoltan-pallagi.github.io/sd-card-test/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">SD Card Test and SD Card Test Pro</li>
+    </ol>
+  </nav>
+
+  <div class="app-head">
+    <img class="app-icon lg" src="/img/sd-card-test/app-icon-pro.webp" width="192" height="192" alt="SD Card Test Pro app icon">
+    <h1>SD Card Test and SD Card Test Pro – Test SD Card Speed and Detect Fake Cards</h1>
+  </div>
+
+  <p class="lead">SD Card Test is a free Android app that measures the real write and read speed of SD cards and internal storage in MB/s, rates the card by SD speed class from Class 2 to V90, and estimates whether internal storage is eMMC or UFS. SD Card Test Pro is the paid, ad-free version that also detects fake and damaged SD cards by writing data with a SHA-1 checksum and verifying it on read-back.</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.sdcardtesterpro&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dsd-card-test">Get SD Card Test Pro</a>
+  <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.pzolee.sdcardtester&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dsd-card-test">Get SD Card Test (free)</a>
+
+  <figure>
+    <img src="/img/sd-card-test/speed-test-dashboard-verify-data.webp" width="810" height="1440" alt="SD Card Test Pro dashboard with a speed gauge at 80 MB/s, write speed 40 MB/s and read speed 80 MB/s, a progress bar showing 8000 of 8000 MB in 100 seconds, the Verify written data option turned on and the removable SD card selected">
+    <figcaption>Speed test with data verification turned on (Pro).</figcaption>
+  </figure>
+
+  <h2>At a glance</h2>
+  <table>
+    <thead>
+      <tr><th scope="col"></th><th scope="col">SD Card Test</th><th scope="col">SD Card Test Pro</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Name on Google Play</th><td>SD Card Test</td><td>SD Card Test Pro - Fake Check</td></tr>
+      <tr><th scope="row">Price</th><td>Free</td><td>Paid app</td></tr>
+      <tr><th scope="row">Ads</th><td>Yes</td><td>No ads</td></tr>
+      <tr><th scope="row">Fake card detection</th><td>No</td><td>Yes (SHA-1 data verification)</td></tr>
+      <tr><th scope="row">Platform</th><td>Android</td><td>Android</td></tr>
+      <tr><th scope="row">Minimum Android</th><td>Android 6.0</td><td>Android 6.0</td></tr>
+      <tr><th scope="row">Supported storage</th><td colspan="2">Internal storage (eMMC, UFS); Micro SD, SDHC, SDXC; FAT32, exFAT, ext4; portable and adoptable storage</td></tr>
+      <tr><th scope="row">Rating on Google Play</th><td>3.95 / 5 from 8,429 ratings</td><td>4.51 / 5 from 834 ratings</td></tr>
+      <tr><th scope="row">Developer</th><td colspan="2"><a href="/about/">Zoltán Pallagi</a></td></tr>
+    </tbody>
+  </table>
+  <p class="meta">Ratings on Google Play (US) as of December 2026.</p>
+
+  <h2>Features</h2>
+
+  <h3>Real write and read speed in MB/s</h3>
+  <p>Choose Write, Read or All (write then read), pick internal storage or the removable SD card, and tap Start. The app writes large test files – 4000 MB by default, 1 to 10 files at once, or as much as the free space allows – and shows the current and average speed on a gauge and a live graph, for example "8000/8000 MB in 100 s".</p>
+
+  <figure>
+    <img src="/img/sd-card-test/real-time-speed-graph.webp" width="810" height="1440" loading="lazy" alt="Visualization tab with a real-time speed graph showing the current speed around 85 MB/s and the average speed rising to 80 MB/s over 100 seconds">
+    <figcaption>Real-time speed graph: current and average speed.</figcaption>
+  </figure>
+
+  <h3>SD speed class rating</h3>
+  <p>After a write test the app tells you which SD speed class your card meets, based on the measured average write speed, and which video quality it is good for:</p>
+  <table>
+    <thead>
+      <tr><th scope="col">Average write speed</th><th scope="col">Speed class</th><th scope="col">Video</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>2–3.99 MB/s</td><td>Class 2</td><td>SD / HD</td></tr>
+      <tr><td>4–5.99 MB/s</td><td>Class 4</td><td>SD / HD</td></tr>
+      <tr><td>6–9.99 MB/s</td><td>Class 6</td><td>Full HD</td></tr>
+      <tr><td>10–29.99 MB/s</td><td>Class 10, UHS-I (U1), V10</td><td>Full HD</td></tr>
+      <tr><td>30–59.99 MB/s</td><td>Class 10, UHS-I (U3), V30</td><td>4K</td></tr>
+      <tr><td>60–89.99 MB/s</td><td>Class 10, UHS-I (U3), V60</td><td>8K</td></tr>
+      <tr><td>90+ MB/s</td><td>Class 10, UHS-I (U3), V90</td><td>8K</td></tr>
+    </tbody>
+  </table>
+  <p>A test is classified only if it ran for at least 15 seconds and processed at least 1000 MB. Below 6 MB/s write speed the app shows "Slow card is detected!".</p>
+
+  <figure>
+    <img src="/img/sd-card-test/sd-speed-class-chart.webp" width="810" height="1440" loading="lazy" alt="SD write speed classification bar chart comparing the last write speed with the thresholds for Class 2, 4, 6, C10 U1 V10, C10 U3 V30, V60 and V90, labeled with SD/HD, Full HD, 4K and 8K video">
+    <figcaption>Speed class chart: your result against the official thresholds.</figcaption>
+  </figure>
+
+  <h3>Fake and damaged card detection (Pro)</h3>
+  <p>A fake card reports more capacity than it really has – for example 128 GB on the label but only a few GB of real memory – and silently loses the data written beyond that. With Verify written data on, SD Card Test Pro writes test data while computing a SHA-1 checksum, reads it back and compares the two: a match means "Data verification successful", a mismatch means the card is fake or damaged. With auto calculation on, the test covers the card's free space, like h2testw on a PC.</p>
+
+  <h3>Internal storage: eMMC or UFS?</h3>
+  <p>For the phone's built-in storage the app estimates the memory type from the measured speed: UFS 2.0 from 350 MB/s read or 125 MB/s write, UFS 2.1 from 500 / 150 MB/s, UFS 3.0 from 1000 / 350 MB/s (with at least 8000 MB tested), and eMMC below that.</p>
+
+  <h3>Results history and storage details</h3>
+  <p>Every test is saved with date, storage type, test type, speed, file size, run time and the card's free space, and you can give each SD card a custom name to compare cards later. Storage details show mount points, file system, total and free space and RAM. Pro exports the results to CSV and offers to share the file, and can send selected results to an AI app on your phone for an explanation.</p>
+
+  <figure>
+    <img src="/img/sd-card-test/test-results-history.webp" width="810" height="1440" loading="lazy" alt="Results tab listing six tests with date, storage type, test type and speed, for example removable SD card write at 30 MB/s and internal storage read at 234 MB/s, with Clear and Export buttons">
+    <figcaption>Results history with storage type, test type and speed.</figcaption>
+  </figure>
+
+  <h2>Who it is for</h2>
+  <ul class="plain">
+    <li>You bought a cheap SD card online and want to check it is genuine before trusting it with photos.</li>
+    <li>You need to know if a card is fast enough for 4K video in a camera, dashcam or drone.</li>
+    <li>Your phone or apps feel slow and you want to measure the internal storage speed.</li>
+    <li>You want to know whether your phone uses eMMC or UFS storage.</li>
+    <li>You compare several SD cards and want real numbers instead of the label.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <ul class="plain">
+    <li>The results show what your phone achieves; a slow card reader in the phone can limit the speed of a fast card.</li>
+    <li>Tests temporarily use a lot of free space, and each write test uses some of the card's write cycles.</li>
+    <li>FAT32 allows at most 4 GB per file, so large tests on FAT32 cards use several files.</li>
+    <li>A card formatted as adoptable storage may not be directly accessible; move the app to it or format the card as portable storage.</li>
+    <li>Run a new write test between two read tests: Android caches files in memory, which makes a second read look faster.</li>
+    <li>Data verification of a large card takes a long time, and the free app pauses a test when you leave the app.</li>
+  </ul>
+
+  <h2>Free vs Pro</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Feature</th><th scope="col">SD Card Test (free)</th><th scope="col">SD Card Test Pro</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Write, read and combined speed tests</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>SD speed class and eMMC/UFS estimate</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Real-time graph, results history, storage details</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Data verification (fake and damaged card detection)</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Quick Test</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Export results to CSV</td><td>No</td><td>Yes</td></tr>
+      <tr><td>AI analysis of results</td><td>Preview only</td><td>Copy or send to an AI app</td></tr>
+      <tr><td>Graph zoom, scroll and time window</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Keep testing in the background (screen off)</td><td>No</td><td>Yes</td></tr>
+      <tr><td>New features and fixes</td><td>Later</td><td>First</td></tr>
+      <tr><td>Ads</td><td>Yes</td><td>No ads</td></tr>
+      <tr><td>Price</td><td>Free</td><td>Paid app</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I check if my SD card is fake?</h3>
+    <p>Use SD Card Test Pro with Verify written data and auto calculation turned on, then tap Start: the app fills the card's free space with test data while computing a SHA-1 checksum, reads it back and compares the two. "Data verification successful" means the card stored every byte correctly; "Data verification failed" means the card is fake (its real capacity is smaller than the label) or damaged. It works like h2testw on a PC.</p>
+
+    <h3>Can the free SD Card Test detect a fake SD card?</h3>
+    <p>No – data verification, which detects fake and damaged cards, is only in SD Card Test Pro. The free app measures speed and speed class and warns when the write speed is below 6 MB/s, which is a common sign of a poor or fake card.</p>
+
+    <h3>How do I test SD card speed on Android?</h3>
+    <p>Open SD Card Test, select the removable SD card, choose All (write then read) and tap Start. The app writes a large test file (4000 MB by default), reads it back and shows the average write and read speed in MB/s with the SD speed class.</p>
+
+    <h3>What do Class 10, U3 and V30 mean, and which class is my card?</h3>
+    <p>They are minimum sustained write speeds: Class 10 / U1 / V10 means at least 10 MB/s (Full HD video), U3 / V30 at least 30 MB/s (4K video), V60 at least 60 MB/s and V90 at least 90 MB/s (8K video). The app rates your card from the measured average write speed, if the test ran for at least 15 seconds and wrote at least 1000 MB.</p>
+
+    <h3>Is the test safe for the files on my SD card?</h3>
+    <p>Yes, the test is not destructive: it only writes its own temporary test files into free space and deletes them afterwards. It can use a lot of free space while it runs, and every write test uses some of the card's write cycles.</p>
+
+    <h3>Why is my SD card slower than the speed on the label?</h3>
+    <p>The app measures what your phone actually achieves, so a slow result can come from a fake card, a slow card reader or other hardware limits in the phone, or software problems.</p>
+
+    <h3>What is the difference between SD Card Test and SD Card Test Pro?</h3>
+    <p>SD Card Test is free and shows ads; SD Card Test Pro is a separate paid app without ads. Pro adds data verification to detect fake and damaged cards, Quick Test, CSV export, sending results to an AI app, graph zoom and scroll, and testing in the background, and it gets new features and fixes first.</p>
+
+    <h3>Which Android version do the apps need?</h3>
+    <p>Both SD Card Test and SD Card Test Pro run on Android 6.0 and newer. They test internal storage and removable Micro SD, SDHC and SDXC cards formatted as FAT32, exFAT or ext4.</p>
+  </div>
+
+  <section class="card">
+    <div class="app-head">
+      <img class="app-icon" src="/img/sd-card-test/app-icon.webp" width="192" height="192" alt="SD Card Test app icon">
+      <h2>Just need the speed?</h2>
+    </div>
+    <p>The free SD Card Test measures write and read speed, speed class and eMMC/UFS type. Choose SD Card Test Pro if you need to check whether a card is fake or damaged.</p>
+    <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.pzolee.sdcardtester&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dsd-card-test">Get SD Card Test (free)</a>
+  </section>
+
+  <section class="card">
+    <h2>Made by Zoltán Pallagi</h2>
+    <p>SD Card Test and SD Card Test Pro are developed by <a href="/about/">Zoltán Pallagi</a>, an Android developer of utility apps. Also by him: <a href="/wifi-analyzer/">WiFi Analyzer</a> – find the best WiFi channel and check signal strength; <a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a> – find lost earbuds; <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> – battery health % and charging speed. See <a href="https://play.google.com/store/apps/dev?id=7670105093871187446">all his apps on Google Play</a>.</p>
+  </section>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.sdcardtesterpro&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dsd-card-test">Get SD Card Test Pro on Google Play</a>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>
