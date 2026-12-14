@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Network Scanner – Who's on My WiFi? Device List &amp; Alerts</title>
+  <meta name="description" content="See who is on your WiFi: every device with name, maker, IP and MAC address, new-device alerts, IP camera finder, port scanner and network tools for Android.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/network-scanner/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/network-scanner/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/network-scanner/apple-touch-icon.png">
+  <meta property="og:title" content="Network Scanner – Who's on My WiFi? Device List &amp; Alerts">
+  <meta property="og:description" content="See who is on your WiFi: every device with name, maker, IP and MAC address, new-device alerts, IP camera finder, port scanner and network tools for Android.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/network-scanner/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/network-scanner/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Network Scanner icon next to the device list showing a Wi-Fi router and a Synology NAS with IP address, MAC address, ping time and vendor">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zoltan-pallagi.github.io/network-scanner/#app",
+        "name": "Network Scanner",
+        "alternateName": "Who's on WiFi: Network Scanner",
+        "operatingSystem": "Android",
+        "applicationCategory": "UtilitiesApplication",
+        "image": "https://zoltan-pallagi.github.io/img/network-scanner/app-icon.webp",
+        "description": "Network Scanner is an Android app that shows every device on your WiFi network with its name, model, manufacturer, IP and MAC address, alerts you when a new device joins, finds IP cameras, checks open ports and includes ping, Wake-on-LAN, DNS lookup, Whois, traceroute and an IP calculator.",
+        "url": "https://zoltan-pallagi.github.io/network-scanner/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.networkscanner",
+        "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.networkscanner"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.1", "ratingCount": "5584", "bestRating": "5" },
+        "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
+        "screenshot": [
+          "https://zoltan-pallagi.github.io/img/network-scanner/device-list-who-is-on-wifi.webp",
+          "https://zoltan-pallagi.github.io/img/network-scanner/known-devices-first-seen.webp",
+          "https://zoltan-pallagi.github.io/img/network-scanner/ip-camera-finder-results.webp",
+          "https://zoltan-pallagi.github.io/img/network-scanner/security-audit-open-ports.webp",
+          "https://zoltan-pallagi.github.io/img/network-scanner/port-scan-open-ports.webp",
+          "https://zoltan-pallagi.github.io/img/network-scanner/network-tools-menu.webp"
+        ],
+        "featureList": [
+          "List every device on your WiFi with name, model, manufacturer, IP and MAC address",
+          "Device discovery via mDNS / Bonjour, UPnP / SSDP, SNMP, NetBIOS and HTTP",
+          "Automatic device type: phone, PC, TV, printer, camera, router, IoT",
+          "Known devices per network with first-seen date, custom names, icons and notes",
+          "Background monitoring with new-device alerts (Extreme Edition)",
+          "IP camera finder with ONVIF discovery and RTSP checks",
+          "Security audit of open ports on connected devices",
+          "Port scanner: 109 common ports, custom range and all 65535 ports (Extreme Edition)",
+          "Ping, Wake-on-LAN, DNS lookup, Whois, IPv4 traceroute and IP calculator",
+          "Scan history and export to CSV, TXT and JSON (Extreme Edition)"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can I see who is connected to my WiFi?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Connect your phone to the WiFi, open Network Scanner and tap Start. The app lists every device that answers with its IP address, name, model, manufacturer, MAC address when available, ping time and the date it was first seen, and puts new devices at the top of the list." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I block or kick a device off my WiFi with the app?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Only your router can block a device. Network Scanner shows you which device is unknown and opens your router's settings page in one tap, where you can block it. The safest fix is to change the WiFi password and use WPA2 or WPA3." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get an alert when a new device joins my WiFi?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Scan the network once, then turn on Monitor this network in the background on the Known devices screen. While your phone is on that WiFi, the app scans it every 15 minutes, 30 minutes, 1, 3 or 6 hours and sends a notification about devices never seen there before. Android may delay the checks to save battery. Background monitoring is part of the Extreme Edition (Pro)." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the app find cameras on my network?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, the IP camera finder looks for network cameras on the WiFi you are connected to: devices that answer ONVIF camera discovery, run an RTSP video stream server, have camera or recorder ports open or come from a camera maker. The free version shows how many possible cameras were found; the Extreme Edition (Pro) shows which devices they are, how certain the detection is and why. Cameras that are not on your network, such as ones using mobile data, cannot be found." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do some devices show no MAC address or an unknown maker?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Android does not let apps read the MAC addresses of other devices directly, so Network Scanner gets them from NetBIOS, from your router via SNMP or from mDNS, and not every device answers these. Many phones also use a private, random MAC address for each WiFi network, so their maker cannot be looked up. The app still recognizes your devices between scans without a MAC address." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is a device missing from the list?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A device that is asleep, turned off or ignores network requests may not answer the scan. Wake the device up and scan again, or compare with the client list in your router's settings." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the Extreme Edition (Pro) add?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The Extreme Edition is an in-app purchase, either a one-time lifetime license or a subscription. It removes the ads and adds background monitoring with new-device alerts, the details of the cameras found, custom-range and full port scans (all 65535 ports), unlimited device customization (free: 3 devices), the full scan history (free: the last 2 scans), export to CSV, TXT and JSON, editing any IP range and netmask, name, MAC and IP filters, and charts from your own scan data." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Android version does Network Scanner need?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Android 11 or newer. The app needs location permission because Android only shows the WiFi network name to apps that have it, and on Android 17 and newer the local network permission to scan devices on your WiFi. Background monitoring also needs notification permission." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zoltan-pallagi.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Network Scanner", "item": "https://zoltan-pallagi.github.io/network-scanner/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">Network Scanner</li>
+    </ol>
+  </nav>
+
+  <div class="app-head page-head">
+    <img class="app-icon lg" src="/img/network-scanner/app-icon.webp" width="192" height="192" alt="Network Scanner app icon">
+    <h1>Network Scanner – See Who Is on Your WiFi and Get New-Device Alerts</h1>
+  </div>
+
+  <p class="lead">Network Scanner (on Google Play: “Who's on WiFi: Network Scanner”) is an Android app that shows every device on your WiFi network – phones, PCs, TVs, cameras and smart home devices – with its name, model, manufacturer, IP and MAC address. It can alert you when a new device joins, finds the IP cameras on your network, checks open ports and includes ping, Wake-on-LAN, DNS lookup, Whois, traceroute and an IP calculator.</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.networkscanner&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=network-scanner&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dnetwork-scanner">Get it on Google Play</a>
+
+  <figure>
+    <img src="/img/network-scanner/device-list-who-is-on-wifi.webp" width="1080" height="1920" alt="Device list of a home WiFi network with 18 devices, showing a Wi-Fi router at 192.168.1.1 and a Family NAS at 192.168.1.10, each with name, MAC address, 2–3 ms ping time, DNS name, vendor and first-seen date">
+    <figcaption>Every device on your WiFi with name, MAC address, ping time and vendor.</figcaption>
+  </figure>
+
+  <h2>At a glance</h2>
+  <table>
+    <tbody>
+      <tr><th scope="row">Name on Google Play</th><td>Who's on WiFi: Network Scanner</td></tr>
+      <tr><th scope="row">Price</th><td>Free, contains ads</td></tr>
+      <tr><th scope="row">Extreme Edition (Pro)</th><td>In-app purchase: one-time lifetime license or subscription; no ads, all features</td></tr>
+      <tr><th scope="row">Platform</th><td>Android</td></tr>
+      <tr><th scope="row">Minimum Android</th><td>Android 11</td></tr>
+      <tr><th scope="row">Device discovery</th><td>mDNS / Bonjour, UPnP / SSDP, SNMP, NetBIOS, HTTP, ping</td></tr>
+      <tr><th scope="row">Rating on Google Play</th><td>4.1 / 5 from 5,584 ratings</td></tr>
+      <tr><th scope="row">Downloads</th><td>500K+</td></tr>
+      <tr><th scope="row">Developer</th><td><a href="/about/">Zoltán Pallagi</a></td></tr>
+    </tbody>
+  </table>
+  <p class="meta">Ratings and downloads on Google Play (US) as of December 2026.</p>
+
+  <h2>Features</h2>
+
+  <h3>Who is on my WiFi?</h3>
+  <p>Tap Start and the app scans the WiFi network your phone is connected to. Each device gets a card with its IP address, name, MAC address, ping time in ms, DNS name, network card vendor and the date it was first seen, and new devices are highlighted at the top. The app detects the device type – phone, PC, TV, printer, camera, router or IoT device – and shows a matching picture. If you find a device you do not know, Open router settings takes you to your router's admin page, where you can block it.</p>
+
+  <h3>Real device names, models and makers</h3>
+  <p>Instead of bare IP addresses, Network Scanner asks the devices themselves: it listens for mDNS / Bonjour (AirPlay, Chromecast, HomeKit, printers), UPnP / SSDP, NetBIOS and HTTP, and reads your router's device table via SNMP when the router allows it. That is how it shows names such as “Bedroom TV · Google, Inc. · Chromecast”. It recognizes your devices between scans even when a phone uses a private, random MAC address.</p>
+
+  <h3>Known devices and new-device alerts</h3>
+  <p>Known devices keeps every device ever seen on each network with its maker, IP and MAC address, first-seen date and whether it is online now. You can rename devices, set custom icons, add notes, search the list, and forget a device or a whole network. With background monitoring on, the app scans a network every 15 minutes, 30 minutes, 1, 3 or 6 hours while your phone is on it and notifies you about devices never seen there before; monitoring is set for each network separately and is part of the Extreme Edition (Pro).</p>
+
+  <figure>
+    <img src="/img/network-scanner/known-devices-first-seen.webp" width="1080" height="1920" loading="lazy" alt="Known devices screen for Home WiFi with a Monitor this network in the background switch, 20 devices of which 18 online, listing Bedroom TV, Desk Lamp Plug, Family NAS, Front Door Camera, Galaxy S24 and Garden Camera with maker, IP, MAC address and first-seen date">
+    <figcaption>Known devices with the background monitoring switch.</figcaption>
+  </figure>
+
+  <h3>IP camera finder</h3>
+  <p>The IP camera finder looks for network cameras on your WiFi: it sends ONVIF camera discovery requests, checks for RTSP video stream servers and camera or recorder ports such as 554 and 37777, and looks at the manufacturer. Each result is rated high, medium or low certainty. The free version shows how many possible cameras were found; the Extreme Edition (Pro) shows which devices they are, with ONVIF name and hardware model, open camera ports and the reasons for the detection.</p>
+
+  <figure>
+    <img src="/img/network-scanner/ip-camera-finder-results.webp" width="1080" height="1920" loading="lazy" alt="IP camera finder showing 2 possible cameras with high certainty: Garden Camera at 192.168.1.21 by Dahua with camera ports 554 and 37777, ONVIF hardware IPC-HFW2431 and an RTSP server, and Front Door Camera at 192.168.1.20 by Hikvision">
+    <figcaption>IP camera finder: which devices are cameras and why (details: Extreme Edition).</figcaption>
+  </figure>
+
+  <h3>Security audit</h3>
+  <p>The security audit scans up to 100 found devices for the most common security-relevant open ports and groups them: remote access (SSH, RDP, VNC, Telnet), file sharing (SMB, FTP, NFS), web services, management (SNMP, UPnP, TR-069), exposed databases, mail services, printers, and cameras and video streams (RTSP, ONVIF). Cleartext services such as HTTP, FTP and Telnet are marked insecure, and you can save the report as a PDF.</p>
+
+  <figure>
+    <img src="/img/network-scanner/security-audit-open-ports.webp" width="1080" height="1920" loading="lazy" alt="Security audit summary: 18 devices scanned, 11 with open ports, 32 open ports, 7 devices with insecure cleartext services, followed by port 80 http marked insecure on 7 devices and ports 21 ftp and 23 telnet marked insecure">
+    <figcaption>Security audit: open ports grouped by risk.</figcaption>
+  </figure>
+
+  <h3>Port scanner</h3>
+  <p>Scan any device for open TCP ports. The Quick scan checks 109 common ports; the Extreme Edition (Pro) adds a custom range (for example 1-1024, 22, 80, 443) and a full scan of all 65535 ports. For each open port the app shows the service name and, when the device tells it, the software version, such as “SSH-2.0-OpenSSH_8.2p1”. Tap a port or service to look it up, or open web ports directly.</p>
+
+  <figure>
+    <img src="/img/network-scanner/port-scan-open-ports.webp" width="1080" height="1920" loading="lazy" alt="Open ports of 192.168.1.10: 7 ports found, including 21/tcp ftp, 22/tcp ssh with OpenSSH 8.2p1, 80/tcp and 443/tcp with an nginx server, 139/tcp netbios-ssn, 445/tcp microsoft-ds and 5000/tcp upnp">
+    <figcaption>Port scan result with services and software versions.</figcaption>
+  </figure>
+
+  <h3>Ping, Wake-on-LAN and network tools</h3>
+  <p>The Tools menu of each device offers ping, port scan, Wake-on-LAN – wake up your PC or NAS from your phone, if the device supports it – and a note. Network tools add an IP calculator (network, host range and mask of an IPv4 subnet), DNS lookup (A, AAAA, MX, TXT, NS, SOA, CNAME and PTR records), Whois for domains and IP addresses, and IPv4 traceroute with the response time of each hop. The Network tab shows your IP address, gateway, netmask, DNS servers and hostname.</p>
+
+  <figure>
+    <img src="/img/network-scanner/network-tools-menu.webp" width="1080" height="1920" loading="lazy" alt="Network tools menu listing IP calculator, DNS lookup for A, AAAA, MX, TXT, NS, SOA, CNAME and PTR records, Whois and Traceroute">
+    <figcaption>Network tools: IP calculator, DNS lookup, Whois and traceroute.</figcaption>
+  </figure>
+
+  <h3>History, charts and export</h3>
+  <p>Every scan is saved in the History tab with the networks and devices found, and the Charts tab shows the number of all and new devices over time and the distribution of device types, vendors and ping times. The free version loads the last 2 scans from history and shows the distribution charts with example data; the Extreme Edition (Pro) loads all scans, draws the charts from your own data and exports the results to CSV, TXT and JSON.</p>
+
+  <h2>Who it is for</h2>
+  <ul class="plain">
+    <li>Your WiFi feels slow or busy and you want to know who is using it.</li>
+    <li>You want a notification when an unknown device joins your home network.</li>
+    <li>You are staying in a rental or hotel and want to check for network cameras.</li>
+    <li>You manage a home or small office LAN and need to find a device's IP address, open ports or maker.</li>
+    <li>You want to wake up your PC or NAS from your phone with Wake-on-LAN.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <ul class="plain">
+    <li>The app scans only the WiFi network your phone is connected to, not mobile data or other networks. Scan only networks you own or are allowed to check.</li>
+    <li>It cannot block devices; blocking is done in your router's settings, which the app opens for you.</li>
+    <li>Devices that are asleep or ignore network requests may not appear in a scan.</li>
+    <li>Android does not give apps other devices' MAC addresses directly, so some devices show no MAC address or maker.</li>
+    <li>Background checks run at most every 15 minutes, and Android may delay them for hours if the app's battery usage is optimized or restricted.</li>
+    <li>The security audit checks up to 100 devices at a time; narrow the scan with filters or a custom subnet on larger networks.</li>
+    <li>The camera finder finds only cameras on your network; a full port scan is slower and the scanned device may log it.</li>
+  </ul>
+
+  <h2>Free vs Extreme Edition (Pro)</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Extreme Edition (Pro)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Device scan with name, model, maker, IP and MAC address</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Known devices, search, notes</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Security audit</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Ping, Wake-on-LAN, DNS lookup, Whois, traceroute, IP calculator</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Background monitoring with new-device alerts</td><td>No</td><td>Yes</td></tr>
+      <tr><td>IP camera finder</td><td>Number of possible cameras</td><td>Which devices, certainty and reasons</td></tr>
+      <tr><td>Port scan</td><td>Quick scan (109 common ports)</td><td>Quick, custom range and all 65535 ports</td></tr>
+      <tr><td>Customize devices (name, icon)</td><td>Up to 3 devices</td><td>Unlimited</td></tr>
+      <tr><td>Load scans from history</td><td>Last 2 scans</td><td>All scans</td></tr>
+      <tr><td>Export to CSV, TXT and JSON</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Edit any IP range and netmask for the scan</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Name, MAC and IP filters</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Device type, vendor and ping distribution charts</td><td>Example data</td><td>Your scan data</td></tr>
+      <tr><td>Ads</td><td>Yes</td><td>No ads</td></tr>
+      <tr><td>Price</td><td>Free</td><td>One-time purchase or subscription (in-app)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Guides</h2>
+  <ul class="guides">
+    <li><a href="/wifi-analyzer/who-is-on-my-wifi/">Who is connected to my WiFi?</a> – list every device on your network and deal with unknown ones.</li>
+  </ul>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How can I see who is connected to my WiFi?</h3>
+    <p>Connect your phone to the WiFi, open Network Scanner and tap Start. The app lists every device that answers with its IP address, name, model, manufacturer, MAC address when available, ping time and the date it was first seen, and puts new devices at the top of the list.</p>
+
+    <h3>Can I block or kick a device off my WiFi with the app?</h3>
+    <p>No. Only your router can block a device. Network Scanner shows you which device is unknown and opens your router's settings page in one tap, where you can block it. The safest fix is to change the WiFi password and use WPA2 or WPA3.</p>
+
+    <h3>How do I get an alert when a new device joins my WiFi?</h3>
+    <p>Scan the network once, then turn on Monitor this network in the background on the Known devices screen. While your phone is on that WiFi, the app scans it every 15 minutes, 30 minutes, 1, 3 or 6 hours and sends a notification about devices never seen there before. Android may delay the checks to save battery. Background monitoring is part of the Extreme Edition (Pro).</p>
+
+    <h3>Can the app find cameras on my network?</h3>
+    <p>Yes, the IP camera finder looks for network cameras on the WiFi you are connected to: devices that answer ONVIF camera discovery, run an RTSP video stream server, have camera or recorder ports open or come from a camera maker. The free version shows how many possible cameras were found; the Extreme Edition (Pro) shows which devices they are, how certain the detection is and why. Cameras that are not on your network, such as ones using mobile data, cannot be found.</p>
+
+    <h3>Why do some devices show no MAC address or an unknown maker?</h3>
+    <p>Android does not let apps read the MAC addresses of other devices directly, so Network Scanner gets them from NetBIOS, from your router via SNMP or from mDNS, and not every device answers these. Many phones also use a private, random MAC address for each WiFi network, so their maker cannot be looked up. The app still recognizes your devices between scans without a MAC address.</p>
+
+    <h3>Why is a device missing from the list?</h3>
+    <p>A device that is asleep, turned off or ignores network requests may not answer the scan. Wake the device up and scan again, or compare with the client list in your router's settings.</p>
+
+    <h3>What does the Extreme Edition (Pro) add?</h3>
+    <p>The Extreme Edition is an in-app purchase, either a one-time lifetime license or a subscription. It removes the ads and adds background monitoring with new-device alerts, the details of the cameras found, custom-range and full port scans (all 65535 ports), unlimited device customization (free: 3 devices), the full scan history (free: the last 2 scans), export to CSV, TXT and JSON, editing any IP range and netmask, name, MAC and IP filters, and charts from your own scan data.</p>
+
+    <h3>Which Android version does Network Scanner need?</h3>
+    <p>Android 11 or newer. The app needs location permission because Android only shows the WiFi network name to apps that have it, and on Android 17 and newer the local network permission to scan devices on your WiFi. Background monitoring also needs notification permission.</p>
+  </div>
+
+  <section class="card">
+    <h2>Made by Zoltán Pallagi</h2>
+    <p>Network Scanner is developed by <a href="/about/">Zoltán Pallagi</a>, an Android developer of utility apps. Also by him: <a href="/wifi-analyzer/">WiFi Analyzer</a> – find the best WiFi channel and check signal strength; <a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a> – find lost earbuds and scan nearby Bluetooth devices; <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> – battery health %, mAh capacity and charging speed; <a href="/sd-card-test/">SD Card Test</a> – test SD card speed and detect fake cards. See <a href="https://play.google.com/store/apps/dev?id=7670105093871187446">all his apps on Google Play</a>.</p>
+  </section>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.networkscanner&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=network-scanner&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dnetwork-scanner">Get Network Scanner on Google Play</a>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>
