@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bluetooth Finder and Scanner – Find Lost Earbuds on Android</title>
+  <meta name="description" content="Find lost Bluetooth earbuds, smartwatches and fitness bands by live signal strength. Free Android app that scans BLE and Classic devices and shows codec info.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/bluetooth-finder-scanner/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <meta property="og:title" content="Bluetooth Finder and Scanner – Find Lost Earbuds on Android">
+  <meta property="og:description" content="Find lost Bluetooth earbuds, smartwatches and fitness bands by live signal strength. Free Android app that scans BLE and Classic devices and shows codec info.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/bluetooth-finder-scanner/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/device-finder-signal-strength-meter.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/#app",
+        "name": "Bluetooth Finder and Scanner",
+        "operatingSystem": "Android",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "Bluetooth Finder and Scanner is a free Android app that finds lost Bluetooth devices – earbuds, smartwatches, fitness bands and hearing aids – by showing their signal strength in dBm in real time, scans all nearby Bluetooth Classic and BLE devices (Bluetooth 4.0–5.3), and shows audio codec details such as SBC, AAC, aptX and LDAC.",
+        "url": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner",
+        "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "ratingCount": "13600", "bestRating": "5" },
+        "author": { "@type": "Person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/about/" },
+        "screenshot": [
+          "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/device-finder-signal-strength-meter.webp",
+          "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/nearby-bluetooth-devices-list.webp",
+          "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/change-audio-codec-ldac-aptx.webp",
+          "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/codec-bit-rate-comparison.webp",
+          "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/headphone-audio-control.webp"
+        ],
+        "featureList": [
+          "Find lost Bluetooth devices by real-time signal strength (dBm)",
+          "Loud beep sound finder for connected headphones",
+          "Last known location of a device where it connected or disconnected (optional, experimental)",
+          "Scan connected, paired and unknown Bluetooth devices",
+          "Bluetooth Classic and Bluetooth Low Energy (BLE), Bluetooth 4.0–5.3",
+          "Audio codec information and codec switching (SBC, AAC, aptX, aptX HD, LDAC)",
+          "Battery level of connected Bluetooth devices (Android 9+)",
+          "Pair, unpair, connect and disconnect devices",
+          "Rename devices, change device type, favorites",
+          "Filters and sorting by RSSI, address, name, vendor",
+          "New device highlighting",
+          "Scan history replay",
+          "Charts and database export"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find lost Bluetooth earbuds with my Android phone?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Open Bluetooth Finder and Scanner, tap Device finder on your earbuds and walk around while you watch the signal strength in dBm: the number rises as you get closer and is highest (near 0 dBm) where the earbuds are. If the earbuds are still connected, you can also turn on the sound finder, which plays loud beeps in them. The earbuds must be switched on and have battery left." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it find a Bluetooth device that is turned off or has a dead battery?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No – a device that is switched off, out of battery or not transmitting sends no signal, so no app can measure its distance. If you turned on the optional last known location feature before the device was lost, the app can show on a map where your phone was when the device last connected or disconnected." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work with smartwatches and fitness bands?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes – the app scans both Bluetooth Classic and Bluetooth Low Energy (BLE) devices, which covers most smartwatches, fitness bands, earbuds, headphones and hearing aids. Each device in the list shows its type, address, protocol and signal strength (RSSI)." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the app need the location or nearby devices permission?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Android requires it for Bluetooth scanning: on Android 12 and newer the app asks for the Nearby devices permission, and on Android 11 and older Android only allows Bluetooth scans with precise location permission. Background location is asked for only if you turn on the optional last known location feature, and those GPS positions are stored only on your phone." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it show which codec (LDAC, aptX) my headphones use?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes – the app shows the codec in use and the codecs supported by both your phone and your headphones, such as SBC, AAC, aptX, aptX HD and LDAC. It can also switch the codec, sample rate (44.1–96 kHz) and bit depth (16–32 bit) when both devices support it; this is an experimental feature that depends on the phone and Android version." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it show the battery level of my Bluetooth headphones?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, on Android 9 and newer the app shows the battery level of connected Bluetooth devices that report it. On Android 8.1 and older this information is not available." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Bluetooth Finder and Scanner free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, the app is free to download and use, and it shows ads. An optional Pro upgrade, available as a one-time purchase or a subscription, removes the ads and unlocks unlimited device customization, the full scan history and data export." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Android version does it need?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Bluetooth Finder and Scanner runs on Android 6.0 and newer. Showing the battery level of connected devices needs Android 9 or newer." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zoltan-pallagi.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Bluetooth Finder and Scanner", "item": "https://zoltan-pallagi.github.io/bluetooth-finder-scanner/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">Bluetooth Finder and Scanner</li>
+    </ol>
+  </nav>
+
+  <h1>Bluetooth Finder and Scanner – Find Lost Earbuds and Scan Nearby Devices</h1>
+
+  <p class="lead">Bluetooth Finder and Scanner is a free Android app that finds lost Bluetooth devices – earbuds, smartwatches, fitness bands and hearing aids – by showing their signal strength in dBm in real time, scans all nearby Bluetooth Classic and BLE devices (Bluetooth 4.0–5.3), and shows audio codec details such as SBC, AAC, aptX and LDAC.</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dbluetooth-finder-scanner">Get it on Google Play</a>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/device-finder-signal-strength-meter.webp" width="1080" height="2098" alt="Device finder screen showing a current signal strength of -4 dBm for Grado GW100 earbuds, a sound finder switch, the last known location on a map and a live signal strength chart">
+    <figcaption>Device finder: live signal strength in dBm, sound finder and last known location.</figcaption>
+  </figure>
+
+  <h2>At a glance</h2>
+  <table>
+    <tbody>
+      <tr><th scope="row">Price</th><td>Free</td></tr>
+      <tr><th scope="row">Ads</th><td>Yes (removed in Pro)</td></tr>
+      <tr><th scope="row">In-app purchases</th><td>Optional Pro: one-time purchase or subscription</td></tr>
+      <tr><th scope="row">Platform</th><td>Android</td></tr>
+      <tr><th scope="row">Minimum Android</th><td>Android 6.0</td></tr>
+      <tr><th scope="row">Bluetooth</th><td>Classic and Low Energy (BLE), Bluetooth 4.0–5.3</td></tr>
+      <tr><th scope="row">Rating on Google Play</th><td>4.5 / 5 from about 13,600 ratings (as of December 2026)</td></tr>
+      <tr><th scope="row">Downloads</th><td>1M+</td></tr>
+      <tr><th scope="row">Developer</th><td><a href="/about/">Zoltán Pallagi</a></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Features</h2>
+
+  <h3>Find a lost Bluetooth device by signal strength</h3>
+  <p>The Device finder shows the selected device's signal strength in dBm and a live chart of it. Walk around like in the game "hot and cold": the value rises as you get closer and is highest (near 0 dBm) where the device is. For connected headphones, the sound finder plays loud beeps in them so you can hear where they are.</p>
+
+  <h3>Last known location (optional, experimental)</h3>
+  <p>If you turn this feature on and allow location access, the app saves your phone's GPS position each time a Bluetooth device connects or disconnects, and shows the last one on a map with a "tap to navigate" link. It only records events after you enable it, it is not live tracking, and the positions are stored only on your phone.</p>
+
+  <h3>Scan all nearby Bluetooth devices</h3>
+  <p>The scanner lists connected, paired and unknown devices – Classic and BLE, Bluetooth 4.0 to 5.3 – with type, name, Bluetooth address, protocol, vendor, services and signal strength (RSSI). New devices are highlighted, and you can filter by device type, name and time and sort by RSSI, address, name, vendor and more. Scans restart automatically if you want.</p>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/nearby-bluetooth-devices-list.webp" width="1080" height="2098" loading="lazy" alt="Scan results listing connected earbuds with aptX, AAC and SBC codecs, 44100 Hz sample rate and 60% battery, and a smartwatch using Bluetooth Low Energy with -51 dBm signal">
+    <figcaption>Scan results with codec, battery level, protocol and signal strength.</figcaption>
+  </figure>
+
+  <h3>Audio codec info and codec switching</h3>
+  <p>For headphones and earbuds the app shows the active codec, sample rate and bit depth, and which codecs the phone and the headphones support (SBC, AAC, aptX, aptX HD, LDAC and others). You can switch the codec, the sample rate (44.1, 48, 88.2 or 96 kHz) and the bit depth (16, 24 or 32 bit) where both devices support it. A chart compares the maximum bit rate of each codec, for example LDAC 990 kbps, aptX 352 kbps, SBC 328 kbps and AAC 250 kbps.</p>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/change-audio-codec-ldac-aptx.webp" width="1080" height="2098" loading="lazy" alt="Change codec dialog listing SBC, AAC, aptX, aptX HD and LDAC, sample rates from 44100 Hz to 96000 Hz and bit depths of 16, 24 and 32 bit">
+    <figcaption>Switch codec, sample rate and bit depth.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/codec-bit-rate-comparison.webp" width="1080" height="2098" loading="lazy" alt="Bar chart comparing maximum codec bit rates: LDAC 990 kbps, aptX HD 576 kbps, SSC 512 kbps, aptX 352 kbps, SBC 328 kbps and AAC 250 kbps">
+    <figcaption>Maximum bit rate of each codec.</figcaption>
+  </figure>
+
+  <h3>Headphone control and device battery level</h3>
+  <p>Connect or disconnect a device, set it as the active audio device when several are connected, change the volume and use previous, play/pause and next. On Android 9 and newer the app shows the battery level of connected devices that report it, such as 60% for a pair of earbuds.</p>
+
+  <figure>
+    <img src="/img/bluetooth-finder-scanner/headphone-audio-control.webp" width="1080" height="2098" loading="lazy" alt="Audio control dialog for Grado GW100 headphones with connect, disconnect and set as active buttons, a volume slider at level 5 (33%) and previous, play/pause and next controls">
+    <figcaption>Audio control for connected headphones.</figcaption>
+  </figure>
+
+  <h3>Manage and customize devices</h3>
+  <p>Pair and unpair devices, connect to them, save favorites, rename a device, change its device type, pin it to the top of the list, hide it from future scans or have the phone beep when it is found during a scan. Device details include the class code, device group, encryption state and BLE GATT characteristics.</p>
+
+  <h3>History, charts and export</h3>
+  <p>Every scan is saved, so you can replay any past scan and see which devices were around and when a device was first seen. Charts show, for example, how the found devices are distributed by device group, and the database can be exported for further processing.</p>
+
+  <h2>Who it is for</h2>
+  <ul class="plain">
+    <li>You lost one earbud somewhere at home and it is still switched on.</li>
+    <li>Your smartwatch or fitness band fell off and you need to know which room it is in.</li>
+    <li>You want to check whether your headphones use LDAC, aptX or plain SBC – and switch it.</li>
+    <li>You are curious which BLE devices and trackers are around you right now.</li>
+    <li>You develop or test Bluetooth devices and need RSSI, GATT and class details.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <ul class="plain">
+    <li>A device that is switched off, out of battery or not transmitting cannot be found by signal strength.</li>
+    <li>Signal strength tells you closer or farther, not an exact position; walls, furniture and bodies weaken the signal.</li>
+    <li>The last known location only works if you turned it on before the device was lost, and it shows where your phone was, not the device's exact spot.</li>
+    <li>Battery level of connected devices is shown only on Android 9 and newer, and only for devices that report it.</li>
+    <li>Codec switching and audio control are experimental and depend on the phone, the headphones and the Android version.</li>
+  </ul>
+
+  <h2>Free vs Pro</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Device finder, scanning, codec info, pairing</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Ads</td><td>Yes</td><td>No ads</td></tr>
+      <tr><td>Device customization (rename, change type)</td><td>Up to 2 devices</td><td>Unlimited</td></tr>
+      <tr><td>Replay scan history</td><td>Last 2 scans</td><td>All scans</td></tr>
+      <tr><td>Database export</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Price</td><td>Free</td><td>One-time purchase or subscription</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I find lost Bluetooth earbuds with my Android phone?</h3>
+    <p>Open Bluetooth Finder and Scanner, tap Device finder on your earbuds and walk around while you watch the signal strength in dBm: the number rises as you get closer and is highest (near 0 dBm) where the earbuds are. If the earbuds are still connected, you can also turn on the sound finder, which plays loud beeps in them. The earbuds must be switched on and have battery left.</p>
+
+    <h3>Can it find a Bluetooth device that is turned off or has a dead battery?</h3>
+    <p>No – a device that is switched off, out of battery or not transmitting sends no signal, so no app can measure its distance. If you turned on the optional last known location feature before the device was lost, the app can show on a map where your phone was when the device last connected or disconnected.</p>
+
+    <h3>Does it work with smartwatches and fitness bands?</h3>
+    <p>Yes – the app scans both Bluetooth Classic and Bluetooth Low Energy (BLE) devices, which covers most smartwatches, fitness bands, earbuds, headphones and hearing aids. Each device in the list shows its type, address, protocol and signal strength (RSSI).</p>
+
+    <h3>Why does the app need the location or nearby devices permission?</h3>
+    <p>Android requires it for Bluetooth scanning: on Android 12 and newer the app asks for the Nearby devices permission, and on Android 11 and older Android only allows Bluetooth scans with precise location permission. Background location is asked for only if you turn on the optional last known location feature, and those GPS positions are stored only on your phone.</p>
+
+    <h3>Can it show which codec (LDAC, aptX) my headphones use?</h3>
+    <p>Yes – the app shows the codec in use and the codecs supported by both your phone and your headphones, such as SBC, AAC, aptX, aptX HD and LDAC. It can also switch the codec, sample rate (44.1–96 kHz) and bit depth (16–32 bit) when both devices support it; this is an experimental feature that depends on the phone and Android version.</p>
+
+    <h3>Can it show the battery level of my Bluetooth headphones?</h3>
+    <p>Yes, on Android 9 and newer the app shows the battery level of connected Bluetooth devices that report it. On Android 8.1 and older this information is not available.</p>
+
+    <h3>Is Bluetooth Finder and Scanner free?</h3>
+    <p>Yes, the app is free to download and use, and it shows ads. An optional Pro upgrade, available as a one-time purchase or a subscription, removes the ads and unlocks unlimited device customization, the full scan history and data export.</p>
+
+    <h3>Which Android version does it need?</h3>
+    <p>Bluetooth Finder and Scanner runs on Android 6.0 and newer. Showing the battery level of connected devices needs Android 9 or newer.</p>
+  </div>
+
+  <section class="card">
+    <h2>Made by Zoltán Pallagi</h2>
+    <p>Bluetooth Finder and Scanner is developed by <a href="/about/">Zoltán Pallagi</a>, an Android developer of utility apps. Also by him: <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> – battery health %, mAh capacity and charging speed. See <a href="https://play.google.com/store/apps/dev?id=7670105093871187446">all his apps on Google Play</a>.</p>
+  </section>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dbluetooth-finder-scanner">Get Bluetooth Finder and Scanner on Google Play</a>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>

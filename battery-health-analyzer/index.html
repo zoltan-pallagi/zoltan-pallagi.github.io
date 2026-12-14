@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Battery Health and Analyzer – Check Android Battery Health</title>
+  <meta name="description" content="Check your Android battery health %, real mAh capacity and wear, and measure charging speed in mA and W. Free Android app, no ads, optional Pro upgrade.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/battery-health-analyzer/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <meta property="og:title" content="Battery Health and Analyzer – Check Android Battery Health">
+  <meta property="og:description" content="Check your Android battery health %, real mAh capacity and wear, and measure charging speed in mA and W. Free Android app, no ads, optional Pro upgrade.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/battery-health-analyzer/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/battery-health-analyzer/battery-health-percentage.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zoltan-pallagi.github.io/battery-health-analyzer/#app",
+        "name": "Battery Health and Analyzer",
+        "operatingSystem": "Android",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "Battery Health and Analyzer is a free, ad-free Android app that shows your battery health percentage by comparing the design capacity with the actual capacity in mAh, tracks battery wear over time, and measures live charging current in mA and power in W with an estimated time to full.",
+        "url": "https://zoltan-pallagi.github.io/battery-health-analyzer/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.developer.zpallagi.batteryanalyzer",
+        "sameAs": ["https://play.google.com/store/apps/details?id=com.developer.zpallagi.batteryanalyzer"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.4", "ratingCount": "575", "bestRating": "5" },
+        "author": { "@type": "Person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/about/" },
+        "screenshot": [
+          "https://zoltan-pallagi.github.io/img/battery-health-analyzer/battery-health-percentage.webp",
+          "https://zoltan-pallagi.github.io/img/battery-health-analyzer/charging-monitor-current-voltage-power.webp",
+          "https://zoltan-pallagi.github.io/img/battery-health-analyzer/wear-estimation-capacity-chart.webp",
+          "https://zoltan-pallagi.github.io/img/battery-health-analyzer/charging-history-summary.webp",
+          "https://zoltan-pallagi.github.io/img/battery-health-analyzer/home-screen-battery-widgets.webp"
+        ],
+        "featureList": [
+          "Battery health percentage: design capacity vs. actual capacity in mAh",
+          "Battery wear estimation over time",
+          "Health status (Good, Overheat, Dead, Over Voltage)",
+          "Editable design capacity",
+          "Charge event and charge cycle counts",
+          "Live charging current (mA), voltage (V) and power (W)",
+          "Estimated time to full charge",
+          "Charging session history with per-session statistics",
+          "Screen-on time and top apps by screen-on time",
+          "Mini and full home screen widgets",
+          "High battery, low battery and high temperature alerts (Pro)",
+          "AI Analysis battery report for an AI assistant (Pro)"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I check battery health on Android?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Install Battery Health and Analyzer and open the Health tab: it shows your battery health as a percentage together with the design capacity and the current capacity in mAh. The value comes from the phone's battery controller or from the app's own measurement of your charging sessions, and you can choose which one is shown." }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is the battery health percentage?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The health percentage is an estimate based on the values your phone reports, and the app labels each reading with its accuracy (for example High or Medium accuracy). The app's own measurement gets better as it records more charging sessions, and if your phone reports a wrong design capacity you can correct it in the app." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I test if my phone is fast charging?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Plug in the charger and open the Charging tab: it shows the live charging current in mA, the voltage in V, the power in W, the charger type and the estimated time to full. Try different chargers and cables and compare the mA and W values to see which one charges fastest." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is my battery draining fast?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Battery Health and Analyzer shows your screen-on time since midnight and since the last charge, and lists the apps with the most screen-on time, so you can see what uses your battery. The top-apps list needs the Android usage access permission." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is AI Analysis?",
+            "acceptedAnswer": { "@type": "Answer", "text": "AI Analysis is a Pro feature that creates a report from your battery and charging data and sends it to an AI assistant app on your phone for analysis. The app prepares the report; the analysis itself is done by the AI assistant you choose." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Battery Health and Analyzer free and ad-free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, the app is free and contains no ads. An optional Pro upgrade, a one-time in-app purchase, adds 6-month and all-time history statistics, High Precision Mode, battery level in the status bar, battery alerts and AI Analysis." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Android version does it need?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Battery Health and Analyzer runs on Android 9 and newer. On phones that do not report the battery capacity directly, the app estimates capacity and health from your charging sessions." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zoltan-pallagi.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Battery Health and Analyzer", "item": "https://zoltan-pallagi.github.io/battery-health-analyzer/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">Battery Health and Analyzer</li>
+    </ol>
+  </nav>
+
+  <h1>Battery Health and Analyzer – Check Battery Health, mAh Capacity and Charging Speed</h1>
+
+  <p class="lead">Battery Health and Analyzer is a free, ad-free Android app that shows your battery health percentage by comparing the design capacity with the actual capacity in mAh, tracks battery wear over time, and measures live charging current in mA and power in W with an estimated time to full.</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.developer.zpallagi.batteryanalyzer&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dbattery-health-analyzer">Get it on Google Play</a>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/battery-health-percentage.webp" width="1080" height="2098" alt="Battery Health screen showing 99% health rated Good, measured by the battery controller with medium accuracy, design capacity 3785 mAh versus current capacity 3771 mAh, and 527 charging events">
+    <figcaption>Battery health: design vs. current capacity in mAh.</figcaption>
+  </figure>
+
+  <h2>At a glance</h2>
+  <table>
+    <tbody>
+      <tr><th scope="row">Price</th><td>Free</td></tr>
+      <tr><th scope="row">Ads</th><td>No ads</td></tr>
+      <tr><th scope="row">In-app purchases</th><td>Optional Pro upgrade, one-time purchase</td></tr>
+      <tr><th scope="row">Platform</th><td>Android</td></tr>
+      <tr><th scope="row">Minimum Android</th><td>Android 9</td></tr>
+      <tr><th scope="row">Rating on Google Play</th><td>4.4 / 5 from 575 ratings (as of December 2026)</td></tr>
+      <tr><th scope="row">Downloads</th><td>50K+</td></tr>
+      <tr><th scope="row">Developer</th><td><a href="/about/">Zoltán Pallagi</a></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Features</h2>
+
+  <h3>Battery health percentage and capacity in mAh</h3>
+  <p>The Health tab compares your battery's design capacity with its current capacity in mAh – for example 3785 mAh designed vs. 3771 mAh now – and shows the result as a health percentage with a status (Good, Overheat, Dead, Over Voltage). You choose whether the headline value comes from the phone's battery controller or from the app's own measurement, and an accuracy label shows how reliable the current reading is. If your phone reports a wrong design capacity, you can edit it.</p>
+
+  <h3>Wear estimation over time</h3>
+  <p>A wear chart plots the estimated capacity in mAh after each charging session against the design capacity, so you can see how your battery ages. The estimate is based on the phone's charge counter or on the app's own calculation; on phones that do not report capacity directly, the app estimates it from your charging sessions.</p>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/wear-estimation-capacity-chart.webp" width="1080" height="2098" loading="lazy" alt="Wear estimation chart with high accuracy showing estimated capacity between about 3650 and 3753 mAh against a 3785 mAh design capacity, based on 29 charging sessions, above 527 charging events and 153.3 charge cycles">
+    <figcaption>Wear estimation chart, charge events and charge cycles.</figcaption>
+  </figure>
+
+  <h3>Charge counts and charge cycles</h3>
+  <p>The app counts every charging event since you installed it and converts the recorded charging into full charge cycles (0–100%), for example 527 charging events and 153.3 cycles.</p>
+
+  <h3>Charging monitor and speed test</h3>
+  <p>While charging, the Charging tab shows the live current in mA, the voltage in V and the power in W, the charger type (for example USB or AC) and the estimated time to full. Live charts plot current, voltage and power during the session, so you can compare chargers and cables.</p>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/charging-monitor-current-voltage-power.webp" width="1080" height="2340" loading="lazy" alt="Charging Monitor screen on standard USB charging showing 397 mA current, 4.03 V voltage, 1.6 W power, about 2 hours 2 minutes remaining to full, and a rising current chart">
+    <figcaption>Charging monitor: current in mA, voltage in V, power in W.</figcaption>
+  </figure>
+
+  <h3>Charging history</h3>
+  <p>With background monitoring on, every charging session is saved. Summaries for the last 24 hours, 7 days and 30 days show average, minimum and maximum battery level, average temperature, average charge duration and the number of sessions. Each session lists start and end time, duration, average and maximum charging current, minimum, average and maximum temperature, charger type, mAh charged and the estimated capacity.</p>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/charging-history-summary.webp" width="1080" height="2340" loading="lazy" alt="Battery History screen with background monitoring on and a last-24-hours summary: 71% average level, 40% minimum, 95% maximum, 26.9 °C average temperature, 10 minutes average charge duration and 5 sessions, followed by a list of charging sessions">
+    <figcaption>Charging history with 24 h, 7 day and 30 day summaries.</figcaption>
+  </figure>
+
+  <h3>Screen-on time and top apps</h3>
+  <p>See your screen-on time since midnight and since the last charge, and the apps with the most screen-on time, to find out where your battery goes.</p>
+
+  <h3>Widgets and alerts</h3>
+  <p>Mini and full home screen widgets show battery level, current, voltage, temperature and power at a glance. With Pro, alerts notify you when charging reaches a set level (60–100%), when the battery drops below a set level (5–50%) and when the battery temperature reaches a set limit (40–55 °C).</p>
+
+  <figure>
+    <img src="/img/battery-health-analyzer/home-screen-battery-widgets.webp" width="1080" height="2098" loading="lazy" alt="Home screen with Battery Health and Analyzer widgets showing 31% battery level, 405 mA current, 3.50 V voltage, 31.6 °C temperature and -1.4 W power">
+    <figcaption>Mini and full widgets on the home screen.</figcaption>
+  </figure>
+
+  <h3>AI Analysis (Pro)</h3>
+  <p>AI Analysis creates a report from your battery and charging data and sends it to an AI assistant app on your phone, which analyzes it.</p>
+
+  <h2>Who it is for</h2>
+  <ul class="plain">
+    <li>You want to know if your battery is worn and whether it is time to replace it.</li>
+    <li>You are checking a used phone's battery capacity in mAh before or after buying it.</li>
+    <li>You want to know if your charger or cable really fast charges, measured in mA and W.</li>
+    <li>Your battery drains fast and you want to see which apps keep the screen on the longest.</li>
+    <li>You want a notification when charging reaches a set level or the battery gets too hot.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <ul class="plain">
+    <li>The health percentage is an estimate based on the values your phone reports, and the app's own measurement needs several charging sessions.</li>
+    <li>Charging current and voltage accuracy depends on how the phone's hardware reports them.</li>
+    <li>On phones that do not report battery capacity directly, capacity and health are estimated from charging sessions.</li>
+    <li>Charge counts, cycles and history start when you install the app and turn on background monitoring; earlier charging is not known.</li>
+  </ul>
+
+  <h2>Free vs Pro</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Battery health %, capacity, wear estimation</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Charging monitor (mA, V, W, time to full)</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Charging history summaries</td><td>Last 24 h, 7 days, 30 days</td><td>Also 6 months and all time</td></tr>
+      <tr><td>Screen-on time, widgets</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>High Precision Mode (live current, voltage and temperature monitoring)</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Battery level in the status bar</td><td>No</td><td>Yes</td></tr>
+      <tr><td>High battery, low battery and temperature alerts</td><td>No</td><td>Yes</td></tr>
+      <tr><td>AI Analysis</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Ads</td><td>No ads</td><td>No ads</td></tr>
+      <tr><td>Price</td><td>Free</td><td>One-time in-app purchase</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I check battery health on Android?</h3>
+    <p>Install Battery Health and Analyzer and open the Health tab: it shows your battery health as a percentage together with the design capacity and the current capacity in mAh. The value comes from the phone's battery controller or from the app's own measurement of your charging sessions, and you can choose which one is shown.</p>
+
+    <h3>How accurate is the battery health percentage?</h3>
+    <p>The health percentage is an estimate based on the values your phone reports, and the app labels each reading with its accuracy (for example High or Medium accuracy). The app's own measurement gets better as it records more charging sessions, and if your phone reports a wrong design capacity you can correct it in the app.</p>
+
+    <h3>How do I test if my phone is fast charging?</h3>
+    <p>Plug in the charger and open the Charging tab: it shows the live charging current in mA, the voltage in V, the power in W, the charger type and the estimated time to full. Try different chargers and cables and compare the mA and W values to see which one charges fastest.</p>
+
+    <h3>Why is my battery draining fast?</h3>
+    <p>Battery Health and Analyzer shows your screen-on time since midnight and since the last charge, and lists the apps with the most screen-on time, so you can see what uses your battery. The top-apps list needs the Android usage access permission.</p>
+
+    <h3>What is AI Analysis?</h3>
+    <p>AI Analysis is a Pro feature that creates a report from your battery and charging data and sends it to an AI assistant app on your phone for analysis. The app prepares the report; the analysis itself is done by the AI assistant you choose.</p>
+
+    <h3>Is Battery Health and Analyzer free and ad-free?</h3>
+    <p>Yes, the app is free and contains no ads. An optional Pro upgrade, a one-time in-app purchase, adds 6-month and all-time history statistics, High Precision Mode, battery level in the status bar, battery alerts and AI Analysis.</p>
+
+    <h3>Which Android version does it need?</h3>
+    <p>Battery Health and Analyzer runs on Android 9 and newer. On phones that do not report the battery capacity directly, the app estimates capacity and health from your charging sessions.</p>
+  </div>
+
+  <section class="card">
+    <h2>Made by Zoltán Pallagi</h2>
+    <p>Battery Health and Analyzer is developed by <a href="/about/">Zoltán Pallagi</a>, an Android developer of utility apps. Also by him: <a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a> – find lost earbuds and scan nearby Bluetooth devices. See <a href="https://play.google.com/store/apps/dev?id=7670105093871187446">all his apps on Google Play</a>.</p>
+  </section>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.developer.zpallagi.batteryanalyzer&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dbattery-health-analyzer">Get Battery Health and Analyzer on Google Play</a>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>
