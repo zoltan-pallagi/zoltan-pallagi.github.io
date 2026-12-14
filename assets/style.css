@@ -40,3 +40,17 @@ footer { font-size: 0.85rem; color: #777; margin-top: 48px; border-top: 1px soli
   h1 { font-size: 2rem; }
   main { padding-top: 48px; }
 }
+
+/* App icon + header, home page cards with screenshot */
+.app-head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+.app-head h1, .app-head h2, .app-head h3 { margin: 0; }
+.app-icon { width: 56px; height: 56px; border-radius: 14px; flex-shrink: 0; }
+.app-icon.lg { width: 72px; height: 72px; border-radius: 16px; }
+.app-body { display: flex; flex-direction: column; gap: 16px; }
+.app-shot { align-self: center; }
+.app-shot img { display: block; width: 180px; height: auto; border-radius: 12px; border: 1px solid #ddd; }
+@media (min-width: 640px) {
+  .app-body { flex-direction: row; align-items: flex-start; }
+  .app-text { flex: 1; }
+  .app-shot { align-self: flex-start; }
+}
