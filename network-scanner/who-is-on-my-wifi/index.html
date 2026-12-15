@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who Is on My WiFi? See Connected Devices on Android</title>
+  <meta name="description" content="See every device on your WiFi from your Android phone: name, maker, IP and MAC address, how to spot unknown devices, get new-device alerts and block intruders.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/network-scanner/who-is-on-my-wifi/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/network-scanner/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/network-scanner/apple-touch-icon.png">
+  <meta property="og:title" content="Who Is on My WiFi? See Connected Devices on Android">
+  <meta property="og:description" content="See every device on your WiFi from your Android phone: name, maker, IP and MAC address, how to spot unknown devices, get new-device alerts and block intruders.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/network-scanner/who-is-on-my-wifi/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/network-scanner/who-is-on-my-wifi/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Network Scanner icon next to the device list of a home WiFi network with a Wi-Fi router and a NAS, each with IP address, MAC address, ping time and vendor">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/network-scanner/who-is-on-my-wifi/#article",
+        "headline": "Who Is Connected to My WiFi? How to Check with Your Android Phone",
+        "description": "See every device on your WiFi from your Android phone: name, maker, IP and MAC address, how to spot unknown devices, get new-device alerts and block intruders.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-15",
+        "image": "https://zoltan-pallagi.github.io/img/network-scanner/who-is-on-my-wifi/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/network-scanner/who-is-on-my-wifi/",
+        "about": {
+          "@id": "https://zoltan-pallagi.github.io/network-scanner/#app"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can I see who is connected to my WiFi from my phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Connect the phone to the WiFi, open Network Scanner and tap Start. The app lists every device that answers with its IP address, name, model, manufacturer, MAC address when available, ping time and the date it was first seen, and puts new devices at the top of the list."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I kick someone off my WiFi with the app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only your router can block a device. Network Scanner shows you which device is unknown and opens your router's settings page in one tap, where you can block it. The safest fix is to change the WiFi password and use WPA2 or WPA3, so every device has to reconnect with the new password."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a notification when a new device joins my WiFi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, with the Extreme Edition (Pro) of Network Scanner. Scan the network once, then turn on Monitor this network in the background on the Known devices screen. While your phone is on that WiFi, the app scans it every 15 minutes, 30 minutes, 1, 3 or 6 hours and notifies you about devices never seen there before. Android may delay the checks to save battery."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do some devices show no MAC address or an unknown maker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Android does not let apps read the MAC addresses of other devices directly, so Network Scanner gets them from NetBIOS, from your router via SNMP or from mDNS, and not every device answers these. Many phones also use a private, random MAC address for each WiFi network, so their maker cannot be looked up. They are often your own devices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is a device missing from the list?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A device that is asleep, turned off or ignores network requests may not answer the scan. Wake the device up and scan again, or compare with the client list in your router's settings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the scan work on mobile data or someone else's network?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The scan only works on the WiFi network your phone is connected to. Scan only networks you own or are allowed to check."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Network Scanner",
+            "item": "https://zoltan-pallagi.github.io/network-scanner/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Who is on my WiFi",
+            "item": "https://zoltan-pallagi.github.io/network-scanner/who-is-on-my-wifi/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/network-scanner/">Network Scanner</a></li>
+      <li aria-current="page">Who is on my WiFi</li>
+    </ol>
+  </nav>
+
+  <h1>Who Is Connected to My WiFi? How to Check with Your Android Phone</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of Network Scanner</p>
+
+  <div class="answer">
+    <p>To see who is connected to your WiFi, scan your network from a phone that is connected to it. In the free Network Scanner app, tap Start: it lists every device that answers with its name, model, manufacturer, IP address, MAC address when available, ping time and the date it was first seen, and puts new devices at the top. Your router's settings page is the place to block a device, and the app opens it in one tap.</p>
+  </div>
+
+  <h2>Step by step: list the devices on your network</h2>
+  <ol class="steps">
+    <li><strong>Connect your phone to the WiFi you want to check.</strong> A scan sees only the network the phone is on.</li>
+    <li><strong>Tap Start.</strong> Open <a href="/network-scanner/">Network Scanner</a> and tap Start. Each device gets a card with its IP address, name, MAC address, ping time in ms, DNS name, network card vendor and the date it was first seen.</li>
+    <li><strong>Identify each device.</strong> The app detects the device type – phone, PC, TV, printer, camera, router or IoT device – and asks the devices for their names via mDNS / Bonjour, UPnP / SSDP, NetBIOS and HTTP, so you see names such as “Bedroom TV · Google, Inc. · Chromecast” instead of bare IP addresses. Count what you own: phones, laptops, TV, speakers, plugs, cameras, the doorbell.</li>
+    <li><strong>Name the ones you know.</strong> On the Known devices screen you can rename devices, set icons and add notes (free: up to 3 devices; Extreme Edition: unlimited).</li>
+    <li><strong>Scan again later.</strong> New devices are highlighted at the top of the list, so a device that was not there yesterday stands out. With the Extreme Edition (Pro), background monitoring checks the network for you and sends a notification when a new device joins.</li>
+    <li><strong>Check the router's list.</strong> Open router settings takes you to your router's admin page, where you can compare with its list of connected clients and block a device.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/network-scanner/device-list-who-is-on-wifi.webp" width="1080" height="1920" alt="Device list of a home WiFi network with 18 devices, showing a Wi-Fi router at 192.168.1.1 and a Family NAS at 192.168.1.10, each with name, MAC address, 2–3 ms ping time, DNS name, vendor and first-seen date">
+    <figcaption>Every device on your WiFi with name, MAC address, ping time and vendor.</figcaption>
+  </figure>
+
+  <h2>How a network scan finds devices</h2>
+  <p>A home network usually uses one IP range, for example 192.168.1.1 to 192.168.1.254. The app checks the addresses in this range and lists the devices that answer. Android does not give apps the MAC addresses of other devices directly, so Network Scanner gets them from NetBIOS, from your router's device table via SNMP when the router allows it, or from mDNS; not every device answers these, so some show no MAC address.</p>
+  <p>The maker comes from the MAC address or from the device itself. Many phones and tablets use a private, random MAC address for each network, so their maker may be unknown even though they are your own devices. Network Scanner still recognizes your devices between scans without a MAC address.</p>
+
+  <h2>When a device is missing or unclear</h2>
+  <ul class="plain">
+    <li><strong>Sleeping or silent devices.</strong> A phone with the screen off, or a device that ignores network requests, may not answer; wake it up and scan again.</li>
+    <li><strong>Unknown maker.</strong> Usually a phone with a private MAC address. Check the name and DNS name, or turn your devices off one by one and scan again.</li>
+    <li><strong>The app does not block devices.</strong> Blocking and passwords are set in the router; Network Scanner opens its settings page for you.</li>
+  </ul>
+
+  <figure>
+    <img src="/img/network-scanner/known-devices-first-seen.webp" width="1080" height="1920" loading="lazy" alt="Known devices screen for Home WiFi with a Monitor this network in the background switch, 20 devices of which 18 online, listing Bedroom TV, Desk Lamp Plug, Family NAS, Front Door Camera, Galaxy S24 and Garden Camera with maker, IP, MAC address and first-seen date">
+    <figcaption>Known devices with first-seen dates and the background monitoring switch.</figcaption>
+  </figure>
+
+  <h2>Found a device you do not recognize?</h2>
+  <ol class="steps">
+    <li>Make sure it is not one of your own: smart plugs, bulbs, the TV, a printer or a guest's phone are the usual suspects.</li>
+    <li>Change the WiFi password in the router and use WPA2 or WPA3 security. Every device then has to reconnect with the new password.</li>
+    <li>Turn off WPS in the router if you do not use it, and change the router's own admin password if it is still the default.</li>
+    <li>Run the security audit: it checks up to 100 found devices for security-relevant open ports such as remote access (SSH, RDP, VNC, Telnet), file sharing and cameras, marks cleartext services such as HTTP, FTP and Telnet as insecure, and saves the report as a PDF.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/network-scanner/security-audit-open-ports.webp" width="1080" height="1920" loading="lazy" alt="Security audit summary: 18 devices scanned, 11 with open ports, 32 open ports, 7 devices with insecure cleartext services, followed by port 80 http marked insecure on 7 devices and ports 21 ftp and 23 telnet marked insecure">
+    <figcaption>Security audit: open ports on your devices, grouped by risk.</figcaption>
+  </figure>
+
+  <h2>Other options</h2>
+  <p>Your <strong>router's admin page</strong> (often at the gateway address, such as 192.168.1.1) or the router maker's app shows the devices the router itself has registered, including ones asleep at the moment, and is the only place where you can block a device. Use it when you need the definitive list or want to remove someone. A phone scan is quicker when you do not know the router password, or when you want device names, makers and open ports at a glance.</p>
+  <p><a href="/wifi-analyzer/">WiFi Analyzer</a>, another free app by the same developer, also shows connected devices next to its WiFi channel and signal tools. A crowded network can also slow everyone down – see <a href="/wifi-analyzer/best-wifi-channel/">how to find the best WiFi channel</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How can I see who is connected to my WiFi from my phone?</h3>
+    <p>Connect the phone to the WiFi, open Network Scanner and tap Start. The app lists every device that answers with its IP address, name, model, manufacturer, MAC address when available, ping time and the date it was first seen, and puts new devices at the top of the list.</p>
+
+    <h3>Can I kick someone off my WiFi with the app?</h3>
+    <p>No. Only your router can block a device. Network Scanner shows you which device is unknown and opens your router's settings page in one tap, where you can block it. The safest fix is to change the WiFi password and use WPA2 or WPA3, so every device has to reconnect with the new password.</p>
+
+    <h3>Can I get a notification when a new device joins my WiFi?</h3>
+    <p>Yes, with the Extreme Edition (Pro) of Network Scanner. Scan the network once, then turn on Monitor this network in the background on the Known devices screen. While your phone is on that WiFi, the app scans it every 15 minutes, 30 minutes, 1, 3 or 6 hours and notifies you about devices never seen there before. Android may delay the checks to save battery.</p>
+
+    <h3>Why do some devices show no MAC address or an unknown maker?</h3>
+    <p>Android does not let apps read the MAC addresses of other devices directly, so Network Scanner gets them from NetBIOS, from your router via SNMP or from mDNS, and not every device answers these. Many phones also use a private, random MAC address for each WiFi network, so their maker cannot be looked up. They are often your own devices.</p>
+
+    <h3>Why is a device missing from the list?</h3>
+    <p>A device that is asleep, turned off or ignores network requests may not answer the scan. Wake the device up and scan again, or compare with the client list in your router's settings.</p>
+
+    <h3>Does the scan work on mobile data or someone else's network?</h3>
+    <p>The scan only works on the WiFi network your phone is connected to. Scan only networks you own or are allowed to check.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/network-scanner/app-icon.webp" width="192" height="192" alt="Network Scanner app icon">
+      <h2>See who is on your network</h2>
+    </div>
+    <p>Network Scanner is free with ads on Android 11 and newer. The Extreme Edition (Pro), a one-time purchase or subscription in the app, removes the ads and adds new-device alerts, camera finder details, full port scans and export.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.networkscanner&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=who-is-on-my-wifi&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dwho-is-on-my-wifi">Get Network Scanner (free)</a>
+    <p class="meta"><a href="/network-scanner/">All features, Free vs Extreme Edition and FAQ: Network Scanner</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>
