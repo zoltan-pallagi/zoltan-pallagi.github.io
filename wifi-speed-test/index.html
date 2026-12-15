@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WiFi Speed Test – LAN, NAS, iPerf3 and Internet Speed</title>
+  <meta name="description" content="Measure WiFi, LAN, NAS and internet speed on Android with TCP, UDP, SMB, FTP and iPerf3 (Pro). Compare protocols, debug slow NAS transfers, test routers.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/wifi-speed-test/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/wifi-speed-test/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/wifi-speed-test/apple-touch-icon.png">
+  <meta property="og:title" content="WiFi Speed Test – LAN, NAS, iPerf3 and Internet Speed">
+  <meta property="og:description" content="Measure WiFi, LAN, NAS and internet speed on Android with TCP, UDP, SMB, FTP and iPerf3 (Pro). Compare protocols, debug slow NAS transfers, test routers.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/wifi-speed-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/wifi-speed-test/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WiFi Speed Test and WiFi Speed Test Pro icons next to a test showing 789 Mbit/s WiFi upload and 799 Mbit/s internet download">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zoltan-pallagi.github.io/wifi-speed-test/#free",
+        "name": "WiFi - Internet Speed Test",
+        "alternateName": "WiFi Speed Test",
+        "operatingSystem": "Android 9+",
+        "applicationCategory": "UtilitiesApplication",
+        "image": "https://zoltan-pallagi.github.io/img/wifi-speed-test/app-icon.webp",
+        "description": "WiFi Speed Test is a free Android app that measures network speed in Mbit/s with several protocols: WiFi to the router, internet download and upload, TCP and UDP between two devices, SMB (Samba) shares and NAS drives, and FTP servers. Every result is saved for comparison.",
+        "url": "https://zoltan-pallagi.github.io/wifi-speed-test/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester",
+        "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.1", "ratingCount": "10669", "bestRating": "5" },
+        "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
+        "screenshot": [
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/wifi-vs-internet-speed-test.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/tcp-udp-test-two-devices.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/smb-nas-speed-test.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/test-run-details.webp"
+        ],
+        "featureList": [
+          "WiFi speed test between the phone and the router, no server needed",
+          "Internet download and upload speed and ping (speedchecker.com)",
+          "TCP and UDP speed test between two devices (computer server app or a second phone)",
+          "SMB (Samba) share and NAS speed test, SMB1 and SMB2",
+          "FTP server speed test",
+          "Upload, download or both directions",
+          "Data size from 1 MB to 1000 MB or until stop; message block size 128 to 32768 bytes",
+          "Live speed graph with signal strength (RSSI)",
+          "Automatic results history with test details, comments and charts",
+          "Ethernet mode, tethering and hotspot support"
+        ]
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zoltan-pallagi.github.io/wifi-speed-test/#pro",
+        "name": "WiFi Speed Test Pro",
+        "operatingSystem": "Android 9+",
+        "applicationCategory": "UtilitiesApplication",
+        "image": "https://zoltan-pallagi.github.io/img/wifi-speed-test/app-icon-pro.webp",
+        "description": "WiFi Speed Test Pro is the paid, ad-free version of WiFi Speed Test that adds a built-in iPerf3 client for testing PCs, NAS drives, routers and switches that run an iPerf3 server, plus WiFi tests up to 24 hours with a custom target, a test timer, graph zoom and CSV export.",
+        "url": "https://zoltan-pallagi.github.io/wifi-speed-test/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtesterpro",
+        "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtesterpro"],
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.1", "ratingCount": "503", "bestRating": "5" },
+        "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
+        "screenshot": [
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/iperf3-client-test.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/live-speed-graph-rssi.webp"
+        ],
+        "featureList": [
+          "All WiFi Speed Test features",
+          "Built-in iPerf3 client (port 5201, parallel streams, upload and download)",
+          "WiFi test run time from 10 seconds to 24 hours",
+          "WiFi test with a custom target host",
+          "Test timer for TCP, UDP, SMB and FTP tests",
+          "Graph zoom, scroll and time frame",
+          "Export results to CSV",
+          "No ads"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need a second device or a server to test my network speed?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Not for the WiFi and internet tests: the WiFi test measures the speed between your phone and your router, and the internet test uses speedchecker.com servers. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or a second phone with the app in TCP SERVER mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I test my NAS speed from an Android phone?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Open the SMB tab, enter the share path (for example 192.168.1.102/video), the username and password if the share needs them, choose Upload, Download or Both and tap Start. The app copies test data to and from the share and shows the current and average speed in Mbit/s. If the NAS also runs an FTP server or an iPerf3 server, test it with FTP or iPerf3 (Pro) too and compare the results." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is my NAS slower over SMB than over TCP or iPerf3?",
+            "acceptedAnswer": { "@type": "Answer", "text": "If a raw TCP or iPerf3 test to the same network is fast but SMB is slow, the WiFi link is not the bottleneck: the difference comes from the file sharing protocol, the NAS disks or its SMB settings. Test upload and download separately, because they can behave very differently, and compare SMB with and without the SMBv2 compatibility option." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I test a Cisco router or switch with iPerf3?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, with WiFi Speed Test Pro, if the device runs an iPerf3 server. Open the IPERF tab, enter the router's or switch's address and the iPerf3 port (5201 by default), set the number of parallel client streams (iPerf3 -P) and tap Start. The same works with any computer, NAS or router that runs iperf3 -s." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between the WiFi test and the internet test?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The WiFi test measures the throughput between your phone and your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result is high but the internet result is low, the bottleneck is your internet provider, not your WiFi." }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I test with TCP or UDP?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Use TCP to see the real transfer speed of file copies and most apps. Use UDP (beta) to send data at a target bandwidth you set in Mbit/s and see how much of it is lost: the result window shows the data sent, received and lost. Some data loss is normal with UDP." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between WiFi Speed Test and WiFi Speed Test Pro?",
+            "acceptedAnswer": { "@type": "Answer", "text": "WiFi Speed Test is free and shows ads; WiFi Speed Test Pro is a separate paid app without ads. Pro adds the iPerf3 client, WiFi tests from 10 seconds up to 24 hours (the free app runs 10 seconds) with a custom target instead of the router, a timer that stops TCP, UDP, SMB and FTP tests after a set time, graph zoom and time frame, and CSV export of the results." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Android version do the apps need, and do they work over Ethernet or tethering?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Both apps run on Android 9 and newer. They also test wired networks: turn on Ethernet mode in the settings when the phone or tablet is connected with an Ethernet adapter. With USB or WiFi tethering, turn on the skip connection check option; some functions are limited in that mode." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zoltan-pallagi.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "WiFi Speed Test and WiFi Speed Test Pro", "item": "https://zoltan-pallagi.github.io/wifi-speed-test/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">WiFi Speed Test and WiFi Speed Test Pro</li>
+    </ol>
+  </nav>
+
+  <div class="app-head page-head">
+    <img class="app-icon lg" src="/img/wifi-speed-test/app-icon-pro.webp" width="192" height="192" alt="WiFi Speed Test Pro app icon">
+    <h1>WiFi Speed Test and WiFi Speed Test Pro – Measure WiFi, LAN, NAS and Internet Speed with TCP, UDP, SMB, FTP and iPerf3</h1>
+  </div>
+
+  <p class="lead">WiFi Speed Test (on Google Play: WiFi - Internet Speed Test) is a free Android app that measures network speed in Mbit/s with several protocols – WiFi to the router, internet download and upload, TCP and UDP between two devices, SMB (Samba) shares and NAS drives, and FTP servers – and saves every result so you can compare them. WiFi Speed Test Pro is the paid, ad-free version that adds a built-in iPerf3 client for testing computers, NAS drives, routers and switches, plus longer and timed tests, graph zoom and CSV export.</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtesterpro&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=wifi-speed-test&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dwifi-speed-test">Get WiFi Speed Test Pro</a>
+  <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=wifi-speed-test&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dwifi-speed-test">Get WiFi Speed Test (free)</a>
+
+  <figure>
+    <img src="/img/wifi-speed-test/wifi-vs-internet-speed-test.webp" width="1080" height="2098" alt="WiFi and internet test on one screen: WiFi upload 789.07 Mbit/s to the router at 192.168.1.1 with 0 ms ping, internet download 799.03 Mbit/s and upload 238.96 Mbit/s with 7 ms ping, on a 2401 Mbps WiFi link at -59 dBm on channel 36">
+    <figcaption>WiFi and internet speed in one test: here the WiFi (789 Mbit/s) is not the bottleneck.</figcaption>
+  </figure>
+
+  <p>WiFi Speed Test is not just an internet speed test. It is a detailed network speed tester for finding where a connection slows down: in the WiFi, in the local network (LAN), in a NAS or file server, or at the internet provider. Run the same transfer with different protocols and directions, and compare the saved results.</p>
+
+  <h2>At a glance</h2>
+  <table>
+    <thead>
+      <tr><th scope="col"></th><th scope="col">WiFi Speed Test</th><th scope="col">WiFi Speed Test Pro</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Name on Google Play</th><td>WiFi - Internet Speed Test</td><td>WiFi Speed Test Pro</td></tr>
+      <tr><th scope="row">Price</th><td>Free</td><td>Paid app</td></tr>
+      <tr><th scope="row">Ads</th><td>Yes</td><td>No ads</td></tr>
+      <tr><th scope="row">Test types</th><td>WiFi, Internet, TCP, UDP, SMB, FTP, TCP server</td><td>All free test types + iPerf3</td></tr>
+      <tr><th scope="row">Platform</th><td>Android</td><td>Android</td></tr>
+      <tr><th scope="row">Minimum Android</th><td>Android 9</td><td>Android 9</td></tr>
+      <tr><th scope="row">Connections</th><td colspan="2">WiFi, Ethernet (Ethernet mode), USB and WiFi tethering, hotspot</td></tr>
+      <tr><th scope="row">Rating on Google Play</th><td>4.1 / 5 from 10,669 ratings</td><td>4.1 / 5 from 503 ratings</td></tr>
+      <tr><th scope="row">Developer</th><td colspan="2"><a href="/about/">Zoltán Pallagi</a></td></tr>
+    </tbody>
+  </table>
+  <p class="meta">Ratings on Google Play (US) as of December 2026.</p>
+
+  <h2>Which test to use</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Test</th><th scope="col">What it measures</th><th scope="col">What you need</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>WiFi</td><td>Upload speed from the phone to the router over WiFi</td><td>Nothing else</td></tr>
+      <tr><td>Internet</td><td>Download and upload speed and ping to the internet</td><td>Internet connection (uses mobile data or WiFi traffic)</td></tr>
+      <tr><td>TCP / UDP</td><td>Speed between the phone and another device on the network; UDP also shows lost data</td><td>A computer running wifi_speed_test_server, or a second phone in TCP SERVER mode</td></tr>
+      <tr><td>SMB</td><td>File copy speed to and from a NAS or a Windows / Samba share</td><td>A shared folder (SMB1 or SMB2)</td></tr>
+      <tr><td>FTP</td><td>Upload and download speed to an FTP server</td><td>An FTP server</td></tr>
+      <tr><td>iPerf3 (Pro)</td><td>Throughput to an iPerf3 server, with parallel streams</td><td>A computer, NAS, router or switch running iperf3 -s</td></tr>
+      <tr><td>TCP SERVER</td><td>Turns this phone into the other end of a TCP / UDP test</td><td>A second phone with the app</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Features</h2>
+
+  <h3>WiFi and internet speed side by side</h3>
+  <p>The WIFI/INTERNET tab runs two tests at once without any server: the WiFi test sends data from the phone to the router (or, in Pro, to a custom target) and the internet test measures download, upload and ping to the best speedchecker.com server. The graph shows the WiFi speed, internet download and internet upload together, and the header shows the WiFi network's link speed in Mbps, signal strength in dBm and channel. A high WiFi result with a low internet result means the bottleneck is the internet provider.</p>
+
+  <h3>TCP and UDP between two devices</h3>
+  <p>To measure the network between two devices, start the free wifi_speed_test_server (.exe for Windows or the .py script) on a computer – get it from the <a href="https://bitbucket.org/pzolee/tcpserver/downloads/">server download page on Bitbucket</a> – or run the app on a second phone in TCP SERVER mode. The Browse button finds running servers on the network. Test upload, download or both, over TCP (port 1212) or UDP (port 1213, beta) with a target bandwidth in Mbit/s; the UDP result window shows the data sent, received and lost.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/tcp-udp-test-two-devices.webp" width="1080" height="2098" loading="lazy" alt="TCP/UDP tab with TCP selected, remote server address 192.168.1.73, TCP port 1212 and UDP port 1213, after an upload of 1000 MB in 14 seconds at 562.82 Mbit/s">
+    <figcaption>TCP test to a computer on the LAN: 1000 MB uploaded in 14 s, 562.82 Mbit/s.</figcaption>
+  </figure>
+
+  <h3>NAS and SMB share speed test</h3>
+  <p>The SMB tab copies test data to and from a NAS drive or a Windows or Samba shared folder: enter the network path (for example 192.168.1.102/video), an optional username, password and domain, and turn on SMBv2 compatibility for shares that need it. Because upload and download are measured separately and every result is saved, you can track down problems such as a NAS that receives files fast but sends them slowly, or a share that is much slower than a raw TCP test on the same network.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/smb-nas-speed-test.webp" width="1080" height="2098" loading="lazy" alt="SMB tab for a NAS speed test with SMBv2 compatibility enabled, the Samba network path 192.168.1.102/video and optional username and password fields, after a 1000 MB upload at 562.82 Mbit/s">
+    <figcaption>NAS test over SMB with SMBv2 compatibility.</figcaption>
+  </figure>
+
+  <h3>FTP server speed test</h3>
+  <p>The FTP tab measures upload and download speed to an FTP server with a server address, port, folder, username and password – useful for NAS drives, routers with a USB disk, and file servers that offer FTP next to SMB.</p>
+
+  <h3>iPerf3 client for routers, switches and servers (Pro)</h3>
+  <p>WiFi Speed Test Pro has a built-in iPerf3 client: enter the address of a device running an iPerf3 server, the port (5201 by default) and the number of parallel client streams (iPerf3 -P), and measure upload or download (reverse mode) throughput. Use it to test Cisco and other routers or switches that run an iPerf3 server, a NAS, or a computer running iperf3 -s, without a laptop.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/iperf3-client-test.webp" width="1080" height="2098" loading="lazy" alt="IPERF tab in WiFi Speed Test Pro with remote server address 192.168.1.73, iPerf port 5201 and 1 parallel client stream">
+    <figcaption>iPerf3 client in Pro: server address, port 5201 and parallel streams.</figcaption>
+  </figure>
+
+  <h3>Detailed test settings</h3>
+  <ul>
+    <li>Data size: 1, 10, 50, 100, 200, 500, 700 or 1000 MB, or until you stop the test</li>
+    <li>Message block size: 128 to 32768 bytes</li>
+    <li>Current speed sampling period: 1, 3, 5 or 10 seconds</li>
+    <li>Units: Mbit, kbit, MB or KB per second</li>
+    <li>Direction: upload, download or both</li>
+    <li>Pro: timer that stops TCP, UDP, SMB and FTP tests after a set number of seconds; WiFi test from 10 seconds up to 24 hours</li>
+  </ul>
+
+  <h3>Live speed graph with signal strength</h3>
+  <p>During a test the app shows a speedometer, a live graph of the current and average speed and a second graph of the WiFi signal strength (RSSI) in dBm, so you can see whether a speed drop follows a drop in signal. Pro lets you zoom and scroll the graph and change its time frame.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/live-speed-graph-rssi.webp" width="1080" height="2098" loading="lazy" alt="Live graph during a TCP test with the current speed around 600 Mbit/s and the average speed rising to 562.82 Mbit/s over 14 seconds, above a signal strength graph steady around -54 dBm">
+    <figcaption>Current and average speed with the WiFi signal strength (RSSI) below.</figcaption>
+  </figure>
+
+  <h3>Results history, details and charts</h3>
+  <p>Every test is saved with date, network name, mode, direction, speed and channel. Tap a result to see its details – latency, target, sent data, block size, run time, link speed, RSSI, channel and frequency – add a comment or open its graph. The Charts tab compares WiFi, internet and iPerf results as bars. Pro exports the history to CSV.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/test-run-details.webp" width="1080" height="2098" loading="lazy" alt="Test run details of an internet download test: 776.69 Mbit/s, 7 ms latency, 927 MB sent in 10 seconds, link speed 1921 Mbps, RSSI -55 dBm, WiFi channel 36 at 5180 MHz">
+    <figcaption>Test run details with speed, latency, data, link speed, RSSI and channel.</figcaption>
+  </figure>
+
+  <h2>Who it is for</h2>
+  <ul class="plain">
+    <li>Copying files to or from your NAS is slow and you want to know whether the WiFi, the network or the NAS is to blame.</li>
+    <li>You want to know if slow internet is caused by your WiFi or by your internet provider.</li>
+    <li>You set up a new router, mesh system or access point and want to measure the real LAN throughput.</li>
+    <li>You are a network administrator and need an iPerf3 client on a phone to test routers and switches (Pro).</li>
+    <li>You compare WiFi bands, channels or positions in the house with saved results.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <ul class="plain">
+    <li>TCP and UDP tests need a second device: a computer running wifi_speed_test_server or a second phone in TCP SERVER mode.</li>
+    <li>The internet test is provided by speedchecker.com, an external service, and it uses data traffic – be careful on metered connections.</li>
+    <li>UDP mode is in beta; some data loss is normal with UDP.</li>
+    <li>SMB and FTP download tests support only 1, 10, 100 and 1000 MB data sizes.</li>
+    <li>With USB or WiFi tethering, some functions are limited.</li>
+    <li>The iPerf3 client is only in WiFi Speed Test Pro, and it needs an iPerf3 server on the other end.</li>
+    <li>Do not rotate the phone during a test: the app stops the test when the orientation changes.</li>
+  </ul>
+
+  <h2>Free vs Pro</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Feature</th><th scope="col">WiFi Speed Test (free)</th><th scope="col">WiFi Speed Test Pro</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>WiFi and internet test</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>WiFi test run time</td><td>10 seconds</td><td>10 s, 30 s, 1, 2, 5 min or until stop (max 24 hours)</td></tr>
+      <tr><td>WiFi test target</td><td>Router</td><td>Router or custom host</td></tr>
+      <tr><td>TCP, UDP, SMB, FTP and TCP server tests</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Data size, block size, sampling and units settings</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>iPerf3 client</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Timer for TCP, UDP, SMB and FTP tests</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Graph zoom, scroll and time frame</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Results history, details, comments and charts</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Export results to CSV</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Ads</td><td>Yes</td><td>No ads</td></tr>
+      <tr><td>Price</td><td>Free</td><td>Paid app</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>Do I need a second device or a server to test my network speed?</h3>
+    <p>Not for the WiFi and internet tests: the WiFi test measures the speed between your phone and your router, and the internet test uses speedchecker.com servers. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or a second phone with the app in TCP SERVER mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network.</p>
+
+    <h3>How do I test my NAS speed from an Android phone?</h3>
+    <p>Open the SMB tab, enter the share path (for example 192.168.1.102/video), the username and password if the share needs them, choose Upload, Download or Both and tap Start. The app copies test data to and from the share and shows the current and average speed in Mbit/s. If the NAS also runs an FTP server or an iPerf3 server, test it with FTP or iPerf3 (Pro) too and compare the results.</p>
+
+    <h3>Why is my NAS slower over SMB than over TCP or iPerf3?</h3>
+    <p>If a raw TCP or iPerf3 test to the same network is fast but SMB is slow, the WiFi link is not the bottleneck: the difference comes from the file sharing protocol, the NAS disks or its SMB settings. Test upload and download separately, because they can behave very differently, and compare SMB with and without the SMBv2 compatibility option.</p>
+
+    <h3>Can I test a Cisco router or switch with iPerf3?</h3>
+    <p>Yes, with WiFi Speed Test Pro, if the device runs an iPerf3 server. Open the IPERF tab, enter the router's or switch's address and the iPerf3 port (5201 by default), set the number of parallel client streams (iPerf3 -P) and tap Start. The same works with any computer, NAS or router that runs iperf3 -s.</p>
+
+    <h3>What is the difference between the WiFi test and the internet test?</h3>
+    <p>The WiFi test measures the throughput between your phone and your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result is high but the internet result is low, the bottleneck is your internet provider, not your WiFi.</p>
+
+    <h3>Should I test with TCP or UDP?</h3>
+    <p>Use TCP to see the real transfer speed of file copies and most apps. Use UDP (beta) to send data at a target bandwidth you set in Mbit/s and see how much of it is lost: the result window shows the data sent, received and lost. Some data loss is normal with UDP.</p>
+
+    <h3>What is the difference between WiFi Speed Test and WiFi Speed Test Pro?</h3>
+    <p>WiFi Speed Test is free and shows ads; WiFi Speed Test Pro is a separate paid app without ads. Pro adds the iPerf3 client, WiFi tests from 10 seconds up to 24 hours (the free app runs 10 seconds) with a custom target instead of the router, a timer that stops TCP, UDP, SMB and FTP tests after a set time, graph zoom and time frame, and CSV export of the results.</p>
+
+    <h3>Which Android version do the apps need, and do they work over Ethernet or tethering?</h3>
+    <p>Both apps run on Android 9 and newer. They also test wired networks: turn on Ethernet mode in the settings when the phone or tablet is connected with an Ethernet adapter. With USB or WiFi tethering, turn on the skip connection check option; some functions are limited in that mode.</p>
+  </div>
+
+  <section class="card">
+    <div class="app-head">
+      <img class="app-icon" src="/img/wifi-speed-test/app-icon.webp" width="192" height="192" alt="WiFi Speed Test app icon">
+      <h2>Just need a quick WiFi and internet test?</h2>
+    </div>
+    <p>The free WiFi Speed Test runs the WiFi, internet, TCP, UDP, SMB and FTP tests. Choose WiFi Speed Test Pro if you need iPerf3, long or timed tests, or CSV export. To find the best WiFi channel and check signal strength, see <a href="/wifi-analyzer/">WiFi Analyzer</a>.</p>
+    <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=wifi-speed-test&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dwifi-speed-test">Get WiFi Speed Test (free)</a>
+  </section>
+
+  <section class="card">
+    <h2>Made by Zoltán Pallagi</h2>
+    <p>WiFi Speed Test and WiFi Speed Test Pro are developed by <a href="/about/">Zoltán Pallagi</a>, an Android developer of utility apps. Also by him: <a href="/wifi-analyzer/">WiFi Analyzer</a> – find the best WiFi channel and check signal strength; <a href="/network-scanner/">Network Scanner</a> – see who is on your WiFi and get new-device alerts; <a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a> – find lost earbuds; <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> – battery health % and charging speed; <a href="/sd-card-test/">SD Card Test</a> – SD card speed and fake card check. See <a href="https://play.google.com/store/apps/dev?id=7670105093871187446">all his apps on Google Play</a>.</p>
+  </section>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtesterpro&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=wifi-speed-test&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dwifi-speed-test">Get WiFi Speed Test Pro on Google Play</a>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>
