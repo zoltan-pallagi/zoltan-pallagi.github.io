@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WiFi Heat Map – Find Dead Zones in Home, Yard and Garage</title>
+  <meta name="description" content="Make a WiFi heat map of your home, yard or garage with your Android phone: pick a floor plan template, tap Measure in each room and see dead zones in dBm.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/wifi-heat-map/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/wifi-heat-map/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/wifi-heat-map/apple-touch-icon.png">
+  <meta property="og:title" content="WiFi Heat Map – Find Dead Zones in Home, Yard and Garage">
+  <meta property="og:description" content="Make a WiFi heat map of your home, yard or garage with your Android phone: pick a floor plan template, tap Measure in each room and see dead zones in dBm.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/wifi-heat-map/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/wifi-heat-map/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WiFi Heat Map icon next to a color-coded heat map of a home with a WiFi Health Score of 58 and signal strength in dBm for each room">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zoltan-pallagi.github.io/wifi-heat-map/#app",
+        "name": "WiFi Heat Map",
+        "alternateName": "WiFi Heat Map: Coverage Survey",
+        "operatingSystem": "Android 10 or newer",
+        "applicationCategory": "UtilitiesApplication",
+        "image": "https://zoltan-pallagi.github.io/img/wifi-heat-map/app-icon.webp",
+        "description": "WiFi Heat Map is a free Android app without ads that turns WiFi signal measurements into a color-coded heat map of your home, yard, terrace or garage. Pick a floor plan template, mark your router, walk to each room and tap Measure: each reading takes 5 seconds and records signal strength in dBm and link speed in Mbps. The app shows dead zones, a WiFi Health Score from 0 to 100 and tips for router placement.",
+        "url": "https://zoltan-pallagi.github.io/wifi-heat-map/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.developer.zpallagi.wificoveragemap",
+        "sameAs": ["https://play.google.com/store/apps/details?id=com.developer.zpallagi.wificoveragemap"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
+        "screenshot": [
+          "https://zoltan-pallagi.github.io/img/wifi-heat-map/heat-map-survey-results.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-heat-map/choose-floor-plan-layout.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-heat-map/edit-floor-plan-place-router.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-heat-map/multi-floor-heat-map.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-heat-map/room-details-recommendations.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-heat-map/garden-wifi-heat-map.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-heat-map/wifi-range-test.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-heat-map/range-test-link-speed.webp"
+        ],
+        "featureList": [
+          "Color-coded WiFi heat map by signal strength (dBm) or link speed (Mbps)",
+          "Floor plan templates: Apartment, Family House, L-Shaped and Linear, 2 to 6 rooms per floor",
+          "Up to 5 floors per project, from basement to 3rd floor",
+          "Outdoor mode for garden, terrace and yard with GPS distance from the router",
+          "Range test: how far your WiFi reaches from the router",
+          "1 or 5 measurement points per room, 5 seconds per point",
+          "WiFi Health Score from 0 to 100, dead zones and channel congestion",
+          "Recommendations: move the router, change channel or band, add a repeater or mesh node",
+          "PDF report (free: 1 export, Pro: unlimited)"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I make a WiFi heat map of my house with my phone?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Open WiFi Heat Map, tap New Survey and pick the floor plan template closest to your home: Apartment, Family House, L-Shaped or Linear, with 2 to 6 rooms. Name the rooms, tap the room where your router is, then walk to each room and tap Measure. When the rooms are measured, the results screen shows the heat map, the WiFi Health Score and recommendations." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I map the WiFi in my yard, garden or garage?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. For a garden, terrace or yard choose the Outdoor layout, and to see how far your WiFi reaches – for example to a garage or the end of the garden – choose Range, which measures 5 points in a line from the router. Outdoors the app also shows each point's distance from the router, estimated with GPS, which is usually accurate to 4–5 m or more. A garage that is part of the house can also be added as a room of a floor plan." }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a WiFi survey take?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Each measurement takes 5 seconds (one sample per second, averaged). A home with 5 rooms and 1 point per room is 5 measurements, about 25 seconds of measuring plus the time to walk between rooms. With 5 points per room – the four corners and the center – the same home takes 25 measurements, about 2 minutes of measuring." }
+          },
+          {
+            "@type": "Question",
+            "name": "What WiFi signal strength is a dead zone?",
+            "acceptedAnswer": { "@type": "Answer", "text": "WiFi Heat Map marks a spot as a dead zone below -80 dBm, where connections drop and pages may not load. -70 to -80 dBm is poor, -60 to -70 dBm is fair (web browsing and email), -50 to -60 dBm is good (streaming and video calls) and -50 dBm or stronger is excellent (4K streaming and gaming)." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to draw or upload a floor plan?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. You pick one of four templates and set the number of rooms; it does not have to match your home exactly. Only include the main rooms you want to measure. The app cannot import a floor plan image, and the doors and windows on the plan are only illustrations." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work with mesh systems and WiFi extenders?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, it works with any router, mesh system or extender, and no extra hardware is needed. The app measures the WiFi network your phone is connected to and saves the BSSID (the address of the access point) with each measurement, so you can see which node your phone used in each room. Measure before and after moving a node to compare the heat maps." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the app need location permission?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Android gives the WiFi network name (SSID), the router address (BSSID) and the list of nearby networks only to apps with location permission; on Android 13 and newer the app also asks for the nearby WiFi devices permission. Without location permission the signal strength is still measured, but network names and channel congestion are not available. Outdoor and Range surveys also use GPS for the distance from the router. The measurements stay on your phone." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does WiFi Heat Map Pro add?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Unlimited PDF reports. Every other feature is free and the app has no ads; the free version allows 1 PDF export. Pro is a one-time in-app purchase." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zoltan-pallagi.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "WiFi Heat Map", "item": "https://zoltan-pallagi.github.io/wifi-heat-map/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">WiFi Heat Map</li>
+    </ol>
+  </nav>
+
+  <div class="app-head page-head">
+    <img class="app-icon lg" src="/img/wifi-heat-map/app-icon.webp" width="192" height="192" alt="WiFi Heat Map app icon">
+    <h1>WiFi Heat Map – Make a WiFi Coverage Map of Your Home, Yard and Garage</h1>
+  </div>
+
+  <p class="lead">WiFi Heat Map (on Google Play: “WiFi Heat Map: Coverage Survey”) is a free Android app that turns WiFi signal measurements into a color-coded heat map. Pick a floor plan template, tap where your router is, then walk to each room – or to your yard, terrace or garage – and tap Measure. Each reading takes 5 seconds and shows signal strength in dBm and link speed in Mbps. No drawing, no extra hardware, no account and no ads.</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.developer.zpallagi.wificoveragemap&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=wifi-heat-map&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dwifi-heat-map">Get it on Google Play</a>
+
+  <figure>
+    <img src="/img/wifi-heat-map/heat-map-survey-results.webp" width="1080" height="1920" alt="Survey results for a lake house: WiFi Health Score 58, Needs Improvement, 4 of 8 rooms with good or excellent signal, and a ground floor heat map with the living room green at -43 to -50 dBm and the bedroom and dining room orange at -60 to -71 dBm">
+    <figcaption>Heat map of a home: green is strong signal, orange and red are weak spots.</figcaption>
+  </figure>
+
+  <h2>At a glance</h2>
+  <table>
+    <tbody>
+      <tr><th scope="row">Name on Google Play</th><td>WiFi Heat Map: Coverage Survey</td></tr>
+      <tr><th scope="row">Price</th><td>Free, no ads</td></tr>
+      <tr><th scope="row">Pro</th><td>One-time in-app purchase: unlimited PDF reports (free: 1)</td></tr>
+      <tr><th scope="row">Platform</th><td>Android</td></tr>
+      <tr><th scope="row">Minimum Android</th><td>Android 10</td></tr>
+      <tr><th scope="row">Measures</th><td>Signal strength (dBm), link speed (Mbps), band (2.4, 5 and 6 GHz), channel, nearby networks</td></tr>
+      <tr><th scope="row">Survey areas</th><td>Rooms on up to 5 floors, garden, terrace, yard, range test from the router</td></tr>
+      <tr><th scope="row">Your data</th><td>Measurements and floor plans stay on your phone; no account</td></tr>
+      <tr><th scope="row">Downloads</th><td>1K+</td></tr>
+      <tr><th scope="row">Developer</th><td><a href="/about/">Zoltán Pallagi</a></td></tr>
+    </tbody>
+  </table>
+  <p class="meta">Downloads on Google Play as of December 2026.</p>
+
+  <h2>How it works</h2>
+  <ol>
+    <li><strong>Pick a layout.</strong> Choose Apartment (large central room), Family House (2×2 rooms with a hallway), L-Shaped (two wings) or Linear (rooms in a row) and set 2 to 6 rooms with a slider. For outside, choose Outdoor (garden, terrace, yard) or Range (a straight line from the router).</li>
+    <li><strong>Name the rooms and mark the router.</strong> Rooms get names automatically (Living Room, Kitchen, Bedroom…), a quick-select list adds Garage, Dining Room, Garden, Terrace, Yard and more, and you tap the room where the router is. Add floors if you have more than one.</li>
+    <li><strong>Walk and measure.</strong> Go to each room and tap Measure. Each point takes 5 seconds. Use 1 point per room for a quick check, or 5 points per room (four corners and the center) for a detailed map.</li>
+    <li><strong>See the result.</strong> The heat map colors every room, and you get a WiFi Health Score, the number of dead-zone rooms and recommendations. Share it as a PDF report.</li>
+  </ol>
+  <p>A 5-room home with 1 point per room is 5 measurements – about 25 seconds of measuring plus the walk between rooms.</p>
+
+  <figure>
+    <img src="/img/wifi-heat-map/choose-floor-plan-layout.webp" width="1080" height="1920" loading="lazy" alt="Choose your layout screen with a home name field and four floor plan templates: Apartment with a large central room, Family House with 2×2 rooms and a hallway, L-Shaped with two wings and Linear with rooms in a row">
+    <figcaption>Four floor plan templates – no drawing needed.</figcaption>
+  </figure>
+
+  <h2>What the colors mean</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Color / level</th><th scope="col">Signal strength</th><th scope="col">Link speed</th><th scope="col">Good enough for</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Excellent</td><td>-50 dBm or stronger</td><td>100 Mbps or more</td><td>4K streaming and gaming</td></tr>
+      <tr><td>Good</td><td>-50 to -60 dBm</td><td>50–99 Mbps</td><td>Streaming and video calls</td></tr>
+      <tr><td>Fair</td><td>-60 to -70 dBm</td><td>20–49 Mbps</td><td>Web browsing and email</td></tr>
+      <tr><td>Poor</td><td>-70 to -80 dBm</td><td>6–19 Mbps</td><td>Choppy connection</td></tr>
+      <tr><td>Dead zone</td><td>Weaker than -80 dBm</td><td>Less than 6 Mbps</td><td>No usable signal</td></tr>
+    </tbody>
+  </table>
+  <p>The <strong>WiFi Health Score</strong> (0–100) combines the average signal of all points (60%), the weakest spot (25%) and channel interference from neighboring networks (15%). 85–100 is Excellent, 65–84 Good, 40–64 Needs Improvement and 0–39 Poor.</p>
+
+  <h2>Features</h2>
+
+  <h3>Room-by-room WiFi heat map</h3>
+  <p>The results screen draws your floor plan and colors each room by the signal you measured, from green (excellent) through orange to red and gray (dead zone). With 5 points per room the app fills in the spaces between the points, so you see which corner of a room is weak. Switch between Signal Strength and Link Speed to see the map in dBm or Mbps, and tap a room for its details.</p>
+
+  <h3>Floor plan templates and router position</h3>
+  <p>Instead of drawing, you pick a template, set the number of rooms and rename them. Tap a room to mark the router, so the recommendations know where it is. Only include the main rooms you want to measure – the plan does not have to match your home exactly.</p>
+
+  <figure>
+    <img src="/img/wifi-heat-map/edit-floor-plan-place-router.webp" width="1080" height="1920" loading="lazy" alt="Edit your floor plan screen with a ground floor tab, an Add Floor tab and five rooms – Kitchen, Bedroom, Living Room, Hallway and Office – with editable room names">
+    <figcaption>Rename rooms, add floors and mark the router.</figcaption>
+  </figure>
+
+  <h3>Several floors in one survey</h3>
+  <p>Add up to 5 floors to a project – basement, ground floor, 1st, 2nd and 3rd floor – each with its own layout and rooms. The results show one tab per floor, and the Health Score covers the whole home, so you can see whether the upstairs bedroom needs a mesh node.</p>
+
+  <figure>
+    <img src="/img/wifi-heat-map/multi-floor-heat-map.webp" width="1080" height="1920" loading="lazy" alt="Survey results on the 1st floor tab: living room green, bedroom orange and kitchen red, with a WiFi Health Score of 58 for the whole house">
+    <figcaption>One tab per floor, one Health Score for the whole home.</figcaption>
+  </figure>
+
+  <h3>Point details and recommendations</h3>
+  <p>Tap a room to see each measurement point in dBm with its quality, the time of the measurement, the network name (SSID) and the access point address (BSSID). Below the map the app lists recommendations by priority (high, medium, low): move the router, switch to a less crowded channel, switch band (for example to 5 GHz), add a repeater or mesh node, or check for a speed bottleneck.</p>
+
+  <figure>
+    <img src="/img/wifi-heat-map/room-details-recommendations.webp" width="1080" height="1014" loading="lazy" alt="Living room details with point measurements of -50 dBm, rated Excellent – 4K streaming and gaming, the SSID and BSSID, and a recommendation to switch to the 5 GHz band">
+    <figcaption>Room details with point measurements and a recommendation.</figcaption>
+  </figure>
+
+  <h3>Garden, terrace and yard</h3>
+  <p>The Outdoor layout maps an outside area – a garden, terrace or yard – the same way as a room. You measure at the router first, then at the other points, and the app shows each point's distance from the router, estimated with GPS. Use it to check whether the WiFi reaches the patio, a garden office or an outdoor camera spot.</p>
+
+  <figure>
+    <img src="/img/wifi-heat-map/garden-wifi-heat-map.webp" width="1080" height="2098" loading="lazy" alt="Outdoor survey of a back terrace garden: signal strength from -61 to -77 dBm at 5 points with GPS distances of 2.3 to 3.9 m from the router, shown in orange and red">
+    <figcaption>Outdoor heat map of a garden with distances from the router.</figcaption>
+  </figure>
+
+  <h3>Range test: how far does my WiFi reach?</h3>
+  <p>Range measures 5 points in a straight line away from the router, for example toward a garage, a gate or the end of the garden. The result shows the signal and the distance at each point, so you see where the signal drops below -80 dBm.</p>
+
+  <figure>
+    <img src="/img/wifi-heat-map/wifi-range-test.webp" width="1080" height="2098" loading="lazy" alt="Range test result: -42 dBm at the router, -71 dBm at 5.3 m, -80 dBm at 8.7 m, -81 dBm at 11.9 m and -83 dBm at 20.2 m, colored from green to red and gray">
+    <figcaption>Range test: the signal falls from -42 dBm at the router to -83 dBm at 20 m.</figcaption>
+  </figure>
+
+  <h3>Signal strength vs link speed</h3>
+  <p>A weak signal does not always mean a slow connection: with 802.11n, ac and ax (WiFi 4, 5 and 6) the link speed can stay high at lower signal levels on a clean channel. The Link Speed view shows the speed your phone negotiated with the router at each point, in Mbps.</p>
+
+  <figure>
+    <img src="/img/wifi-heat-map/range-test-link-speed.webp" width="1080" height="2098" loading="lazy" alt="Range test in the Link Speed view: 161 Mbps at the router, 173 Mbps at 9.5 m, 75 Mbps at 23.3 m and 39 Mbps at 30.5 and 35.4 m">
+    <figcaption>The same kind of survey in the Link Speed view.</figcaption>
+  </figure>
+
+  <h3>PDF report</h3>
+  <p>Share PDF Report creates an A4 report with the Health Score, the signal strength heat map, the link speed heat map when there is speed data, a room-by-room table (signal, band, channel, speed, SSID) and the recommendations. Send it to your internet provider, a landlord or a client, or keep it to compare before and after you move the router. The free version allows 1 PDF export; Pro makes it unlimited.</p>
+
+  <h2>Who it is for</h2>
+  <ul class="plain">
+    <li>Video calls freeze or streaming buffers in one room and you want to know where the signal drops.</li>
+    <li>You are setting up a mesh system or an extender and want to find the right spot for each node.</li>
+    <li>You want WiFi on the terrace, in the garden or in the garage and need to know how far the router reaches.</li>
+    <li>You moved the router and want to compare the coverage before and after.</li>
+    <li>You check WiFi coverage for others and need a PDF report of each room.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <ul class="plain">
+    <li>The floor plan is a template, not your exact home: you cannot import a floor plan image or draw walls, and doors and windows are only illustrations.</li>
+    <li>Each floor has 2 to 6 rooms, and a project has up to 5 floors.</li>
+    <li>The app measures the WiFi network your phone is connected to.</li>
+    <li>Link speed is the speed between your phone and the router, not your internet speed. To measure real throughput, use <a href="/wifi-speed-test/">WiFi Speed Test</a>.</li>
+    <li>Outdoor distances are estimated with GPS and are usually accurate to 4–5 m or more.</li>
+    <li>Without location permission the app cannot show the network name, the router address or channel congestion.</li>
+    <li>Android 10 or newer is needed.</li>
+  </ul>
+
+  <h2>Free vs Pro</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Heat map by signal strength and link speed</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Floor plan templates, up to 5 floors</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Outdoor and Range surveys</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>1 or 5 points per room</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>WiFi Health Score and recommendations</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>PDF report</td><td>1 export</td><td>Unlimited</td></tr>
+      <tr><td>Ads</td><td>No ads</td><td>No ads</td></tr>
+      <tr><td>Price</td><td>Free</td><td>One-time in-app purchase</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I make a WiFi heat map of my house with my phone?</h3>
+    <p>Open WiFi Heat Map, tap New Survey and pick the floor plan template closest to your home: Apartment, Family House, L-Shaped or Linear, with 2 to 6 rooms. Name the rooms, tap the room where your router is, then walk to each room and tap Measure. When the rooms are measured, the results screen shows the heat map, the WiFi Health Score and recommendations.</p>
+
+    <h3>Can I map the WiFi in my yard, garden or garage?</h3>
+    <p>Yes. For a garden, terrace or yard choose the Outdoor layout, and to see how far your WiFi reaches – for example to a garage or the end of the garden – choose Range, which measures 5 points in a line from the router. Outdoors the app also shows each point's distance from the router, estimated with GPS, which is usually accurate to 4–5 m or more. A garage that is part of the house can also be added as a room of a floor plan.</p>
+
+    <h3>How long does a WiFi survey take?</h3>
+    <p>Each measurement takes 5 seconds (one sample per second, averaged). A home with 5 rooms and 1 point per room is 5 measurements, about 25 seconds of measuring plus the time to walk between rooms. With 5 points per room – the four corners and the center – the same home takes 25 measurements, about 2 minutes of measuring.</p>
+
+    <h3>What WiFi signal strength is a dead zone?</h3>
+    <p>WiFi Heat Map marks a spot as a dead zone below -80 dBm, where connections drop and pages may not load. -70 to -80 dBm is poor, -60 to -70 dBm is fair (web browsing and email), -50 to -60 dBm is good (streaming and video calls) and -50 dBm or stronger is excellent (4K streaming and gaming).</p>
+
+    <h3>Do I need to draw or upload a floor plan?</h3>
+    <p>No. You pick one of four templates and set the number of rooms; it does not have to match your home exactly. Only include the main rooms you want to measure. The app cannot import a floor plan image, and the doors and windows on the plan are only illustrations.</p>
+
+    <h3>Does it work with mesh systems and WiFi extenders?</h3>
+    <p>Yes, it works with any router, mesh system or extender, and no extra hardware is needed. The app measures the WiFi network your phone is connected to and saves the BSSID (the address of the access point) with each measurement, so you can see which node your phone used in each room. Measure before and after moving a node to compare the heat maps.</p>
+
+    <h3>Why does the app need location permission?</h3>
+    <p>Android gives the WiFi network name (SSID), the router address (BSSID) and the list of nearby networks only to apps with location permission; on Android 13 and newer the app also asks for the nearby WiFi devices permission. Without location permission the signal strength is still measured, but network names and channel congestion are not available. Outdoor and Range surveys also use GPS for the distance from the router. The measurements stay on your phone.</p>
+
+    <h3>What does WiFi Heat Map Pro add?</h3>
+    <p>Unlimited PDF reports. Every other feature is free and the app has no ads; the free version allows 1 PDF export. Pro is a one-time in-app purchase.</p>
+  </div>
+
+  <section class="card">
+    <h2>Made by Zoltán Pallagi</h2>
+    <p>WiFi Heat Map is developed by <a href="/about/">Zoltán Pallagi</a>, an Android developer of utility apps. Also by him: <a href="/wifi-analyzer/">WiFi Analyzer</a> – find the best WiFi channel and follow the live signal while you walk; <a href="/wifi-speed-test/">WiFi Speed Test</a> – WiFi, LAN, NAS and internet speed with TCP, UDP, SMB, FTP and iPerf3; <a href="/network-scanner/">Network Scanner</a> – see who is on your WiFi; <a href="/bluetooth-finder-scanner/">Bluetooth Finder and Scanner</a> – find lost earbuds and scan nearby Bluetooth devices; <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> – battery health %, mAh capacity and charging speed; <a href="/sd-card-test/">SD Card Test</a> – test SD card speed and detect fake cards. See <a href="https://play.google.com/store/apps/dev?id=7670105093871187446">all his apps on Google Play</a>.</p>
+  </section>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.developer.zpallagi.wificoveragemap&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=wifi-heat-map&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dwifi-heat-map">Get WiFi Heat Map on Google Play</a>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>
