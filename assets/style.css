@@ -69,3 +69,15 @@ ol.steps li { margin-bottom: 10px; }
 .cta { margin-top: 40px; }
 ul.guides { padding-left: 20px; }
 ul.guides li { margin-bottom: 8px; }
+
+/* Comparison pages: wide table scrolls sideways on narrow screens */
+.table-scroll { overflow-x: auto; margin: 12px 0; }
+table.compare { min-width: 720px; margin: 0; font-size: 0.88rem; }
+table.compare th:first-child { position: sticky; left: -1px; z-index: 1; box-shadow: 1px 0 0 #e5e5e5, -1px 0 0 #f3f3f3; }
+.swipe-hint { display: none; margin: 12px 0 0; }
+@media (max-width: 759px) { .swipe-hint { display: block; } }
+table.compare tbody th { width: 22%; }
+table.compare td { width: 19.5%; }
+.yes { color: #01734f; }
+.partly { color: #8a5a00; }
+.no { color: #666; font-weight: 400; }

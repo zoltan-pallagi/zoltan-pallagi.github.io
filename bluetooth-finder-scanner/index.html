@@ -37,7 +37,7 @@
         "installUrl": "https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner",
         "sameAs": ["https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner"],
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "ratingCount": "13600", "bestRating": "5" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "ratingCount": "14500", "bestRating": "5" },
         "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
         "screenshot": [
           "https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/device-finder-signal-strength-meter.webp",
@@ -75,7 +75,7 @@
           {
             "@type": "Question",
             "name": "Can it find a Bluetooth device that is turned off or has a dead battery?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No – a device that is switched off, out of battery or not transmitting sends no signal, so no app can measure its distance. If you turned on the optional last known location feature before the device was lost, the app can show on a map where your phone was when the device last connected or disconnected." }
+            "acceptedAnswer": { "@type": "Answer", "text": "No – a device that is switched off, out of battery or not transmitting sends no signal, so no app can measure its distance. If you turned on the optional last known location feature (Android 13 and newer) before the device was lost, the app can show on a map where your phone was when the device last connected or disconnected." }
           },
           {
             "@type": "Question",
@@ -152,7 +152,7 @@
       <tr><th scope="row">Platform</th><td>Android</td></tr>
       <tr><th scope="row">Minimum Android</th><td>Android 6.0</td></tr>
       <tr><th scope="row">Bluetooth</th><td>Classic and Low Energy (BLE), Bluetooth 4.0–5.3</td></tr>
-      <tr><th scope="row">Rating on Google Play</th><td>4.5 / 5 from about 13,600 ratings (as of December 2026)</td></tr>
+      <tr><th scope="row">Rating on Google Play</th><td>4.5 / 5 from about 14,500 ratings (as of December 2026)</td></tr>
       <tr><th scope="row">Downloads</th><td>1M+</td></tr>
       <tr><th scope="row">Developer</th><td><a href="/about/">Zoltán Pallagi</a></td></tr>
     </tbody>
@@ -164,7 +164,7 @@
   <p>The Device finder shows the selected device's signal strength in dBm and a live chart of it. Walk around like in the game "hot and cold": the value rises as you get closer and is highest (near 0 dBm) where the device is. For connected headphones, the sound finder plays loud beeps in them so you can hear where they are. Pro also lets you choose the finder method (BLE, GATT or discovery) and the beep sound, and export the measured signal data.</p>
 
   <h3>Last known location (optional, experimental)</h3>
-  <p>If you turn this feature on and allow location access, the app saves your phone's GPS position each time a Bluetooth device connects or disconnects, and shows the last one on a map with a "tap to navigate" link. It only records events after you enable it, it is not live tracking, and the positions are stored only on your phone.</p>
+  <p>On Android 13 and newer, if you turn this feature on and allow location access, the app saves your phone's GPS position each time a Bluetooth device connects or disconnects, and shows the last one on a map with a "tap to navigate" link. It only records events after you enable it, it is not live tracking, and the positions are stored only on your phone.</p>
 
   <h3>Scan all nearby Bluetooth devices</h3>
   <p>The scanner lists connected, paired and unknown devices – Classic and BLE, Bluetooth 4.0 to 5.3 – with type, name, Bluetooth address, protocol, vendor, services and signal strength (RSSI). New devices are highlighted, and you can filter by device type and time and sort by RSSI, address, name, vendor and more. Pro adds filters by name, address, vendor and signal strength, and can restart the scan automatically when it finishes.</p>
@@ -214,7 +214,7 @@
   <ul class="plain">
     <li>A device that is switched off, out of battery or not transmitting cannot be found by signal strength.</li>
     <li>Signal strength tells you closer or farther, not an exact position; walls, furniture and bodies weaken the signal.</li>
-    <li>The last known location only works if you turned it on before the device was lost, and it shows where your phone was, not the device's exact spot.</li>
+    <li>The last known location needs Android 13 or newer and only works if you turned it on before the device was lost, and it shows where your phone was, not the device's exact spot.</li>
     <li>Battery level of connected devices is shown only on Android 9 and newer, and only for devices that report it.</li>
     <li>Codec switching and audio control are experimental and depend on the phone, the headphones and the Android version.</li>
   </ul>
@@ -244,6 +244,7 @@
     <li><a href="/bluetooth-finder-scanner/find-lost-earbuds/">How to find lost Bluetooth earbuds</a> – follow the live signal strength in dBm, or make connected earbuds beep.</li>
     <li><a href="/bluetooth-finder-scanner/ble-scanner/">How to scan nearby BLE devices</a> – what a BLE scan shows, GATT details, and why addresses change.</li>
     <li><a href="/bluetooth-finder-scanner/check-bluetooth-codec/">How to check which Bluetooth codec your headphones use</a> – SBC, AAC, aptX, aptX HD or LDAC, and what the bit rates mean.</li>
+    <li><a href="/compare/bluetooth-finder-apps-android/">Bluetooth finder apps for Android compared</a> – four apps side by side, including Google Find Hub.</li>
   </ul>
 
   <h2>Frequently asked questions</h2>
@@ -252,7 +253,7 @@
     <p>Open Bluetooth Finder and Scanner, tap Device finder on your earbuds and walk around while you watch the signal strength in dBm: the number rises as you get closer and is highest (near 0 dBm) where the earbuds are. If the earbuds are still connected, you can also turn on the sound finder, which plays loud beeps in them. The earbuds must be switched on and have battery left.</p>
 
     <h3>Can it find a Bluetooth device that is turned off or has a dead battery?</h3>
-    <p>No – a device that is switched off, out of battery or not transmitting sends no signal, so no app can measure its distance. If you turned on the optional last known location feature before the device was lost, the app can show on a map where your phone was when the device last connected or disconnected.</p>
+    <p>No – a device that is switched off, out of battery or not transmitting sends no signal, so no app can measure its distance. If you turned on the optional last known location feature (Android 13 and newer) before the device was lost, the app can show on a map where your phone was when the device last connected or disconnected.</p>
 
     <h3>Does it work with smartwatches and fitness bands?</h3>
     <p>Yes – the app scans both Bluetooth Classic and Bluetooth Low Energy (BLE) devices, which covers most smartwatches, fitness bands, earbuds, headphones and hearing aids. Each device in the list shows its type, address, protocol and signal strength (RSSI).</p>
