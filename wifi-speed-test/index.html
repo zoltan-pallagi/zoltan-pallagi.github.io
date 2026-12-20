@@ -18,7 +18,7 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="WiFi Speed Test and WiFi Speed Test Pro icons next to a test showing 789 Mbit/s WiFi upload and 799 Mbit/s internet download">
+  <meta property="og:image:alt" content="WiFi Speed Test and WiFi Speed Test Pro icons next to a test showing 85.4 Mbit/s internet download and 79.7 Mbit/s WiFi speed to the router">
   <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
@@ -44,10 +44,11 @@
           "https://zoltan-pallagi.github.io/img/wifi-speed-test/wifi-vs-internet-speed-test.webp",
           "https://zoltan-pallagi.github.io/img/wifi-speed-test/tcp-udp-test-two-devices.webp",
           "https://zoltan-pallagi.github.io/img/wifi-speed-test/smb-nas-speed-test.webp",
-          "https://zoltan-pallagi.github.io/img/wifi-speed-test/test-run-details.webp"
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/ftp-server-speed-test.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/results-history-speed-trend.webp"
         ],
         "featureList": [
-          "WiFi speed test between the phone and the router, no server needed",
+          "Estimated WiFi upload speed from the phone to the router, no server needed",
           "Internet download and upload speed and ping to a remote speedchecker.com server",
           "TCP and UDP speed test between two devices (computer server app or a second phone)",
           "SMB (Samba) share and NAS speed test, SMB1 and SMB2",
@@ -55,7 +56,7 @@
           "Upload, download or both directions",
           "Data size from 1 MB to 1000 MB or until stop; message block size 128 to 32768 bytes",
           "Live speed graph with signal strength (RSSI)",
-          "Automatic results history with test details, comments and charts",
+          "Automatic results history with test details, notes and a speed trend chart",
           "Ethernet mode, tethering and hotspot support"
         ]
       },
@@ -74,6 +75,7 @@
         "author": { "@type": "Person", "@id": "https://zoltan-pallagi.github.io/#person", "name": "Zoltán Pallagi", "url": "https://zoltan-pallagi.github.io/" },
         "screenshot": [
           "https://zoltan-pallagi.github.io/img/wifi-speed-test/iperf3-client-test.webp",
+          "https://zoltan-pallagi.github.io/img/wifi-speed-test/lan-tools-list.webp",
           "https://zoltan-pallagi.github.io/img/wifi-speed-test/live-speed-graph-rssi.webp"
         ],
         "featureList": [
@@ -93,12 +95,12 @@
           {
             "@type": "Question",
             "name": "Do I need a second device or a server to test my network speed?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Not for the WiFi test: it measures the speed between your phone and your router. The internet test connects to a remote speedchecker.com server, so it needs an internet connection but nothing to set up. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or a second phone with the app in TCP SERVER mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Not for the WiFi test: it estimates the upload speed from your phone to your router. The internet test connects to a remote speedchecker.com server, so it needs an internet connection but nothing to set up. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or a second phone with the app in TCP server mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network." }
           },
           {
             "@type": "Question",
             "name": "How do I test my NAS speed from an Android phone?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Open the SMB tab, enter the share path (for example 192.168.1.102/video), the username and password if the share needs them, choose Upload, Download or Both and tap Start. The app copies test data to and from the share and shows the current and average speed in Mbit/s. If the NAS also runs an FTP server or an iPerf3 server, test it with FTP or iPerf3 (Pro) too and compare the results." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Open LAN tools, choose Network share (SMB), enter the share path (for example 192.168.1.102/video), the username and password if the share needs them, choose Upload, Download or Both and tap Run test. The app copies test data to and from the share and shows the current and average speed in Mbit/s. If the NAS also runs an FTP server or an iPerf3 server, test it with FTP or iPerf3 (Pro) too and compare the results." }
           },
           {
             "@type": "Question",
@@ -108,17 +110,17 @@
           {
             "@type": "Question",
             "name": "Can I test a Cisco router or switch with iPerf3?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, with WiFi Speed Test Pro, if the device runs an iPerf3 server. Open the IPERF tab, enter the router's or switch's address and the iPerf3 port (5201 by default), set the number of parallel client streams (iPerf3 -P) and tap Start. The same works with any computer, NAS or router that runs iperf3 -s." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, with WiFi Speed Test Pro, if the device runs an iPerf3 server. Open LAN tools, choose iPerf3, enter the router's or switch's address and the iPerf3 port (5201 by default), set the number of parallel client streams (iPerf3 -P) and tap Run test. The same works with any computer, NAS or router that runs iperf3 -s." }
           },
           {
             "@type": "Question",
             "name": "What is the difference between the WiFi test and the internet test?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The WiFi test measures the throughput between your phone and your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result is high but the internet result is low, the bottleneck is your internet provider, not your WiFi." }
+            "acceptedAnswer": { "@type": "Answer", "text": "The WiFi test estimates the upload speed from your phone to your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result is high but the internet result is low, the bottleneck is your internet provider, not your WiFi." }
           },
           {
             "@type": "Question",
             "name": "Should I test with TCP or UDP?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Use TCP to see the real transfer speed of file copies and most apps. Use UDP (beta) to send data at a target bandwidth you set in Mbit/s and see how much of it is lost: the result window shows the data sent, received and lost. Some data loss is normal with UDP." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Use TCP to see the real transfer speed of file copies and most apps. Use UDP to send data at a target bandwidth you set in Mbit/s and see how much of it is lost: the result window shows the data sent, received and lost. Some data loss is normal with UDP." }
           },
           {
             "@type": "Question",
@@ -163,8 +165,8 @@
   <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=wifi-speed-test&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dwifi-speed-test">Get WiFi Speed Test (free)</a>
 
   <figure>
-    <img src="/img/wifi-speed-test/wifi-vs-internet-speed-test.webp" width="1080" height="2098" alt="WiFi and internet test on one screen: WiFi upload 789.07 Mbit/s to the router at 192.168.1.1 with 0 ms ping, internet download 799.03 Mbit/s and upload 238.96 Mbit/s with 7 ms ping, on a 2401 Mbps WiFi link at -59 dBm on channel 36">
-    <figcaption>WiFi and internet speed in one test: here the WiFi (789 Mbit/s) is not the bottleneck.</figcaption>
+    <img src="/img/wifi-speed-test/wifi-vs-internet-speed-test.webp" width="1080" height="2100" alt="Test screen with a speed gauge: internet download 85.4 Mbit/s, internet upload 61.9 Mbit/s with 6 ms ping, WiFi to router 79.7 Mbit/s, on a 2.4 GHz WiFi link at 192 Mbps, channel 6, -60 dBm">
+    <figcaption>WiFi and internet speed in one test, on a 2.4 GHz WiFi link: 79.7 Mbit/s to the router, 85.4 Mbit/s internet download.</figcaption>
   </figure>
 
   <p>WiFi Speed Test is not just an internet speed test. It is a detailed network speed tester for finding where a connection slows down: in the WiFi, in the local network (LAN), in a NAS or file server, or at the internet provider. Run the same transfer with different protocols and directions, and compare the saved results.</p>
@@ -195,46 +197,58 @@
       <tr><th scope="col">Test</th><th scope="col">What it measures</th><th scope="col">What you need</th></tr>
     </thead>
     <tbody>
-      <tr><td>WiFi</td><td>Upload speed from the phone to the router over WiFi</td><td>Nothing else</td></tr>
+      <tr><td>WiFi</td><td>Estimated upload speed from the phone to the router over WiFi</td><td>Nothing else</td></tr>
       <tr><td>Internet</td><td>Download and upload speed and ping to the internet</td><td>Internet connection; the app connects to a remote speedchecker.com server (uses data traffic)</td></tr>
-      <tr><td>TCP / UDP</td><td>Speed between the phone and another device on the network; UDP also shows lost data</td><td>A computer running wifi_speed_test_server, or a second phone in TCP SERVER mode</td></tr>
+      <tr><td>TCP / UDP</td><td>Speed between the phone and another device on the network; UDP also shows lost data</td><td>A computer running wifi_speed_test_server, or a second phone in TCP server mode</td></tr>
       <tr><td>SMB</td><td>File copy speed to and from a NAS or a Windows / Samba share</td><td>A shared folder (SMB1 or SMB2)</td></tr>
       <tr><td>FTP</td><td>Upload and download speed to an FTP server</td><td>An FTP server</td></tr>
       <tr><td>iPerf3 (Pro)</td><td>Throughput to an iPerf3 server, with parallel streams</td><td>A computer, NAS, router or switch running iperf3 -s</td></tr>
-      <tr><td>TCP SERVER</td><td>Turns this phone into the other end of a TCP / UDP test</td><td>A second phone with the app</td></tr>
+      <tr><td>TCP server mode</td><td>Turns this phone into the other end of a TCP / UDP test</td><td>A second phone with the app</td></tr>
     </tbody>
   </table>
+
+  <p>The WiFi and internet tests are on the Test screen. The other tests are under LAN tools, where each one has its own screen.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/lan-tools-list.webp" width="1080" height="2100" loading="lazy" alt="LAN tools screen listing WiFi (default), TCP / UDP, Network share (SMB), iPerf3, TCP server mode and FTP server">
+    <figcaption>LAN tools: one screen for each local network test.</figcaption>
+  </figure>
 
   <h2>Features</h2>
 
   <h3>WiFi and internet speed side by side</h3>
-  <p>The WIFI/INTERNET tab runs two tests at once: the WiFi test sends data from the phone to the router (or, in Pro, to a custom target) and needs no server, while the internet test measures download, upload and ping to the best remote speedchecker.com server. The graph shows the WiFi speed, internet download and internet upload together, and the header shows the WiFi network's link speed in Mbps, signal strength in dBm and channel. A high WiFi result with a low internet result means the bottleneck is the internet provider.</p>
+  <p>The Test screen can run WiFi + Internet, WiFi only or Internet only. With WiFi + Internet, the two tests run one after the other. The WiFi test comes first: it sends data from the phone to the router (or, in Pro, to a custom target), needs no server and shows the estimated upload speed. The internet test then measures download, upload and ping to a remote speedchecker.com server. The graph shows the WiFi speed, internet download and internet upload together, and the network card shows the WiFi band, channel, link speed in Mbps and signal strength in dBm. A high WiFi result with a low internet result means the bottleneck is the internet provider.</p>
 
   <h3>TCP and UDP between two devices</h3>
-  <p>To measure the network between two devices, start the free wifi_speed_test_server (.exe for Windows or the .py script) on a computer – get it from the <a href="https://bitbucket.org/pzolee/tcpserver/downloads/">server download page on Bitbucket</a> – or run the app on a second phone in TCP SERVER mode. The Browse button finds running servers on the network. Test upload, download or both, over TCP (port 1212) or UDP (port 1213, beta) with a target bandwidth in Mbit/s; the UDP result window shows the data sent, received and lost.</p>
+  <p>To measure the network between two devices, start the free wifi_speed_test_server (.exe for Windows or the .py script) on a computer – get it from the <a href="https://bitbucket.org/pzolee/tcpserver/downloads/">server download page on Bitbucket</a> – or run the app on a second phone in TCP server mode. The search icon in the server address field finds running servers on the network. Test upload, download or both, over TCP (port 1212) or UDP (port 1213) with a target bandwidth in Mbit/s; the UDP result window shows the data sent, received and lost.</p>
 
   <figure>
-    <img src="/img/wifi-speed-test/tcp-udp-test-two-devices.webp" width="1080" height="2098" loading="lazy" alt="TCP/UDP tab with TCP selected, remote server address 192.168.1.73, TCP port 1212 and UDP port 1213, after an upload of 1000 MB in 14 seconds at 562.82 Mbit/s">
-    <figcaption>TCP test to a computer on the LAN: 1000 MB uploaded in 14 s, 562.82 Mbit/s.</figcaption>
+    <img src="/img/wifi-speed-test/tcp-udp-test-two-devices.webp" width="1080" height="2100" loading="lazy" alt="TCP / UDP screen with TCP selected, remote server address 192.168.1.73 with a search icon, TCP port 1212, upload, download or both directions, and 50 MB data size">
+    <figcaption>TCP / UDP test setup: protocol, server address, port and direction.</figcaption>
   </figure>
 
   <h3>NAS and SMB share speed test</h3>
-  <p>The SMB tab copies test data to and from a NAS drive or a Windows or Samba shared folder: enter the network path (for example 192.168.1.102/video), an optional username, password and domain, and turn on SMBv2 compatibility for shares that need it. Because upload and download are measured separately and every result is saved, you can track down problems such as a NAS that receives files fast but sends them slowly, or a share that is much slower than a raw TCP test on the same network.</p>
+  <p>The Network share (SMB) test copies test data to and from a NAS drive or a Windows or Samba shared folder: enter the network path (for example 192.168.1.102/video), and an optional username, password and domain. SMBv2 compatibility is on by default. Because upload and download are measured separately and every result is saved, you can track down problems such as a NAS that receives files fast but sends them slowly, or a share that is much slower than a raw TCP test on the same network.</p>
 
   <figure>
-    <img src="/img/wifi-speed-test/smb-nas-speed-test.webp" width="1080" height="2098" loading="lazy" alt="SMB tab for a NAS speed test with SMBv2 compatibility enabled, the Samba network path 192.168.1.102/video and optional username and password fields, after a 1000 MB upload at 562.82 Mbit/s">
-    <figcaption>NAS test over SMB with SMBv2 compatibility.</figcaption>
+    <img src="/img/wifi-speed-test/smb-nas-speed-test.webp" width="1080" height="2100" loading="lazy" alt="Network share (SMB) screen for a NAS speed test with the Samba network path mynas/sharedvideo, optional username, password and domain, and SMBv2 compatibility enabled">
+    <figcaption>NAS speed test setup over SMB, with SMBv2 compatibility on.</figcaption>
   </figure>
 
   <h3>FTP server speed test</h3>
-  <p>The FTP tab measures upload and download speed to an FTP server with a server address, port, folder, username and password – useful for NAS drives, routers with a USB disk, and file servers that offer FTP next to SMB.</p>
+  <p>The FTP server test measures upload and download speed to an FTP server with a server address, port, folder, username and password – useful for NAS drives, routers with a USB disk, and file servers that offer FTP next to SMB.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/ftp-server-speed-test.webp" width="1080" height="2100" loading="lazy" alt="FTP server screen with fields for the server address, port 21, folder, username and password, and a Run test button">
+    <figcaption>FTP speed test setup: server, port, folder and login.</figcaption>
+  </figure>
 
   <h3>iPerf3 client for routers, switches and servers (Pro)</h3>
   <p>WiFi Speed Test Pro has a built-in iPerf3 client: enter the address of a device running an iPerf3 server, the port (5201 by default) and the number of parallel client streams (iPerf3 -P), and measure upload or download (reverse mode) throughput. Use it to test Cisco and other routers or switches that run an iPerf3 server, a NAS, or a computer running iperf3 -s, without a laptop.</p>
 
   <figure>
-    <img src="/img/wifi-speed-test/iperf3-client-test.webp" width="1080" height="2098" loading="lazy" alt="IPERF tab in WiFi Speed Test Pro with remote server address 192.168.1.73, iPerf port 5201 and 1 parallel client stream">
-    <figcaption>iPerf3 client in Pro: server address, port 5201 and parallel streams.</figcaption>
+    <img src="/img/wifi-speed-test/iperf3-client-test.webp" width="1080" height="2098" loading="lazy" alt="iPerf3 screen in WiFi Speed Test Pro with remote server address 192.168.1.73, port 5201, 1 parallel stream (-P) and both directions selected">
+    <figcaption>iPerf3 client in Pro: server address, port 5201, parallel streams and direction.</figcaption>
   </figure>
 
   <h3>Detailed test settings</h3>
@@ -248,19 +262,19 @@
   </ul>
 
   <h3>Live speed graph with signal strength</h3>
-  <p>During a test the app shows a speedometer, a live graph of the current and average speed and a second graph of the WiFi signal strength (RSSI) in dBm, so you can see whether a speed drop follows a drop in signal. Both apps can enlarge the graph with the Zoom slider; Pro also lets you zoom in and out and scroll inside the graph and change its time frame.</p>
+  <p>During a test the app shows a speed gauge, a live graph of the current and average speed and a second graph of the WiFi signal strength (RSSI) in dBm, so you can see whether a speed drop follows a drop in signal. Pro also lets you zoom in and out and scroll inside the graph and change its time frame.</p>
 
   <figure>
-    <img src="/img/wifi-speed-test/live-speed-graph-rssi.webp" width="1080" height="2098" loading="lazy" alt="Live graph during a TCP test with the current speed around 600 Mbit/s and the average speed rising to 562.82 Mbit/s over 14 seconds, above a signal strength graph steady around -54 dBm">
-    <figcaption>Current and average speed with the WiFi signal strength (RSSI) below.</figcaption>
+    <img src="/img/wifi-speed-test/live-speed-graph-rssi.webp" width="1080" height="2100" loading="lazy" alt="Live throughput graph of a 10-second test with WiFi upload, internet download and internet upload lines in Mbit/s, above a signal strength (RSSI) graph at -54 dBm">
+    <figcaption>WiFi upload, internet download and internet upload in one graph, with the WiFi signal strength (RSSI) below.</figcaption>
   </figure>
 
-  <h3>Results history, details and charts</h3>
-  <p>By default every test is saved automatically with date, network name, mode, direction, speed and channel. Tap a result to see its details – latency, target, sent data, block size, run time, link speed, RSSI, channel and frequency – add a comment or open its graph. The Charts tab compares WiFi, internet and iPerf results as bars. Pro exports the history to CSV.</p>
+  <h3>Results history, details and speed trend</h3>
+  <p>By default every test is saved automatically in History. Tap a result to see its details – speed, server, data transferred, run time, link speed, signal strength (RSSI), channel and frequency – add a note, such as the room you tested in, or open its graph. A line chart shows the speed trend of your WiFi, internet and LAN tests. A separate bar chart compares a result with typical internet speed categories. Pro exports the history to CSV.</p>
 
   <figure>
-    <img src="/img/wifi-speed-test/test-run-details.webp" width="1080" height="2098" loading="lazy" alt="Test run details of an internet download test: 776.69 Mbit/s, 7 ms latency, 927 MB sent in 10 seconds, link speed 1921 Mbps, RSSI -55 dBm, WiFi channel 36 at 5180 MHz">
-    <figcaption>Test run details with speed, latency, data, link speed, RSSI and channel.</figcaption>
+    <img src="/img/wifi-speed-test/results-history-speed-trend.webp" width="1080" height="2098" loading="lazy" alt="History screen with a speed trend line chart of the last 10 tests in Mbit/s for download, upload, WiFi and LAN, filters for WiFi, internet and LAN tools, and saved 2.4 GHz WiFi results of 117.8 and 85.7 Mbit/s">
+    <figcaption>Results history with the speed trend of the last 10 tests.</figcaption>
   </figure>
 
   <h2>Who it is for</h2>
@@ -274,13 +288,13 @@
 
   <h2>Limitations</h2>
   <ul class="plain">
-    <li>TCP and UDP tests need a second device: a computer running wifi_speed_test_server or a second phone in TCP SERVER mode.</li>
+    <li>TCP and UDP tests need a second device: a computer running wifi_speed_test_server or a second phone in TCP server mode.</li>
     <li>The internet test is provided by speedchecker.com, an external service, and it uses data traffic – be careful on metered connections.</li>
-    <li>UDP mode is in beta; some data loss is normal with UDP.</li>
+    <li>The WiFi test result is an estimate: it counts the data the phone sends, and the router does not confirm what it received. For a transfer confirmed by the other end, use a TCP test.</li>
+    <li>Some data loss is normal with UDP.</li>
     <li>SMB and FTP download tests support only 1, 10, 100 and 1000 MB data sizes.</li>
     <li>With USB or WiFi tethering, some functions are limited.</li>
     <li>The iPerf3 client is only in WiFi Speed Test Pro, and it needs an iPerf3 server on the other end.</li>
-    <li>Do not rotate the phone during a test: the app stops the test when the orientation changes.</li>
   </ul>
 
   <h2>Free vs Pro</h2>
@@ -297,7 +311,7 @@
       <tr><td>iPerf3 client</td><td>No</td><td>Yes</td></tr>
       <tr><td>Timer for TCP, UDP, SMB and FTP tests</td><td>No</td><td>Yes</td></tr>
       <tr><td>Zoom in/out and scroll inside the graph, graph time frame</td><td>No</td><td>Yes</td></tr>
-      <tr><td>Results history, details, comments and charts</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Results history, details, notes and speed trend chart</td><td>Yes</td><td>Yes</td></tr>
       <tr><td>Export results to CSV</td><td>No</td><td>Yes</td></tr>
       <tr><td>Ads</td><td>Yes</td><td>No ads</td></tr>
       <tr><td>Price</td><td>Free</td><td>Paid app</td></tr>
@@ -307,22 +321,22 @@
   <h2>Frequently asked questions</h2>
   <div class="faq">
     <h3>Do I need a second device or a server to test my network speed?</h3>
-    <p>Not for the WiFi test: it measures the speed between your phone and your router. The internet test connects to a remote speedchecker.com server, so it needs an internet connection but nothing to set up. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or a second phone with the app in TCP SERVER mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network.</p>
+    <p>Not for the WiFi test: it estimates the upload speed from your phone to your router. The internet test connects to a remote speedchecker.com server, so it needs an internet connection but nothing to set up. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or a second phone with the app in TCP server mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network.</p>
 
     <h3>How do I test my NAS speed from an Android phone?</h3>
-    <p>Open the SMB tab, enter the share path (for example 192.168.1.102/video), the username and password if the share needs them, choose Upload, Download or Both and tap Start. The app copies test data to and from the share and shows the current and average speed in Mbit/s. If the NAS also runs an FTP server or an iPerf3 server, test it with FTP or iPerf3 (Pro) too and compare the results.</p>
+    <p>Open LAN tools, choose Network share (SMB), enter the share path (for example 192.168.1.102/video), the username and password if the share needs them, choose Upload, Download or Both and tap Run test. The app copies test data to and from the share and shows the current and average speed in Mbit/s. If the NAS also runs an FTP server or an iPerf3 server, test it with FTP or iPerf3 (Pro) too and compare the results.</p>
 
     <h3>Why is my NAS slower over SMB than over TCP or iPerf3?</h3>
     <p>If a raw TCP or iPerf3 test to the same network is fast but SMB is slow, the WiFi link is not the bottleneck: the difference comes from the file sharing protocol, the NAS disks or its SMB settings. Test upload and download separately, because they can behave very differently, and compare SMB with and without the SMBv2 compatibility option.</p>
 
     <h3>Can I test a Cisco router or switch with iPerf3?</h3>
-    <p>Yes, with WiFi Speed Test Pro, if the device runs an iPerf3 server. Open the IPERF tab, enter the router's or switch's address and the iPerf3 port (5201 by default), set the number of parallel client streams (iPerf3 -P) and tap Start. The same works with any computer, NAS or router that runs iperf3 -s.</p>
+    <p>Yes, with WiFi Speed Test Pro, if the device runs an iPerf3 server. Open LAN tools, choose iPerf3, enter the router's or switch's address and the iPerf3 port (5201 by default), set the number of parallel client streams (iPerf3 -P) and tap Run test. The same works with any computer, NAS or router that runs iperf3 -s.</p>
 
     <h3>What is the difference between the WiFi test and the internet test?</h3>
-    <p>The WiFi test measures the throughput between your phone and your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result is high but the internet result is low, the bottleneck is your internet provider, not your WiFi.</p>
+    <p>The WiFi test estimates the upload speed from your phone to your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result is high but the internet result is low, the bottleneck is your internet provider, not your WiFi.</p>
 
     <h3>Should I test with TCP or UDP?</h3>
-    <p>Use TCP to see the real transfer speed of file copies and most apps. Use UDP (beta) to send data at a target bandwidth you set in Mbit/s and see how much of it is lost: the result window shows the data sent, received and lost. Some data loss is normal with UDP.</p>
+    <p>Use TCP to see the real transfer speed of file copies and most apps. Use UDP to send data at a target bandwidth you set in Mbit/s and see how much of it is lost: the result window shows the data sent, received and lost. Some data loss is normal with UDP.</p>
 
     <h3>What is the difference between WiFi Speed Test and WiFi Speed Test Pro?</h3>
     <p>WiFi Speed Test is free and shows ads; WiFi Speed Test Pro is a separate paid app without ads. Pro adds the iPerf3 client, WiFi tests from 10 seconds up to 24 hours (the free app runs 10 seconds) with a custom target instead of the router, a timer that stops TCP, UDP, SMB and FTP tests after a set time, graph zoom and time frame, and CSV export of the results.</p>
