@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bluetooth Finder and Scanner – Find Lost Earbuds on Android</title>
-  <meta name="description" content="Find lost Bluetooth earbuds, smartwatches and fitness bands by live signal strength. Free Android app that scans BLE and Classic devices and shows codec info.">
+  <meta name="description" content="Bluetooth Finder and Scanner by Zoltán Pallagi: find lost earbuds, smartwatches and fitness bands by live signal strength. Free Bluetooth finder for Android.">
   <link rel="canonical" href="https://zoltan-pallagi.github.io/bluetooth-finder-scanner/">
   <link rel="stylesheet" href="/assets/style.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/img/bluetooth-finder-scanner/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/img/bluetooth-finder-scanner/apple-touch-icon.png">
   <meta property="og:title" content="Bluetooth Finder and Scanner – Find Lost Earbuds on Android">
-  <meta property="og:description" content="Find lost Bluetooth earbuds, smartwatches and fitness bands by live signal strength. Free Android app that scans BLE and Classic devices and shows codec info.">
+  <meta property="og:description" content="Bluetooth Finder and Scanner by Zoltán Pallagi: find lost earbuds, smartwatches and fitness bands by live signal strength. Free Bluetooth finder for Android.">
   <meta property="og:url" content="https://zoltan-pallagi.github.io/bluetooth-finder-scanner/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://zoltan-pallagi.github.io/img/bluetooth-finder-scanner/og-image.jpg">
@@ -79,13 +79,13 @@
           },
           {
             "@type": "Question",
-            "name": "Does it work with smartwatches and fitness bands?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes – the app scans both Bluetooth Classic and Bluetooth Low Energy (BLE) devices, which covers most smartwatches, fitness bands, earbuds, headphones and hearing aids. Each device in the list shows its type, address, protocol and signal strength (RSSI)." }
+            "name": "Why does the app need the location or nearby devices permission?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Android requires it for Bluetooth scanning: on Android 12 and newer the app asks for the Nearby devices permission, and on Android 11 and older Android only allows Bluetooth scans with precise location permission. Background location is asked for only if you turn on the optional last known location feature, and those GPS positions are stored only on your phone." }
           },
           {
             "@type": "Question",
-            "name": "Why does the app need the location or nearby devices permission?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Android requires it for Bluetooth scanning: on Android 12 and newer the app asks for the Nearby devices permission, and on Android 11 and older Android only allows Bluetooth scans with precise location permission. Background location is asked for only if you turn on the optional last known location feature, and those GPS positions are stored only on your phone." }
+            "name": "Which Android version does it need?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Bluetooth Finder and Scanner runs on Android 6.0 and newer. Showing the battery level of connected devices needs Android 9 or newer." }
           },
           {
             "@type": "Question",
@@ -104,8 +104,8 @@
           },
           {
             "@type": "Question",
-            "name": "Which Android version does it need?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Bluetooth Finder and Scanner runs on Android 6.0 and newer. Showing the battery level of connected devices needs Android 9 or newer." }
+            "name": "Does it work with smartwatches and fitness bands?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes – Bluetooth Finder and Scanner finds most smartwatches, fitness bands, earbuds, headphones and hearing aids, because it scans both Bluetooth Classic and Bluetooth Low Energy (BLE) devices. Each device in the list shows its type, address, protocol and signal strength (RSSI)." }
           }
         ]
       },
@@ -255,11 +255,11 @@
     <h3>Can it find a Bluetooth device that is turned off or has a dead battery?</h3>
     <p>No – a device that is switched off, out of battery or not transmitting sends no signal, so no app can measure its distance. If you turned on the optional last known location feature (Android 13 and newer) before the device was lost, the app can show on a map where your phone was when the device last connected or disconnected.</p>
 
-    <h3>Does it work with smartwatches and fitness bands?</h3>
-    <p>Yes – the app scans both Bluetooth Classic and Bluetooth Low Energy (BLE) devices, which covers most smartwatches, fitness bands, earbuds, headphones and hearing aids. Each device in the list shows its type, address, protocol and signal strength (RSSI).</p>
-
     <h3>Why does the app need the location or nearby devices permission?</h3>
     <p>Android requires it for Bluetooth scanning: on Android 12 and newer the app asks for the Nearby devices permission, and on Android 11 and older Android only allows Bluetooth scans with precise location permission. Background location is asked for only if you turn on the optional last known location feature, and those GPS positions are stored only on your phone.</p>
+
+    <h3>Which Android version does it need?</h3>
+    <p>Bluetooth Finder and Scanner runs on Android 6.0 and newer. Showing the battery level of connected devices needs Android 9 or newer.</p>
 
     <h3>Can it show which codec (LDAC, aptX) my headphones use?</h3>
     <p>Yes – the app shows the codec in use and the codecs supported by both your phone and your headphones, such as SBC, AAC, aptX, aptX HD and LDAC. It can also switch the codec, sample rate (44.1–96 kHz) and bit depth (16–32 bit) when both devices support it; this is an experimental feature that depends on the phone and Android version.</p>
@@ -270,13 +270,13 @@
     <h3>Is Bluetooth Finder and Scanner free?</h3>
     <p>Yes, the app is free to download and use, and it shows ads. An optional Pro upgrade, available as a one-time purchase or a subscription, removes the ads and unlocks unlimited device customization, the full scan history, extra filters, automatic scan restart, distribution charts and data export.</p>
 
-    <h3>Which Android version does it need?</h3>
-    <p>Bluetooth Finder and Scanner runs on Android 6.0 and newer. Showing the battery level of connected devices needs Android 9 or newer.</p>
+    <h3>Does it work with smartwatches and fitness bands?</h3>
+    <p>Yes – Bluetooth Finder and Scanner finds most smartwatches, fitness bands, earbuds, headphones and hearing aids, because it scans both Bluetooth Classic and Bluetooth Low Energy (BLE) devices. Each device in the list shows its type, address, protocol and signal strength (RSSI).</p>
   </div>
 
   <section class="card">
     <h2>Made by Zoltán Pallagi</h2>
-    <p>Bluetooth Finder and Scanner is developed by <a href="/about/">Zoltán Pallagi</a>, an Android developer of utility apps. Also by him: <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> – battery health %, mAh capacity and charging speed; <a href="/wifi-analyzer/">WiFi Analyzer</a> – find the best WiFi channel and check signal strength; <a href="/sd-card-test/">SD Card Test</a> – test SD card speed and detect fake cards; <a href="/network-scanner/">Network Scanner</a> – see who is on your WiFi and get new-device alerts; <a href="/wifi-speed-test/">WiFi Speed Test</a> – WiFi, LAN, NAS and internet speed with TCP, UDP, SMB, FTP and iPerf3; <a href="/wifi-heat-map/">WiFi Heat Map</a> – make a WiFi heat map of your home, yard or garage. See <a href="https://play.google.com/store/apps/dev?id=7670105093871187446">all his apps on Google Play</a>.</p>
+    <p>Bluetooth Finder and Scanner, the Android app that finds lost earbuds, smartwatches and fitness bands by signal strength, is developed by <a href="/about/">Zoltán Pallagi</a>, an Android developer of utility apps. Also by him: <a href="/battery-health-analyzer/">Battery Health and Analyzer</a> – battery health %, mAh capacity and charging speed; <a href="/wifi-analyzer/">WiFi Analyzer</a> – find the best WiFi channel and check signal strength; <a href="/sd-card-test/">SD Card Test</a> – test SD card speed and detect fake cards; <a href="/network-scanner/">Network Scanner</a> – see who is on your WiFi and get new-device alerts; <a href="/wifi-speed-test/">WiFi Speed Test</a> – WiFi, LAN, NAS and internet speed with TCP, UDP, SMB, FTP and iPerf3; <a href="/wifi-heat-map/">WiFi Heat Map</a> – make a WiFi heat map of your home, yard or garage. See <a href="https://play.google.com/store/apps/dev?id=7670105093871187446">all his apps on Google Play</a>.</p>
   </section>
 
   <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.bluetoothscanner&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=bluetooth-finder-scanner&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dbluetooth-finder-scanner">Get Bluetooth Finder and Scanner on Google Play</a>
