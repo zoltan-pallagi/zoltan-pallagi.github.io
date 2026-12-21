@@ -71,6 +71,12 @@ ol.steps li { margin-bottom: 10px; }
 ul.guides { padding-left: 20px; }
 ul.guides li { margin-bottom: 8px; }
 
+.answer p + p { margin-top: 12px; }
+
+/* Screenshots side by side, stacked on phones */
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 16px; }
+@media (max-width: 599px) { .shots { grid-template-columns: 1fr; } }
+
 /* Comparison pages: wide table scrolls sideways on narrow screens */
 .table-scroll { overflow-x: auto; margin: 12px 0; }
 table.compare { min-width: 720px; margin: 0; font-size: 0.88rem; }

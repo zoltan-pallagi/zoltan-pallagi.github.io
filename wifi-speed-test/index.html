@@ -49,7 +49,7 @@
         "featureList": [
           "Estimated WiFi upload speed from the phone to the router, no server needed",
           "Internet download and upload speed and ping to a remote speedchecker.com server",
-          "TCP and UDP speed test between two devices (computer server app or a second phone)",
+          "TCP and UDP speed test to a computer running the free server app; TCP also to a second phone",
           "SMB (Samba) share and NAS speed test, SMB1 and SMB2",
           "FTP server speed test",
           "Upload, download or both directions",
@@ -94,7 +94,7 @@
           {
             "@type": "Question",
             "name": "Do I need a second device or a server to test my network speed?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Not for the WiFi test: it estimates the upload speed from your phone to your router. The internet test connects to a remote speedchecker.com server, so it needs an internet connection but nothing to set up. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or a second phone with the app in TCP server mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Not for the WiFi test: it estimates the upload speed from your phone to your router. The internet test connects to a remote speedchecker.com server, so it needs an internet connection but nothing to set up. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or, for TCP only, a second phone with the app in TCP server mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network." }
           },
           {
             "@type": "Question",
@@ -114,7 +114,7 @@
           {
             "@type": "Question",
             "name": "What is the difference between the WiFi test and the internet test?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The WiFi test estimates the upload speed from your phone to your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result is high but the internet result is low, the bottleneck is your internet provider, not your WiFi." }
+            "acceptedAnswer": { "@type": "Answer", "text": "The WiFi test estimates the upload speed from your phone to your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result stays much higher than the internet upload in repeated tests, the limit is probably your internet connection or the test server, not your WiFi." }
           },
           {
             "@type": "Question",
@@ -199,11 +199,11 @@
     <tbody>
       <tr><td>WiFi</td><td>Estimated upload speed from the phone to the router over WiFi</td><td>Nothing else</td></tr>
       <tr><td>Internet</td><td>Download and upload speed and ping to the internet</td><td>Internet connection; the app connects to a remote speedchecker.com server (uses data traffic)</td></tr>
-      <tr><td>TCP / UDP</td><td>Speed between the phone and another device on the network; UDP also shows lost data</td><td>A computer running wifi_speed_test_server, or a second phone in TCP server mode</td></tr>
+      <tr><td>TCP / UDP</td><td>Speed between the phone and another device on the network; UDP also shows lost data</td><td>A computer running wifi_speed_test_server; for TCP, a second phone in TCP server mode also works</td></tr>
       <tr><td>SMB</td><td>File copy speed to and from a NAS or a Windows / Samba share</td><td>A shared folder (SMB1 or SMB2)</td></tr>
       <tr><td>FTP</td><td>Upload and download speed to an FTP server</td><td>An FTP server</td></tr>
       <tr><td>iPerf3 (Pro)</td><td>Throughput to an iPerf3 server, with parallel streams</td><td>A computer, NAS, router or switch running iperf3 -s</td></tr>
-      <tr><td>TCP server mode</td><td>Turns this phone into the other end of a TCP / UDP test</td><td>A second phone with the app</td></tr>
+      <tr><td>TCP server mode</td><td>Turns this phone into the other end of a TCP test</td><td>A second phone with the app</td></tr>
     </tbody>
   </table>
 
@@ -217,10 +217,10 @@
   <h2>Features</h2>
 
   <h3>WiFi and internet speed side by side</h3>
-  <p>The Test screen can run WiFi + Internet, WiFi only or Internet only. With WiFi + Internet, the two tests run one after the other. The WiFi test comes first: it sends data from the phone to the router (or, in Pro, to a custom target), needs no server and shows the estimated upload speed. The internet test then measures download, upload and ping to a remote speedchecker.com server. The graph shows the WiFi speed, internet download and internet upload together, and the network card shows the WiFi band, channel, link speed in Mbps and signal strength in dBm. A high WiFi result with a low internet result means the bottleneck is the internet provider.</p>
+  <p>The Test screen can run WiFi + Internet, WiFi only or Internet only. With WiFi + Internet, the two tests run one after the other. The WiFi test comes first: it sends data from the phone to the router (or, in Pro, to a custom target), needs no server and shows the estimated upload speed. The internet test then measures download, upload and ping to a remote speedchecker.com server. The graph shows the WiFi speed, internet download and internet upload together, and the network card shows the WiFi band, channel, link speed in Mbps and signal strength in dBm. If the WiFi result stays much higher than the internet upload in repeated tests, the limit is probably the internet connection or the test server, not the WiFi.</p>
 
   <h3>TCP and UDP between two devices</h3>
-  <p>To measure the network between two devices, start the free wifi_speed_test_server (.exe for Windows or the .py script) on a computer – get it from the <a href="https://bitbucket.org/pzolee/tcpserver/downloads/">server download page on Bitbucket</a> – or run the app on a second phone in TCP server mode. The search icon in the server address field finds running servers on the network. Test upload, download or both, over TCP (port 1212) or UDP (port 1213) with a target bandwidth in Mbit/s; the UDP result window shows the data sent, received and lost.</p>
+  <p>To measure the network between two devices, start the free wifi_speed_test_server (.exe for Windows or the .py script) on a computer – get it from the <a href="https://bitbucket.org/pzolee/tcpserver/downloads/">server download page on Bitbucket</a> – or, for a TCP test, run the app on a second phone in TCP server mode. The search icon in the server address field finds running servers on the network. Test upload, download or both, over TCP (port 1212) or UDP (port 1213) with a target bandwidth in Mbit/s; the UDP result window shows the data sent, received and lost.</p>
 
   <figure>
     <img src="/img/wifi-speed-test/tcp-udp-test-two-devices.webp" width="1080" height="2100" loading="lazy" alt="TCP / UDP screen with TCP selected, remote server address 192.168.1.73 with a search icon, TCP port 1212, upload, download or both directions, and 50 MB data size">
@@ -288,11 +288,11 @@
 
   <h2>Limitations</h2>
   <ul class="plain">
-    <li>TCP and UDP tests need a second device: a computer running wifi_speed_test_server or a second phone in TCP server mode.</li>
+    <li>TCP and UDP tests need a second device: a computer running wifi_speed_test_server or, for TCP only, a second phone in TCP server mode.</li>
     <li>The internet test is provided by speedchecker.com, an external service, and it uses data traffic – be careful on metered connections.</li>
     <li>The WiFi test result is an estimate: it counts the data the phone sends, and the router does not confirm what it received. TCP confirms delivery, so use a TCP test to see real transfer speed.</li>
     <li>Some data loss is normal with UDP.</li>
-    <li>SMB and FTP download tests support only 1, 10, 100 and 1000 MB data sizes.</li>
+    <li>SMB and FTP download tests support data sizes up to 1000 MB, not &ldquo;until stop&rdquo;. Run an upload test of the same size first: the download test reads that file back.</li>
     <li>With USB or WiFi tethering, some functions are limited.</li>
     <li>The iPerf3 client is only in WiFi Speed Test Pro, and it needs an iPerf3 server on the other end.</li>
   </ul>
@@ -321,7 +321,7 @@
   <h2>Frequently asked questions</h2>
   <div class="faq">
     <h3>Do I need a second device or a server to test my network speed?</h3>
-    <p>Not for the WiFi test: it estimates the upload speed from your phone to your router. The internet test connects to a remote speedchecker.com server, so it needs an internet connection but nothing to set up. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or a second phone with the app in TCP server mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network.</p>
+    <p>Not for the WiFi test: it estimates the upload speed from your phone to your router. The internet test connects to a remote speedchecker.com server, so it needs an internet connection but nothing to set up. The TCP and UDP tests need a second device as the other end – a computer running the free wifi_speed_test_server (.exe or .py) or, for TCP only, a second phone with the app in TCP server mode. SMB, FTP and iPerf3 tests need a share, an FTP server or an iPerf3 server on your network.</p>
 
     <h3>How do I test my NAS speed from an Android phone?</h3>
     <p>Open LAN tools, choose Network share (SMB), enter the share path (for example 192.168.1.102/video), the username and password if the share needs them, choose Upload, Download or Both and tap Run test. The app copies test data to and from the share and shows the current and average speed in Mbit/s. If the NAS also runs an FTP server or an iPerf3 server, test it with FTP or iPerf3 (Pro) too and compare the results.</p>
@@ -333,7 +333,7 @@
     <p>Yes, with WiFi Speed Test Pro, if the device runs an iPerf3 server. Open LAN tools, choose iPerf3, enter the router's or switch's address and the iPerf3 port (5201 by default), set the number of parallel client streams (iPerf3 -P) and tap Run test. The same works with any computer, NAS or router that runs iperf3 -s.</p>
 
     <h3>What is the difference between the WiFi test and the internet test?</h3>
-    <p>The WiFi test estimates the upload speed from your phone to your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result is high but the internet result is low, the bottleneck is your internet provider, not your WiFi.</p>
+    <p>The WiFi test estimates the upload speed from your phone to your router on the local network, so it shows how fast your WiFi is. The internet test measures the download and upload speed to a speedchecker.com server, so it shows your internet connection. If the WiFi result stays much higher than the internet upload in repeated tests, the limit is probably your internet connection or the test server, not your WiFi.</p>
 
     <h3>Should I test with TCP or UDP?</h3>
     <p>Use TCP to see the real transfer speed of file copies and most apps. Use UDP to send data at a target bandwidth you set in Mbit/s and see how much of it is lost: the result window shows the data sent, received and lost. Some data loss is normal with UDP.</p>
