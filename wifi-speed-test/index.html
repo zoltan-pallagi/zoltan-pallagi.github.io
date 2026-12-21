@@ -104,7 +104,7 @@
           {
             "@type": "Question",
             "name": "Why is my NAS slower over SMB than over TCP or iPerf3?",
-            "acceptedAnswer": { "@type": "Answer", "text": "If a raw TCP or iPerf3 test to the same network is fast but SMB is slow, the WiFi link is not the bottleneck: the difference comes from the file sharing protocol, the NAS disks or its SMB settings. Test upload and download separately, because they can behave very differently, and compare SMB with and without the SMBv2 compatibility option." }
+            "acceptedAnswer": { "@type": "Answer", "text": "If a raw TCP or iPerf3 test to the same network is fast but SMB is slow, the WiFi link is probably not the bottleneck: look at the file sharing protocol, the NAS disks, its SMB settings and its own network connection. Test upload and download separately, because they can behave very differently, and compare SMB with and without the SMBv2 compatibility option." }
           },
           {
             "@type": "Question",
@@ -327,7 +327,7 @@
     <p>Open LAN tools, choose Network share (SMB), enter the share path (for example 192.168.1.102/video), the username and password if the share needs them, choose Upload, Download or Both and tap Run test. The app copies test data to and from the share and shows the current and average speed in Mbit/s. If the NAS also runs an FTP server or an iPerf3 server, test it with FTP or iPerf3 (Pro) too and compare the results.</p>
 
     <h3>Why is my NAS slower over SMB than over TCP or iPerf3?</h3>
-    <p>If a raw TCP or iPerf3 test to the same network is fast but SMB is slow, the WiFi link is not the bottleneck: the difference comes from the file sharing protocol, the NAS disks or its SMB settings. Test upload and download separately, because they can behave very differently, and compare SMB with and without the SMBv2 compatibility option.</p>
+    <p>If a raw TCP or iPerf3 test to the same network is fast but SMB is slow, the WiFi link is probably not the bottleneck: look at the file sharing protocol, the NAS disks, its SMB settings and its own network connection. Test upload and download separately, because they can behave very differently, and compare SMB with and without the SMBv2 compatibility option.</p>
 
     <h3>Can I test a Cisco router or switch with iPerf3?</h3>
     <p>Yes, with WiFi Speed Test Pro, if the device runs an iPerf3 server. Open LAN tools, choose iPerf3, enter the router's or switch's address and the iPerf3 port (5201 by default), set the number of parallel client streams (iPerf3 -P) and tap Run test. The same works with any computer, NAS or router that runs iperf3 -s.</p>
