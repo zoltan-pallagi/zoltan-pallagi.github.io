@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zoltan-pallagi.github.io/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://zoltan-pallagi.github.io/about/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://zoltan-pallagi.github.io/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://zoltan-pallagi.github.io/about/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/bluetooth-finder-scanner/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/battery-health-analyzer/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://zoltan-pallagi.github.io/wifi-analyzer/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zoltan-pallagi.github.io/wifi-analyzer/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://zoltan-pallagi.github.io/wifi-analyzer/pro/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/sd-card-test/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/network-scanner/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/wifi-speed-test/</loc><lastmod>2026-12-20</lastmod></url>
@@ -15,11 +16,11 @@
   <url><loc>https://zoltan-pallagi.github.io/battery-health-analyzer/check-battery-health-android/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/battery-health-analyzer/battery-drain/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/battery-health-analyzer/charging-speed-test/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://zoltan-pallagi.github.io/wifi-analyzer/best-wifi-channel/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zoltan-pallagi.github.io/wifi-analyzer/best-wifi-channel/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/network-scanner/who-is-on-my-wifi/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/sd-card-test/check-fake-sd-card/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/sd-card-test/sd-card-speed-test/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/compare/bluetooth-finder-apps-android/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://zoltan-pallagi.github.io/compare/best-wifi-analyzer-android/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zoltan-pallagi.github.io/compare/best-wifi-analyzer-android/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://zoltan-pallagi.github.io/compare/speedtest-ookla-vs-wifi-speed-test/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
