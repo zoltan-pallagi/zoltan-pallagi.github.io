@@ -85,6 +85,11 @@ table.compare th:first-child { position: sticky; left: -1px; z-index: 1; box-sha
 @media (max-width: 759px) { .swipe-hint { display: block; } }
 table.compare tbody th { width: 22%; }
 table.compare td { width: 19.5%; }
+/* Two apps only: narrow first column, so a whole app column fits next to it on phones */
+@media (max-width: 759px) {
+  table.compare.two { min-width: 440px; table-layout: fixed; }
+  table.compare.two th:first-child { width: 112px; }
+}
 .yes { color: #01734f; }
 .partly { color: #8a5a00; }
 .no { color: #666; font-weight: 400; }
