@@ -24,6 +24,7 @@ h3 { font-size: 1.1rem; margin: 24px 0 6px; }
 
 figure { margin: 20px 0; text-align: center; }
 figure img { width: 100%; max-width: 300px; height: auto; border-radius: 12px; border: 1px solid #ddd; }
+figure.wide img { max-width: 640px; }
 figcaption { font-size: 0.85rem; color: #666; margin-top: 6px; }
 
 table { width: 100%; border-collapse: collapse; margin: 12px 0; background: #fff; font-size: 0.95rem; }
