@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WiFi Speed Test Between Two Android Phones</title>
+  <meta name="description" content="Measure the real WiFi speed between two Android phones on the same network: start a TCP server on one phone, find it from the other and run the test.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/wifi-speed-test/speed-test-between-two-phones/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/wifi-speed-test/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/wifi-speed-test/apple-touch-icon.png">
+  <meta property="og:title" content="WiFi Speed Test Between Two Android Phones">
+  <meta property="og:description" content="Measure the real WiFi speed between two Android phones on the same network: start a TCP server on one phone, find it from the other and run the test.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/wifi-speed-test/speed-test-between-two-phones/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/wifi-speed-test/speed-test-between-two-phones/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WiFi Speed Test and WiFi Speed Test Pro icons next to a phone-to-phone TCP result of 571.0 Mbit/s upload and 439.2 Mbit/s download">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/wifi-speed-test/speed-test-between-two-phones/#article",
+        "headline": "How to Test WiFi Speed Between Two Android Phones",
+        "description": "Measure the real WiFi speed between two Android phones on the same network: start a TCP server on one phone, find it from the other and run the test.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "image": "https://zoltan-pallagi.github.io/img/wifi-speed-test/speed-test-between-two-phones/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/wifi-speed-test/speed-test-between-two-phones/",
+        "about": [
+          {
+            "@id": "https://zoltan-pallagi.github.io/wifi-speed-test/#free"
+          },
+          {
+            "@id": "https://zoltan-pallagi.github.io/wifi-speed-test/#pro"
+          }
+        ],
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I test the speed between two phones without a computer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Install WiFi Speed Test or WiFi Speed Test Pro on both phones, start TCP server mode on one of them and run a TCP test from the other. Both apps need Android 9 or newer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do both phones need the same version of the app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. TCP server mode and the TCP test work the same way in the free WiFi Speed Test and the paid WiFi Speed Test Pro, so you can use the free app on one phone and Pro on the other."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the test use mobile data or need an internet connection?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. When you connect to the other phone's WiFi address, the test data travels through your router and stays on your local network, so it uses no mobile data and needs no internet connection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which phone's speed does the result show?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It shows the speed of the whole path between the two phones, so the slower WiFi connection usually sets the limit. Upload is the direction from the phone that runs the test to the server phone, and download is the way back."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I run a UDP test between two phones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. TCP server mode on the phone supports TCP only. For a UDP test, run the free wifi_speed_test_server program on a computer and connect to it from the phone."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "WiFi Speed Test and WiFi Speed Test Pro",
+            "item": "https://zoltan-pallagi.github.io/wifi-speed-test/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Speed test between two phones",
+            "item": "https://zoltan-pallagi.github.io/wifi-speed-test/speed-test-between-two-phones/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/wifi-speed-test/">WiFi Speed Test and WiFi Speed Test Pro</a></li>
+      <li aria-current="page">Speed test between two phones</li>
+    </ol>
+  </nav>
+
+  <h1>How to Test WiFi Speed Between Two Android Phones</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of WiFi Speed Test</p>
+
+  <div class="answer">
+    <p>To measure the WiFi speed between two Android phones, connect both to the same network and install WiFi Speed Test by Zoltán Pallagi on each. On one phone, open LAN tools › TCP server mode and tap Start server. On the other, open LAN tools › TCP / UDP, tap the search icon to find the first phone, and tap Run test. The free app can do this, and no computer is needed.</p>
+  </div>
+
+  <h2>What you need</h2>
+  <ul class="plain">
+    <li><strong>Two Android phones</strong> with Android 9 or newer. One is the server; the other runs the test and shows the result.</li>
+    <li><strong>The app on both phones:</strong> <a href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=speed-test-between-two-phones&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dspeed-test-between-two-phones">WiFi Speed Test</a> (on Google Play: "WiFi - Internet Speed Test"), which is free and shows ads, or <a href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtesterpro&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=speed-test-between-two-phones&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dspeed-test-between-two-phones">WiFi Speed Test Pro</a> (on Google Play: "WiFi Speed Test Pro - iPerf3"), which is paid and has no ads. Both can do everything in this guide, and you can use a different one on each phone.</li>
+    <li><strong>The same WiFi network.</strong> Connect both phones to your home network, not to the guest network.</li>
+  </ul>
+  <p>Both parts of the test are on the <strong>LAN tools</strong> tab. The screenshots are from the Pro version.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/speed-test-between-two-phones/lan-tools-tcp-udp-and-tcp-server-mode.webp" width="1080" height="2098" loading="lazy" alt="LAN tools screen in WiFi Speed Test Pro with two entries outlined in red: TCP / UDP, between two devices running the app, and TCP server mode, let another device test against this phone">
+    <figcaption>LAN tools: TCP server mode on the first phone, TCP / UDP on the second.</figcaption>
+  </figure>
+
+  <h2>Step 1: Start the server on the first phone</h2>
+  <ol class="steps">
+    <li>Open <strong>LAN tools</strong> and tap <strong>TCP server mode</strong>.</li>
+    <li>Keep the port at 1212 and tap <strong>Start server</strong>.</li>
+    <li>The app now waits for a connection and shows the phone's IP address and port. Leave this window open and keep the app on the screen: Cancel, Back or a tap outside the window stops the server.</li>
+  </ol>
+
+  <div class="shots two">
+    <figure>
+      <img src="/img/wifi-speed-test/speed-test-between-two-phones/tcp-server-mode-start-server.webp" width="1080" height="2098" loading="lazy" alt="TCP server mode screen with port 1212 and the Start server button">
+      <figcaption>TCP server mode: keep port 1212 and start the server.</figcaption>
+    </figure>
+    <figure>
+      <img src="/img/wifi-speed-test/speed-test-between-two-phones/tcp-server-waiting-ip-address.webp" width="1080" height="2098" loading="lazy" alt="TCP server waiting for an incoming connection, showing the addresses 192.168.1.218 and 10.10.213.193 and port 1212">
+      <figcaption>The server is running and shows its addresses and port.</figcaption>
+    </figure>
+  </div>
+
+  <p>If you see more than one address, use the one on your WiFi network. In most homes it starts with 192.168, like 192.168.1.218 here. The other one can belong to a different connection on the phone, such as mobile data or a VPN.</p>
+
+  <h2>Step 2: Select the server on the second phone</h2>
+  <ol class="steps">
+    <li>Open <strong>LAN tools</strong>, tap <strong>TCP / UDP</strong> and keep <strong>TCP</strong> selected.</li>
+    <li>Tap the search icon at the right side of <strong>Remote server address</strong>. After a few seconds, the app lists the servers it found, with their IP address and phone model.</li>
+    <li>Tap the server phone in the list to fill in its address. You can also type the address shown on the first phone.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/wifi-speed-test/speed-test-between-two-phones/tcp-client-server-address-search.webp" width="1080" height="2098" loading="lazy" alt="TCP / UDP screen with TCP selected, remote server address 192.168.1.20 with a search icon, TCP port 1212, recent addresses and the Run test button">
+    <figcaption>The second phone: server address, search icon and TCP port. In my test the server phone was 192.168.1.20.</figcaption>
+  </figure>
+
+  <h2>Step 3: Set the data size and run the test</h2>
+  <ol class="steps">
+    <li>Scroll down and choose <strong>Both</strong> under <strong>Direction</strong> to measure upload and then download.</li>
+    <li>Tap <strong>Advanced</strong>, then <strong>Transferred data size</strong>, and choose a larger size. The default is 50 MB; on a fast network, 500 or 1000 MB gives a more accurate result.</li>
+    <li>Go back and tap <strong>Run test</strong>.</li>
+  </ol>
+  <p>The size matters because a short test is easily distorted by the start-up phase or a single drop. At 500 Mbit/s, 50 MB takes less than a second, while 1000 MB takes about 16 seconds in each direction.</p>
+  <p>During the test, the server phone shows that a client is connected and how much data has been transferred. It then waits for the next test, so you can repeat the measurement without touching it.</p>
+  <p>The result appears on the <strong>Test</strong> tab of the second phone. To repeat the test, tap <strong>Start</strong> there.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/speed-test-between-two-phones/tcp-server-client-connected-receiving-data.webp" width="1080" height="2098" loading="lazy" alt="Server phone during a test with the message: Client connected, receiving data, 249.31 MB">
+    <figcaption>The server phone while it receives data from the other phone.</figcaption>
+  </figure>
+
+  <h2>My result: 571 Mbit/s upload, 439 Mbit/s download</h2>
+  <p>I ran the test on my own 5 GHz WiFi 6 (802.11ax) network with 1000 MB in each direction. Upload means from the testing phone to the server phone, and download means the way back.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/speed-test-between-two-phones/phone-to-phone-result-571-439-mbit.webp" width="1080" height="2098" loading="lazy" alt="TCP result between two phones in WiFi Speed Test Pro: 571.0 Mbit/s upload and 439.2 Mbit/s download with 9 ms ping on 5 GHz channel 36, 2161 Mbps link and -55 dBm signal">
+    <figcaption>Phone to phone over TCP: 571.0 Mbit/s upload, 439.2 Mbit/s download.</figcaption>
+  </figure>
+
+  <table>
+    <thead>
+      <tr><th scope="col">Measurement</th><th scope="col">Value</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Upload (testing phone to server phone)</th><td>571.0 Mbit/s</td></tr>
+      <tr><th scope="row">Download (server phone to testing phone)</th><td>439.2 Mbit/s</td></tr>
+      <tr><th scope="row">Data transferred</th><td>2000 MB in 32 seconds (1000 MB each way)</td></tr>
+      <tr><th scope="row">WiFi band and channel</th><td>5 GHz, channel 36</td></tr>
+      <tr><th scope="row">Link speed of the testing phone</th><td>2161 Mbps</td></tr>
+      <tr><th scope="row">Signal strength of the testing phone</th><td>-53 to -55 dBm</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Why is it so much lower than the link speed?</h3>
+  <p>The link speed is the raw radio rate between one phone and the router. In a phone-to-phone test, all data goes over the air twice: from the first phone to the router, then from the router to the second phone. When both phones use the same WiFi channel, the two hops share its airtime, which can cut the speed to about half. WiFi overhead takes another part.</p>
+  <p>To measure only one WiFi link, use a computer connected to the router by cable as the other end. In my <a href="/wifi-speed-test/iperf3-android/">iPerf3 test with a wired laptop</a>, the phone reached 929 Mbit/s upload and 891 Mbit/s download. That test used two parallel streams and a faster 2401 Mbps link, so the two results are not directly comparable.</p>
+
+  <h2>Step 4: Check the result later in History</h2>
+  <p>By default the app saves every test. Open <strong>History</strong> and tap a result to see both speeds, the graph, the ping, WiFi channel, signal strength, link speed, amount of data and server address. You can add a note, such as where the two phones were.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/speed-test-between-two-phones/phone-to-phone-result-history-graph.webp" width="1080" height="2098" loading="lazy" alt="Saved TCP result in History: 439.2 Mbit/s down, 571.0 Mbit/s up, 8 ms ping, an 18-second graph where the upload line drops to zero for a moment at about 2 seconds, channel 36, -53 dBm signal, 2161 Mbps link speed and 2000 MB transferred in 32 seconds">
+    <figcaption>The saved result: upload in orange, download in blue.</figcaption>
+  </figure>
+
+  <p>For a TCP test, this graph shows the current speed, so you can see short drops that the average hides. Here the upload fell to almost zero for a moment about 2 seconds after the start, then recovered. In a 50 MB test, a drop like this could ruin the whole result; in a 1000 MB test it has much less effect.</p>
+
+  <h2>Compare your router and a WiFi extender</h2>
+  <p>You can run the server on several phones at the same time, and the search can list them all. If one is missing, search again. This is useful if you have a WiFi extender, also called a repeater:</p>
+  <ol class="steps">
+    <li>Connect one server phone to the main router and another to the extender, and start TCP server mode on both. To check which one a phone is using, tap the network card at the top of the Test tab and look at the BSSID: the router and the extender have different ones.</li>
+    <li>Connect the testing phone to the main router and keep it in one place.</li>
+    <li>Test against the first server phone, then against the second one, with the same data size. Run one test at a time.</li>
+    <li>Compare the two results in History. The server address shows which is which.</li>
+  </ol>
+  <p>Expect a lower speed through a wireless extender, because the data makes one more hop. If the test to the phone on the extender is much slower, the extender's connection to the router or the WiFi around the extender is probably the limit. Repeat each test a few times, because WiFi speed varies from run to run.</p>
+
+  <h2>If the phone cannot find or reach the server</h2>
+  <ul class="plain">
+    <li><strong>Check that the server is waiting.</strong> The first phone must show "Waiting for an incoming connection". If you closed that window, open TCP server mode and tap Start server again.</li>
+    <li><strong>Use the same port on both phones.</strong> The search only finds servers that use the TCP port set on the testing phone, 1212 by default.</li>
+    <li><strong>Search again or type the address.</strong> The search listens for only a few seconds, so it can miss a phone, especially when several servers are running.</li>
+    <li><strong>Check the network.</strong> Guest WiFi and "client isolation" or "AP isolation" on the router stop devices from reaching each other.</li>
+    <li><strong>Allow local network access.</strong> On Android 17 and newer, both phones need this permission. The app asks for it when you start the server or run a test, but not when you search. If the search finds nothing on a new install, type the address, tap Run test and allow access.</li>
+  </ul>
+
+  <h2>Other ways to test your local network</h2>
+  <p>With a computer on the network, you can <a href="/wifi-speed-test/iperf3-android/">run an iPerf3 test from the phone</a> (Pro). The free app can also test a NAS or shared folder over SMB, or the WiFi between the phone and the router without a second device: see <a href="/wifi-speed-test/">all tests in WiFi Speed Test</a>. If the result is low, try <a href="/wifi-analyzer/best-wifi-channel/">a less crowded WiFi channel</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>Can I test the speed between two phones without a computer?</h3>
+    <p>Yes. Install WiFi Speed Test or WiFi Speed Test Pro on both phones, start TCP server mode on one of them and run a TCP test from the other. Both apps need Android 9 or newer.</p>
+
+    <h3>Do both phones need the same version of the app?</h3>
+    <p>No. TCP server mode and the TCP test work the same way in the free WiFi Speed Test and the paid WiFi Speed Test Pro, so you can use the free app on one phone and Pro on the other.</p>
+
+    <h3>Does the test use mobile data or need an internet connection?</h3>
+    <p>No. When you connect to the other phone's WiFi address, the test data travels through your router and stays on your local network, so it uses no mobile data and needs no internet connection.</p>
+
+    <h3>Which phone's speed does the result show?</h3>
+    <p>It shows the speed of the whole path between the two phones, so the slower WiFi connection usually sets the limit. Upload is the direction from the phone that runs the test to the server phone, and download is the way back.</p>
+
+    <h3>Can I run a UDP test between two phones?</h3>
+    <p>No. TCP server mode on the phone supports TCP only. For a UDP test, run the free wifi_speed_test_server program on a computer and connect to it from the phone.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/wifi-speed-test/app-icon.webp" width="192" height="192" alt="WiFi Speed Test app icon">
+      <h2>Test the speed between your phones</h2>
+    </div>
+    <p>WiFi Speed Test is free, shows ads and runs on Android 9 and newer. It includes TCP server mode and the WiFi, internet, TCP, UDP, SMB and FTP tests. WiFi Speed Test Pro is a separate paid app without ads that adds an iPerf3 client, timed tests and CSV export.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=speed-test-between-two-phones&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dspeed-test-between-two-phones">Get WiFi Speed Test (free)</a>
+    <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtesterpro&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=speed-test-between-two-phones&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Dspeed-test-between-two-phones">Get WiFi Speed Test Pro</a>
+    <p class="meta"><a href="/wifi-speed-test/">All features, Free vs Pro and FAQ: WiFi Speed Test and WiFi Speed Test Pro</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>
