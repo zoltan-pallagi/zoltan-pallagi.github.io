@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPerf3 on Android: How to Test LAN and WiFi Speed</title>
+  <meta name="description" content="Run an iPerf3 speed test from your Android phone to a Linux or Windows PC: start the server, find its IP address, set parallel streams and read the result.">
+  <link rel="canonical" href="https://zoltan-pallagi.github.io/wifi-speed-test/iperf3-android/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/wifi-speed-test/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/img/wifi-speed-test/apple-touch-icon.png">
+  <meta property="og:title" content="iPerf3 on Android: How to Test LAN and WiFi Speed">
+  <meta property="og:description" content="Run an iPerf3 speed test from your Android phone to a Linux or Windows PC: start the server, find its IP address, set parallel streams and read the result.">
+  <meta property="og:url" content="https://zoltan-pallagi.github.io/wifi-speed-test/iperf3-android/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zoltan-pallagi.github.io/img/wifi-speed-test/iperf3-android/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WiFi Speed Test Pro icon next to an iPerf3 result of 570.7 Mbit/s upload and 570.6 Mbit/s download">
+  <meta property="og:site_name" content="Zoltán Pallagi – Android apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://zoltan-pallagi.github.io/wifi-speed-test/iperf3-android/#article",
+        "headline": "How to Run an iPerf3 Speed Test from Your Android Phone",
+        "description": "Run an iPerf3 speed test from your Android phone to a Linux or Windows PC: start the server, find its IP address, set parallel streams and read the result.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://zoltan-pallagi.github.io/#person",
+          "name": "Zoltán Pallagi",
+          "url": "https://zoltan-pallagi.github.io/about/"
+        },
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "image": "https://zoltan-pallagi.github.io/img/wifi-speed-test/iperf3-android/og-image.jpg",
+        "mainEntityOfPage": "https://zoltan-pallagi.github.io/wifi-speed-test/iperf3-android/",
+        "about": [
+          {
+            "@id": "https://zoltan-pallagi.github.io/wifi-speed-test/#pro"
+          }
+        ],
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does an iPerf3 test need an internet connection?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The test data travels only between your phone and the computer on your local network, so it measures your WiFi and LAN, not your internet provider. You need internet only to install iPerf3 and the app, and for the Google Play license check of WiFi Speed Test Pro."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I run iPerf3 on Android without root or a terminal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. WiFi Speed Test Pro has a built-in iPerf3 client: you enter the server address and port, choose the direction and tap Run test. It needs Android 9 or newer and no command line on the phone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which port does iPerf3 use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "TCP port 5201 by default, both in iPerf3 and in WiFi Speed Test Pro. If you start the server on another port, for example with iperf3 -s -p 5202, enter the same port in the app."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many parallel streams should I use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start with 1, then try 2 and 4 and compare the results. If the speed no longer rises, more streams will not help. WiFi Speed Test Pro accepts 1 to 128 parallel streams (the iPerf3 -P option)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is the iPerf3 result lower than the WiFi link speed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The link speed is the raw radio rate between the phone and the router. Part of it is used up by WiFi overhead, acknowledgments and sharing the channel with other devices, so the real transfer speed is always lower. If the computer is on WiFi too, the data goes over the air twice, which lowers the result further. In the example here, the phone and the laptop both had a 5 GHz link of about 1921 Mbps, and iPerf3 measured about 570 Mbit/s. With the laptop on a 1 Gbps Ethernet cable and a 2401 Mbps phone link, it measured 929 Mbit/s upload and 891 Mbit/s download."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zoltan-pallagi.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "WiFi Speed Test and WiFi Speed Test Pro",
+            "item": "https://zoltan-pallagi.github.io/wifi-speed-test/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "iPerf3 on Android",
+            "item": "https://zoltan-pallagi.github.io/wifi-speed-test/iperf3-android/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/wifi-speed-test/">WiFi Speed Test and WiFi Speed Test Pro</a></li>
+      <li aria-current="page">iPerf3 on Android</li>
+    </ol>
+  </nav>
+
+  <h1>How to Run an iPerf3 Speed Test from Your Android Phone</h1>
+  <p class="meta">Last updated: December 2026 · By <a href="/about/">Zoltán Pallagi</a>, developer of WiFi Speed Test Pro</p>
+
+  <div class="answer">
+    <p>To measure your LAN speed with iPerf3 from an Android phone, run <code>iperf3 -s</code> on a computer on the same network, then enter that computer's IP address in an iPerf3 client on the phone. The paid Android app WiFi Speed Test Pro by Zoltán Pallagi has the client built in: open LAN tools › iPerf3, choose Both and tap Run test. The test data stays on your local network, so no internet connection is needed for the measurement.</p>
+  </div>
+
+  <h2>What you need</h2>
+  <ul class="plain">
+    <li><strong>An Android phone</strong> (Android 9 or newer) with <a href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtesterpro&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=iperf3-android&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Diperf3-android">WiFi Speed Test Pro</a>, listed on Google Play as "WiFi Speed Test Pro - iPerf3". It is a paid app. There is also a free version with ads, <a href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=iperf3-android&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Diperf3-android">WiFi Speed Test</a>, where you can try many of the app's other features, such as the WiFi, internet, TCP, UDP, SMB and FTP tests, but not iPerf3.</li>
+    <li><strong>A second device that can run iPerf3</strong>, such as a laptop or PC. This example uses a laptop with Ubuntu Linux, but Windows works too.</li>
+    <li><strong>The same network.</strong> Connect the phone to your WiFi and the computer to the same router, preferably with an Ethernet cable, so that you measure only one WiFi link.</li>
+  </ul>
+
+  <h2>Step 1: Install iPerf3 on the computer</h2>
+  <p><strong>Linux (Ubuntu, Debian):</strong> open a terminal and run:</p>
+  <pre><code>sudo apt-get install iperf3</code></pre>
+  <p><strong>Windows:</strong> open the <a href="https://github.com/ar51an/iperf3-win-builds/releases">Releases page</a> of the open-source iperf3-win-builds project on GitHub, download the ZIP file whose name ends in <code>win64.zip</code> and extract it to a folder. I am not affiliated with that project.</p>
+
+  <h2>Step 2: Start the iPerf3 server</h2>
+  <p>On Linux, use the terminal. On Windows, open the folder that contains iperf3.exe in File Explorer, type <code>cmd</code> in the address bar and press Enter to open a Command Prompt there. Then run:</p>
+  <pre><code>iperf3 -s</code></pre>
+  <p>The server is ready when you see "Server listening on 5201". 5201 is the default iPerf3 port. Leave the window open during the tests; Ctrl+C stops the server. If Windows Firewall asks, allow iPerf3 on private networks, and check in the Windows network settings that your home network is set to Private: Windows 11 sets new networks to Public by default.</p>
+
+  <h2>Step 3: Find the computer's IP address</h2>
+  <p>Open a second terminal window.</p>
+  <p><strong>Linux:</strong></p>
+  <pre><code>ifconfig | grep inet</code></pre>
+  <p>If <code>ifconfig</code> is not installed, use <code>ip -4 addr</code>.</p>
+  <p><strong>Windows:</strong></p>
+  <pre><code>ipconfig</code></pre>
+  <p>Look for the IPv4 address of your local network. In most homes it starts with 192.168, for example 192.168.1.242. Ignore 127.0.0.1, which is the computer itself.</p>
+
+  <h2>Step 4: Run the test on the phone</h2>
+  <ol class="steps">
+    <li>Open WiFi Speed Test Pro, go to <strong>LAN tools</strong> and tap <strong>iPerf3</strong>.</li>
+    <li>Enter the computer's address in <strong>Remote server address</strong>, for example 192.168.1.242. Keep the port at 5201.</li>
+    <li>Under <strong>Direction</strong>, choose <strong>Both</strong> to measure upload (phone to computer) and then download (computer to phone).</li>
+    <li>Tap <strong>Run test</strong>.</li>
+  </ol>
+
+  <figure>
+    <img src="/img/wifi-speed-test/iperf3-android/lan-tools-select-iperf3.webp" width="1080" height="2098" loading="lazy" alt="LAN tools screen in WiFi Speed Test Pro with the iPerf3 entry outlined in red, between Network share (SMB) and TCP server mode">
+    <figcaption>LAN tools: tap iPerf3, compatible with iPerf 3.x servers.</figcaption>
+  </figure>
+
+  <h2>First result: about 525 Mbit/s</h2>
+  <p>With one stream and 500 MB of data in each direction, my first test measured 525.4 Mbit/s upload and 525.6 Mbit/s download. The app's default data size is 50 MB; Step 5 shows how to change it. Both devices were on 5 GHz WiFi, each with a link speed of about 1921 Mbps.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/iperf3-android/iperf3-first-result-525-mbit.webp" width="1080" height="2098" loading="lazy" alt="First iPerf3 result in WiFi Speed Test Pro: 525.4 Mbit/s upload and 525.6 Mbit/s download on 5 GHz channel 36 with a 1921 Mbps link and -46 dBm signal">
+    <figcaption>First test: one stream, 500 MB, 525 Mbit/s in both directions.</figcaption>
+  </figure>
+
+  <p>The server prints its own report for each direction. In this one, the laptop received the upload at 531 Mbits/sec and sent the download at 544 Mbits/sec on average, 1 to 4% above the app's numbers. Small differences like this are normal: the app's time also includes setting up the connection, and in the download test the laptop also counts data that was sent but had not yet arrived when the test ended.</p>
+
+  <figure class="wide">
+    <img src="/img/wifi-speed-test/iperf3-android/iperf3-server-ubuntu-terminal.webp" width="716" height="632" loading="lazy" alt="Ubuntu terminal running iperf3 -s, listening on port 5201, with per-second reports of two tests from 192.168.1.218: 531 Mbits/sec as receiver and 544 Mbits/sec as sender">
+    <figcaption>The same test on the laptop: upload first (receiver), then download (sender).</figcaption>
+  </figure>
+
+  <h2>Step 5: Fine-tune the test</h2>
+  <p>Two settings are worth changing after the first run:</p>
+  <ul class="plain">
+    <li><strong>Parallel streams (-P).</strong> Several streams at once can fill the connection better than one. Tap + on the iPerf3 screen; I set it to 2.</li>
+    <li><strong>Data size.</strong> A larger transfer runs longer, so the start-up phase and short drops affect the average less. Tap <strong>Advanced</strong> on the iPerf3 screen to change it; I set it to 1000 MB. At 500 Mbit/s, 50 MB takes less than a second, while 1000 MB takes about 16 seconds in each direction.</li>
+  </ul>
+  <p>The second test reached about 570 Mbit/s in both directions.</p>
+
+  <div class="shots two">
+    <figure>
+      <img src="/img/wifi-speed-test/iperf3-android/iperf3-two-parallel-streams.webp" width="1080" height="2098" loading="lazy" alt="iPerf3 screen with remote server address 192.168.1.242, port 5201, 2 parallel streams (-P), direction Both and the Run test button">
+      <figcaption>Settings: 2 parallel streams, both directions.</figcaption>
+    </figure>
+    <figure>
+      <img src="/img/wifi-speed-test/iperf3-android/iperf3-second-result-570-mbit.webp" width="1080" height="2098" loading="lazy" alt="Second iPerf3 result in WiFi Speed Test Pro: 570.7 Mbit/s upload and 570.6 Mbit/s download on 5 GHz channel 36 with a 1921 Mbps link and -57 dBm signal">
+      <figcaption>Second test: 570 Mbit/s in both directions.</figcaption>
+    </figure>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th scope="col"></th><th scope="col">First test</th><th scope="col">Second test</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Parallel streams</th><td>1</td><td>2</td></tr>
+      <tr><th scope="row">Data size per direction</th><td>500 MB</td><td>1000 MB</td></tr>
+      <tr><th scope="row">Upload</th><td>525.4 Mbit/s</td><td>570.7 Mbit/s</td></tr>
+      <tr><th scope="row">Download</th><td>525.6 Mbit/s</td><td>570.6 Mbit/s</td></tr>
+      <tr><th scope="row">Phone connection</th><td>5 GHz WiFi, 1921 Mbps link</td><td>5 GHz WiFi, 1921 Mbps link</td></tr>
+      <tr><th scope="row">Laptop connection</th><td>5 GHz WiFi, 1921 Mbps link</td><td>5 GHz WiFi, 1921 Mbps link</td></tr>
+    </tbody>
+  </table>
+  <p>That is about 9% faster. Two settings changed at once and WiFi speed varies from run to run, so this does not show how much each one added. To find out on your network, change one setting at a time and repeat each test a few times.</p>
+
+  <h2>Third test with a wired laptop: about 900 Mbit/s</h2>
+  <p>In the first two tests the laptop was on WiFi too, so all data went over the air twice: from one device to the router, then from the router to the other device. When both devices use the same WiFi channel, the two hops share its airtime, which can cut the speed to about half.</p>
+  <p>For the third test I kept the same settings (2 streams, 1000 MB) and connected the laptop to the router with a 1 Gbps Ethernet cable. The result rose to 928.8 Mbit/s upload and 890.5 Mbit/s download.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/iperf3-android/iperf3-wired-server-929-mbit.webp" width="1080" height="2098" loading="lazy" alt="Third iPerf3 result in WiFi Speed Test Pro with a wired server: 928.8 Mbit/s upload and 890.5 Mbit/s download on 5 GHz channel 36 with a 2401 Mbps link and -41 dBm signal">
+    <figcaption>Third test: the laptop is connected to the router by cable.</figcaption>
+  </figure>
+
+  <table>
+    <thead>
+      <tr><th scope="col"></th><th scope="col">Laptop on WiFi (second test)</th><th scope="col">Laptop on Ethernet (third test)</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Parallel streams</th><td>2</td><td>2</td></tr>
+      <tr><th scope="row">Data size per direction</th><td>1000 MB</td><td>1000 MB</td></tr>
+      <tr><th scope="row">Laptop connection</th><td>5 GHz WiFi, 1921 Mbps link</td><td>1 Gbps Ethernet</td></tr>
+      <tr><th scope="row">Phone connection</th><td>5 GHz WiFi, 1921 Mbps link</td><td>5 GHz WiFi, 2401 Mbps link</td></tr>
+      <tr><th scope="row">Upload</th><td>570.7 Mbit/s</td><td>928.8 Mbit/s</td></tr>
+      <tr><th scope="row">Download</th><td>570.6 Mbit/s</td><td>890.5 Mbit/s</td></tr>
+    </tbody>
+  </table>
+  <p>Upload was 63% faster and download 56% faster. The phone's link speed was also higher this time (2401 instead of 1921 Mbps), so part of the gain may come from that. The upload is now close to the limit of the cable: 1 Gbps Ethernet carries at most about 940 Mbit/s of TCP data. To see what a faster WiFi link can really do, the router and the computer both need a 2.5 Gbps or faster port.</p>
+  <p>For your own tests, connect the computer by cable if you want to measure the phone's WiFi link. Leave it on WiFi if you want to know how fast two wireless devices can exchange files.</p>
+
+  <h2>Step 6: Check the result later in History</h2>
+  <p>By default the app saves every test. Open <strong>History</strong> and tap a result to see the upload and download speed on one graph, along with the ping, WiFi channel, signal strength, link speed, amount of data and server address. You can add a note, such as the room you tested in. The graph shows the average speed since the start of the test, including the connection setup, so it climbs for the first seconds and then levels off. In a longer test, this start-up phase has less effect on the final number.</p>
+
+  <figure>
+    <img src="/img/wifi-speed-test/iperf3-android/iperf3-result-history-graph.webp" width="1080" height="2098" loading="lazy" alt="Saved iPerf3 result in History: 570.6 Mbit/s down, 570.7 Mbit/s up, 19 ms ping, a 14-second graph with upload and download lines, channel 36, -55 dBm signal, 1921 Mbps link speed and 2000 MB transferred in 28 seconds">
+    <figcaption>The saved second test: 2000 MB in 28 seconds, 1000 MB in each direction.</figcaption>
+  </figure>
+
+  <h2>If the phone cannot connect to the server</h2>
+  <ul class="plain">
+    <li><strong>Check that the server is running.</strong> The computer must show "Server listening on 5201", and the port in the app must match. If iPerf3 reports "Address already in use", another program, often a second iPerf3 server, is already using the port.</li>
+    <li><strong>Check the firewall.</strong> Incoming TCP connections on port 5201 must be allowed. On Ubuntu with the ufw firewall turned on: <code>sudo ufw allow 5201/tcp</code>. On Windows, check that iPerf3 is allowed in Windows Firewall for the network type you use (Private or Public).</li>
+    <li><strong>Check the network.</strong> Guest WiFi and "client isolation" or "AP isolation" on the router stop devices from reaching each other.</li>
+    <li><strong>Allow local network access.</strong> On Android 17 and newer, the app needs this permission for every LAN test.</li>
+    <li><strong>Run one test at a time.</strong> An iPerf3 server handles one client at a time and reports that it is busy to others.</li>
+  </ul>
+
+  <h2>No iPerf3 server? Other LAN tests</h2>
+  <p>The server does not have to be a PC: a NAS, router or switch works too if it can run an iPerf3 server. If you cannot run iPerf3 anywhere, the free WiFi Speed Test can measure TCP speed to a second phone with the app, or file copy speed to a NAS over SMB. See <a href="/wifi-speed-test/">all tests in WiFi Speed Test</a>, or <a href="/compare/speedtest-ookla-vs-wifi-speed-test/">how it differs from Speedtest by Ookla</a>. If the result is low, try <a href="/wifi-analyzer/best-wifi-channel/">a less crowded WiFi channel</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <h3>Does an iPerf3 test need an internet connection?</h3>
+    <p>No. The test data travels only between your phone and the computer on your local network, so it measures your WiFi and LAN, not your internet provider. You need internet only to install iPerf3 and the app, and for the Google Play license check of WiFi Speed Test Pro.</p>
+
+    <h3>Can I run iPerf3 on Android without root or a terminal?</h3>
+    <p>Yes. WiFi Speed Test Pro has a built-in iPerf3 client: you enter the server address and port, choose the direction and tap Run test. It needs Android 9 or newer and no command line on the phone.</p>
+
+    <h3>Which port does iPerf3 use?</h3>
+    <p>TCP port 5201 by default, both in iPerf3 and in WiFi Speed Test Pro. If you start the server on another port, for example with <code>iperf3 -s -p 5202</code>, enter the same port in the app.</p>
+
+    <h3>How many parallel streams should I use?</h3>
+    <p>Start with 1, then try 2 and 4 and compare the results. If the speed no longer rises, more streams will not help. WiFi Speed Test Pro accepts 1 to 128 parallel streams (the iPerf3 <code>-P</code> option).</p>
+
+    <h3>Why is the iPerf3 result lower than the WiFi link speed?</h3>
+    <p>The link speed is the raw radio rate between the phone and the router. Part of it is used up by WiFi overhead, acknowledgments and sharing the channel with other devices, so the real transfer speed is always lower. If the computer is on WiFi too, the data goes over the air twice, which lowers the result further. In the example here, the phone and the laptop both had a 5 GHz link of about 1921 Mbps, and iPerf3 measured about 570 Mbit/s. With the laptop on a 1 Gbps Ethernet cable and a 2401 Mbps phone link, it measured 929 Mbit/s upload and 891 Mbit/s download.</p>
+  </div>
+
+  <section class="card cta">
+    <div class="app-head">
+      <img class="app-icon" src="/img/wifi-speed-test/app-icon-pro.webp" width="192" height="192" alt="WiFi Speed Test Pro app icon">
+      <h2>Run iPerf3 from your phone</h2>
+    </div>
+    <p>WiFi Speed Test Pro is a paid, ad-free app for Android 9 and newer with an iPerf3 client, TCP, UDP, SMB and FTP tests, a results history and CSV export. The free WiFi Speed Test has the other tests, without iPerf3.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtesterpro&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=iperf3-android&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Diperf3-android">Get WiFi Speed Test Pro</a>
+    <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.pzolee.android.localwifispeedtester&amp;utm_source=zoltan-pallagi&amp;utm_medium=web&amp;utm_campaign=iperf3-android&amp;referrer=utm_source%3Dzoltan-pallagi%26utm_medium%3Dweb%26utm_campaign%3Diperf3-android">Get WiFi Speed Test (free)</a>
+    <p class="meta"><a href="/wifi-speed-test/">All features, Free vs Pro and FAQ: WiFi Speed Test and WiFi Speed Test Pro</a></p>
+  </section>
+
+  <footer>
+    <p><a href="/">Home</a> · <a href="/about/">About</a> · Contact: <a href="mailto:pzoleex.info@gmail.com">pzoleex.info@gmail.com</a> · <a href="https://android-utils-81fa8.web.app/privacy-policy">App privacy policy</a></p>
+    <p>© 2026 Zoltán Pallagi</p>
+  </footer>
+</main>
+</body>
+</html>

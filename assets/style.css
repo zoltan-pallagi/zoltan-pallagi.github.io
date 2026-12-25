@@ -76,7 +76,12 @@ ul.guides li { margin-bottom: 8px; }
 
 /* Screenshots side by side, stacked on phones */
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 16px; }
-@media (max-width: 599px) { .shots { grid-template-columns: 1fr; } }
+.shots.two { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 599px) { .shots, .shots.two { grid-template-columns: 1fr; } }
+
+/* Terminal commands */
+pre { overflow-x: auto; margin: 12px 0; padding: 12px 16px; background: #1d1d1f; color: #f5f5f7; border-radius: 8px; font-size: 0.95rem; }
+p code { white-space: nowrap; }
 
 /* Comparison pages: wide table scrolls sideways on narrow screens */
 .table-scroll { overflow-x: auto; margin: 12px 0; }
